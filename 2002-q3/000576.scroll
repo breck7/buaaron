@@ -1,0 +1,12 @@
+title Apple’s Guide to Cocoa Icons
+date 2002-09-06
+canonicalUrl http://www.aaronsw.com/weblog/000576
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Looking for the perfect icon for your Cocoa app? Apple’s put up a page of icon resources including instructions, templates, photoshop files and links to design agencies and apps.
+ linkify false
+ link http://developer.apple.com/ue/aqua/icons.html a page of icon resources
+
+../sub-footer.scroll

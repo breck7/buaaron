@@ -1,0 +1,5 @@
+August 30, 2002
+This is TrackBack. Blosxom, do you copy?
+========================================
+
+Rael has implemented TrackBack in Blosxom. It’s pretty cool to see TrackBack popping up everywhere. It’d be nice to have a way to find out about replies without having to go through the email warzone.

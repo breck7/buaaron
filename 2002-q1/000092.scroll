@@ -1,0 +1,12 @@
+title To watch: MacMegaSite.
+date 2002-01-13
+canonicalUrl http://www.aaronsw.com/weblog/000092
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+To watch: MacMegaSite.
+ linkify false
+ link http://macmegasite.com/ MacMegaSite
+
+../sub-footer.scroll

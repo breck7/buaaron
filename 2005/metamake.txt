@@ -1,0 +1,13 @@
+June 1, 2005
+Getting Back On Track
+=====================
+
+Just how crazy am I? Well, tonight I wrote my own weblogging system. One of the silver linings of losing a server is that you get to rebuild things just the way you like.
+
+Anyway, this might mean I’ll start posting more. Or maybe not.
+
+Either way, this site is now proudly powered by good old make.
+
+(For those who are interested the code is now up but it’s probably not easily usable by most.)
+
+You should follow me on twitter here.

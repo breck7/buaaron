@@ -1,0 +1,50 @@
+title What Does Google Mean by “Evil”?
+date 2011-08-22
+canonicalUrl http://www.aaronsw.com/weblog/googevil
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2011/
+
+../sub-header.scroll
+
+Pretty much ever since Paul Buchheit suggested “Don’t be evil” as a corporate values statement (and Amit Patel begun writing it on whiteboards around the office), any time Google does something people don’t like, they begin calling it “evil” and complaining that Google is violating its prime directive.
+ linkify false
+
+But surely “evil” means something more than just “wrong” or “bad”. If the girl across the street peers through your window to watch you undress, we might say that was bad and wrong and awful, but I don’t think anyone would try to claim it was evil. Evil is a really strong term!
+ linkify false
+
+Now part of the joke is that Google seems to be using it rather loosely. If you look at their examples of evil deeds, they seem rather mundane compared to cackling supervillains and mass murderers. They specifically name three: showing irrelevant ads, using pop-ups or other annoying gimmicks, and selling off actual search results.
+ linkify false
+ link http://www.google.com/about/corporate/company/tenthings.html their examples
+
+Hardly the stuff of comic books. But what do these three have in common? They’re all instances of refusing to make things worse for your users in order to make more money. Perhaps that still seems like a mundane conception of evil, but I think it gets at something important. Evil isn’t just about doing terrible things — it’s about doing terrible things for bad reasons. The evil villain cackles and brags about how they’re on the side of evil — they explicitly oppose doing good. And this definition of evil is all about that: if you’re working against your own users, you must have crossed the line and joined the other side.
+ linkify false
+ bold They’re all instances of refusing to make things worse for your users in order to make more money.
+
+When you stop to think about it, it’s wild how many companies have done just that: Printer manufacturers who put chips on their ink cartridges, so you can’t refill or recycle them but instead have to buy a new full-price cartridge. Apple preventing the Kindle app from having any sort of ebook buying functionality. Web publishers who break articles up into 20 pages so that you have to load 20 different ads just to read one article. These are pretty banal evils, but it’s striking that I can’t think of any example where Google has done anything like that. (Perhaps someone will name one I’ve missed in the comments.)
+ linkify false
+
+There are lots of things I disagree with Google about — the most recent being their refusal to let my friends with chosen names use Google+ — but those things aren’t evil by this definition. For example, Google defends their real names policy by saying it’ll lead to better conversations. They still claim to be fighting for the user.
+ linkify false
+ link http://my.nameis.me/ let my friends with chosen names
+ link http://www.jwz.org/blog/2011/08/nym-wars/ defends
+
+So if you want to argue with Google, that’s the way to do it: don’t say that they’re hurting someone out there in the world or violating some rule or principle, say that what they’re doing isn’t serving their users. Because that’s the line Google’s afraid to cross.
+ linkify false
+
+Thanks to Kragen Sitaker for discussions that inspired this post.
+ linkify false
+ link http://lists.canonical.org/pipermail/kragen-discuss/2011-August/001176.html discussions
+
+UPDATE: Chris Soghoian observes Google refuses to add Do-Not-Track support to its browsers or servers in order to maximize ad profits. Scott Teresi suggests Google’s refusal to provide customer support (in order to save money) qualifies. Tom Slee reminds me of their infamous net neutrality deal with Verizon. John Gruber argues that having ads at all is evil in this sense. Mark Heath points to those infuriating YouTube ads.
+ linkify false
+ link http://www.aaronsw.com/weblog/googevil#c8 Chris Soghoian observes
+ link http://www.aaronsw.com/weblog/googevil#c10 Scott Teresi suggests
+ link http://www.aaronsw.com/weblog/googevil#c19 Tom Slee reminds me
+ link http://daringfireball.net/linked/2011/08/23/swartz-google-evil John Gruber argues
+ link http://www.aaronsw.com/weblog/googevil#c33 Mark Heath points to
+ bold UPDATE:
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here
+
+../sub-footer.scroll

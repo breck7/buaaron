@@ -1,0 +1,22 @@
+title New: The Pokayoke Guide to Developing Software
+date 2012-06-26
+canonicalUrl http://www.aaronsw.com/weblog/pokayoke
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2012/
+
+../sub-header.scroll
+
+I’ve put together a new guide for developing software, from idea to architectural details. The idea was to combine all the good ideas I’d heard from various areas of software development into a single, concise document. I’ve also added some new stuff — I think my need/idea model is actually a pretty good way to generate startup (and other) ideas.
+ linkify false
+
+The Pokayoke Guide to Developing Software
+ linkify false
+ link http://pokayokeguide.com/ The Pokayoke Guide to Developing Software
+
+I’m eager for suggestions and feedback.
+ linkify false
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here
+
+../sub-footer.scroll

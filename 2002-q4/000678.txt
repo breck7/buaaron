@@ -1,0 +1,5 @@
+October 20, 2002
+Who’s Making a What?!
+=====================
+
+Mitch Kapor and Andy Hertzfeld (with Tim O’Reilly and Pamela Samuelson on the board) are making an free software RDF-backed Python Mac/Win/Lin PIM ala Agenda in public. Just look at the architecture and feature list. I must be dreaming! This is way too good to be true!

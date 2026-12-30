@@ -1,0 +1,19 @@
+title Cliche Finder
+date 2006-12-22
+canonicalUrl http://www.aaronsw.com/weblog/clichefinder
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2006/
+
+../sub-header.scroll
+
+It’s not an essay, but I hope I can count it as a blog post. Here’s a new hack I made for my friend Quinn:
+ linkify false
+
+Cliche Finder
+ linkify false
+ link http://cliche.theinfo.org/ Cliche Finder
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here
+
+../sub-footer.scroll

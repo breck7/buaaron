@@ -1,0 +1,26 @@
+Update: More licenses at QuickTopic, raph’s weblog.
+ linkify false
+ link http://www.quicktopic.com/boing/H/xk9pNnpwmwRdU QuickTopic
+ link http://advogato.org/person/raph/diary.html?start=220 raph’s weblog
+ bold Update:
+
+I think that people really use software licenses to express intentions, and don’t really read the details of the licenses. So I think that licenses should be made as simple as possible, so that they don’t disagree with intentions… thus, haiku licensing:
+ linkify false
+
+PD: do what you feel like / since the work is abandoned / the law doesn’t care
+ linkify false
+
+MIT: take my code with you / and do whatever you want / but please don’t blame me
+ linkify false
+
+LGPL: you can copy this / but make modified versions / free in source code form
+ linkify false
+
+MPL: like LGPL / except netscape is allowed / to change the license
+ linkify false
+
+GPL: if you use this code / you and your children’s children / must make your source free
+ linkify false
+
+RIAA: if you touch this file / my lawyers will come kill you / so kindly refrain
+ linkify false

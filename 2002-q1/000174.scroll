@@ -1,0 +1,27 @@
+title Aaron joins Creative Commons as RDF Advisor
+date 2002-03-05
+canonicalUrl http://www.aaronsw.com/weblog/000174
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+SF Gate: All Hail Creative Commons: Stanford professor and author Lawrence Lessig plans a legal insurrection.
+ linkify false
+ link http://www.sfgate.com/cgi-bin/article.cgi?file=/gate/archive/2002/02/11/creatcom.DTL All Hail Creative Commons: Stanford professor and author Lawrence Lessig plans a legal insurrection
+
+Today I’ve been given permission to announce that I’m working on the Creative Commons project as an RDF Advisor. I can’t say what I’m doing except that it involves RDF and I’m advising them on it. Details on what the project is about are in the article above. They’re very kindly flying me to O’Reilly’s Emerging Technology Conference (what the P2P hackers bitterly call “Emerging Fads”) where the project will be making its debut splash. BTW, it looks to be a very exciting conference. I put together a long list of people I’m looking forward to seeing.
+ linkify false
+ link http://conferences.oreillynet.com/etcon2002/ O’Reilly’s Emerging Technology Conference
+ link http://conferences.oreillynet.com/cs/et2002/view/e_sess/2376 its debut splash
+ link http://blogspace.com/swhack/weblog/2002/03/05/#i1015313089.384566 a long list of people I’m looking forward to seeing.
+
+Some choice quotes:
+ linkify false
+
+> Stanford law professor Lawrence Lessig’s Creative Commons intends to produce “flexible, customizable intellectual-property licenses that artists, writers, programmers and others can obtain free of charge to legally define what constitutes acceptable uses of their work.”
+ linkify false
+
+> Technical Architect, Lisa Rein, discusses and demonstrates how the project uses JavaScript, Perl, HTML, and XML to create a web-based application for generating metadata, associated with digital works in a machine-readable format. The metadata corresponds to innovative and flexible licenses designed to help creators of intellectual works share their work with the public on generous terms. Search engines, file sharing applications, digital rights management tools, and other emerging technologies recognize the terms on which those works may be used.
+ linkify false
+
+../sub-footer.scroll

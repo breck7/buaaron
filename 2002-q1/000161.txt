@@ -1,0 +1,5 @@
+February 7, 2002
+Fancy Stats-Man
+===============
+
+I’ve just added Aaron Swartz: The Stats, thanks to Mark Pilgrim’s awesome sitestats.py software. It was easy to install, only took a few modifications and works beautifully. Thanks!

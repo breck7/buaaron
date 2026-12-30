@@ -1,0 +1,52 @@
+May 16, 2002
+Emerging Technologies - Day 3
+=============================
+
+I’m running EtherPEG — it’s awesome. (Requires Mac OS 9 or X.)
+
+We did the Creative Commons intro in the morning. Lisa forgot the VGA dongle for her iBook so I donated mine instead. Whole thing seemed to go over pretty well, I answered a couple of questions at the end.
+
+Had lunch with Mark Miller, he helped me set up E and with MarcS he got me signed up to work on writing Pet Names and integrating it into echat. Then I chatted with Rob Kaye and he’s asked me to work on the MusicBrainz spec. (All the things I have to do after these conferences will keep me busy for years…) Now it’s time for the star of the show…
+
+Larry Lessig!
+
+Went to the Creative Commons press conference afterwards. Larry said that it’s an accident of technology that everything on a computer requires a “copy”. Creative Commmons is an attempt to bring back a common sense notion of copyright in the digital realm. If you have a “Larry Lessig Fan Wall” and put up Larry photos and copies of his book, he’d be insane to sue you. But if you have a Warner Bros. fan page their robots will find that you’ve “stolen” their images and make you cease-and-desist. Also, when cable companies started they immediately “stole” content from the broadcasters and sent it over cable lines. Twice the Supreme Court refused to hear the case of the broadcasters and gave a decade for cable companies to innovate before regulation. The Internet deserves the same, if not more.
+
+Explained the Semantic Web to MarcS and MarkM. When I told them it was simply typed links they smacked their heads and groaned. They’d done it in the 1960s with Xanadu, of course.
+
+Went to the Creative Commons poolside party. Lots of good talk, Ben Hammersly is a great guy and is sure to do a good job with the RSS book (Simon St.L is his editor, of course.) Larry was kind enough to pull me aside to chat about CC. He’s really great.
+
+Went to the Creative Commons celebratory dinner. Larry drove me in his cool car. When he’s not speaking he’s very quiet and brooding. He hangs his head down and thinks. Sample conversation: “Who paid for your flight out here?” “You did.” “Oh, good. [pause] Who paid for your hotel?” “You did.” “Oh, good.”
+
+At dinner I told Cory a bit about Blogspace. “You Semantic Web people are so cute.” Larry showered us with praise. He’s confident he’ll win the Copyright case. I joked that he should take on software patents next. He seemed to take me seriously, saying that it would be a bit more difficult. Cory drove me back to the hotel. He has the Disneyland Official Soundtrack CD in his car. I can see why it drove Lisa to insanity.
+
+Larry Lessig: The Future of Ideas #
+===================================
+
+[Larry’s got a bit of a mustache now.]
+
+On writing the book: Sat down not understanding where he would end up. Both books were sad stories because people don’t understand why computer architecture restricts the world and lawyers can screw it up. Reagle told him to figure out more about the values in code, so he read the End-to-End paper. Reagle was right: we had to protect this core of the Internet. It guarantees creativity, etc. And at the end of Future of Ideas (maybe it’s because I work in dark rooms) there was a sad story. A threat to the Internet.
+
+Content providers launched a war to protect last century’s way of business. So far they’re succeeded in stopping innovation. They’ve convinced the world that it’s a choice between property and the American way or anarchy and evil communism. They’re winning because that choice is simple. But there’s something more.
+
+In the last few weeks, been working on brief for the Supreme Court. Just finished a little while ago. Pounding out why Copyright Act extensions is unconstitutional. 11 times in last 40 years. Should be limited to fuel the public domain. Just as the public domain turned the Brothers Grimm into Disney, we need to let someone turn Disney into something bigger. Supreme Court will say that the extremism goes too far. Copyright extended because copyright is bought by monopolists. This is only the first step.
+
+The second step was announced today by Molly and Lisa who announced the Creative Commons. Make it easy to say that this content is available for easy non-commercial use. Not divided between perfect control and no control. Instead it’s a balance. Set up a Morpheous server in his office to make his lectures available. Got a frantic call from the network police. They broke into his office and unplugged his computer for running Morpheous. Larry said he comitted no crime, simply making his work into his server. Network police thought it was outrageous that content could be made available for free to others. (Crazy leftist law professors, they thought.) Need to fuel a discourse that it’s easy to make things available.
+
+Technologists need to tell politicians the importance of the values held by the technology. Need to defend freedom and creativity so that any creator has the space on which to spread their creativity. Last century’s way of business is not a mandate for how to do business in the future. No one gets this point. Going to Washington is even more depressing than the books — the people there are clueless. They don’t understand the design or architecture. It was architected that way and it needs to be protected. They have a Valenti-like view of the world — “their terrorist war against the most important industry in America.” Rhetoric is right but the target is wrong. Technology is the most important industry. Need to let the folks back east understand this.
+
+Tim O’Reilly wants to put all their books under the O’Reilly copyright (14 years and then into the public domain). The crowd goes wild and the O’Reilly employees don giant smiles.
+
+Reed says that we need to worry about open spectrum. The FCC has moved from protecting the public to protecting the companies. Radio interference is different than physical interference. FCC regulates as if capacity == bandwidth and we must allocate who can speak in the spectrum. But speech is not about spectrum, it’s about bits per second. We should have built a bits-per-second architecture and a competitive regime. But when Shannon discovered this, we’d given away all the useful spectrum. Since then we’ve given away all the rest of the spectrum. We must rethink this and learn about methods for collaboration and software-defined radio. If we don’t do this now there are no incentives because there’s no spectrum for it. We need to do this innovation. We need spectrum for anything you want — common spectrum. We may need some regulation to stop people from blowing it out, but we need to stop doing a priori stuff.
+
+Carl Malamud has spent a life showing the government that things can be done. Putting radio on the Web, government data, etc.
+
+Henkel-Wallace thinks that copyight is dead. People just aren’t going to put up with it. And you’ll build a culture of lawlessness. History like stakeholding in the midwest which made squatters legit. Patrons coming back. Bud to make a tune, BMW to make movies and you’ll be encouraged to distribute the data. Media controlled by a cartel. More money may be spent, but there will be a more uniform distribution and hopefully more interesting spectrum of creators. Instead of head shops we’ll have watermarking shops. Everyone under 30 will have visited them.
+
+Lessig talks about how the use of the term Intellectual Property has destroyed the rights to fair use. There’s no fair use right to his car, so why should there be for movies. But if they are property then why aren’t they paying taxes? But IP isn’t control. Today we’re all consumers and we’re all producers. “The former audience”. Controlling production does not imply that they can control use.
+
+If you throw standards in the public domain, other companies can embrace and extend it that can ruin the standards. If you keep it to yourself other people will assume that you’ll eventually impose as standard tax. Either not controlled at all or perfectly controlled. Creative Commons will have a conservancy that will accept standards and fight off embrace-and-extend and will never exploit it.
+
+Larry: Write something. Write a letter telling your congressman how pissed off you are or write a check to someone like the EFF.
+
+Tim: We need to put our content where our mouth is. Donate it under a Creative Commons-style license. And tell your congresspeople: “you may be getting checks but you’re not getting votes.”

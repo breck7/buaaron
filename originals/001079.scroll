@@ -1,0 +1,37 @@
+Hello, my name is Aaron and I’m a procrastinator. Everybody procrastinates. We hit some mental wall that prevents us from doing a task we know we should do, but we just don’t want to. For most people, however, it isn’t a problem. Most people either work on tasks that don’t require a lot of creativity, or they work on them with someone else. Either will help you overcome the wall. But when you’re alone in thought, the problem grows to take over you. And nowhere is this more common than in programmers.
+ linkify false
+ italics Hello, my name is Aaron and I’m a procrastinator.
+
+(It’s also common in students, of course, who are in a similar situation. But I’ve talked enough about schools, I want to talk about geeks.)
+ linkify false
+ link http://www.aaronsw.com/school/ talked enough about schools
+
+Most find techniques to make the problem managable. (In fact, pair programming is in part a way to get around the problem by removing the solitary component.) But lately I’ve been wondering: what’s the root cause? Why do humans have this problem?
+ linkify false
+
+The obvious answer is that we’re just want to do things that are enjoyable, but that can’t be true. I often put off a task I find highly enjoyable (like programming) to do something incredibly boring (like pull crumbs out of my keyboard). So then it must just be that we put off tasks that require a lot of thought, right? But Structured Procrastination (also very popular among geeks), while in part humorous, is also strikingly true: we’ll happily do the work we’re putting off if there’s a more important task we can put off by doing it. (Read the article for a full explanation.)
+ linkify false
+ link http://www-csli.stanford.edu/~john/procrastination.html Structured Procrastination
+ link http://www-csli.stanford.edu/~john/procrastination.html the article
+
+There’s only one explanation that makes sense: it’s not anything intrinsic to the task, but the outside importance of the task that makes us procrastinate. But what possible reason could we have for putting off tasks that are important? It seems like a totally bizarre thing for our brains to do.
+ linkify false
+
+The puzzle began to crack when I remembered the work of Alfie Kohn, in particular his article Reward Often No Motivator and the resulting book Punished by Rewards. Kohn shows that for creative work, tasks that are externally motivated are done less creatively than those that are internally motivated. In other words, if you sit down to write a poem, and I offer to pay you $5 if it’s good, you’ll write a worse poem than if I hadn’t made my offer!
+ linkify false
+ link http://www.gnu.org/philosophy/motivation.html Reward Often No Motivator
+ link http://www.alfiekohn.org/books/pbr.htm Punished by Rewards
+
+Kohn has a particular focus on schools, and, as Mark Bernstein recently pointed out, “Writing for your friends and family is great. Writing for your teacher, so you can get a good grade, is misery.” I should have remembered this. Otherwise fun exercises, when done for school, become pure torture.
+ linkify false
+ link http://markbernstein.org/Nov0301.html#note_35225 as Mark Bernstein recently pointed out
+
+But we’re back to where we started again. What’s the reason for all this? Why would our bodies not want to do things other people told us to? The only explanation that makes sense to me is that it’s some sort of self-protection mechanism to prevent us from being used as thought-slaves. Ha ha!'' says the brain,you can’t tell me what to think about because as soon as you do, I’ll try to go do something else!”
+ linkify false
+
+Unfortunately for the brain, in this era of “information workers” we’ve all become thought-slaves for the man.
+ linkify false
+
+Have another idea about procrastination? Submit a comment!
+ linkify false
+ link mailto:me@aaronsw.com Submit a comment!

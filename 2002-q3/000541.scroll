@@ -1,0 +1,19 @@
+title what the chinese government doesn’t want you to know
+date 2002-08-29
+canonicalUrl http://www.aaronsw.com/weblog/000541
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Odd, according to the Real-Time Chinese Filtering Testing System by Zittrain and Edelman, this website is blocked in China. I guess I’m some sort of dangerous criminal. Stay back! I’ve got arms!
+ linkify false
+ link http://cyber.law.harvard.edu/filtering/china/test/ Real-Time Chinese Filtering Testing System
+ link http://cyber.law.harvard.edu/filtering/china/test/go.asp?URL=http://www.aaronsw.com/weblog/ this website is blocked in China
+ italics Stay back! I’ve got arms!
+
+Update: The site seems somewhat unreliable. Now I’m not blocked. (Thanks, Mark.) On the other hand, SourceForge is blocked. Don’t let Microsoft go to ruin! Block the websites of free software today.
+ linkify false
+ link http://cyber.law.harvard.edu/filtering/china/test/go.asp?URL=http://www.sf.net/ SourceForge is blocked
+ bold Update:
+
+../sub-footer.scroll

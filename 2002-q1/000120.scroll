@@ -1,0 +1,17 @@
+title Sean B. Palmer has started
+date 2002-01-17
+canonicalUrl http://www.aaronsw.com/weblog/000120
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Sean B. Palmer has started his own Radio weblog: “This Weblog has purple stuff inside. Purple is a fruit.”
+ linkify false
+ link http://radio.weblogs.com/0101542/ his own Radio weblog
+
+If you have Radio UserLand running you can subscribe to his feed. Hey, you can subscribe to my feed for that matter.
+ linkify false
+ link http://127.0.0.1:5335/system/pages/subscriptions?url=http://radio.weblogs.com/0101542/rss.xml subscribe to his feed
+ link http://radio.weblogs.com/0100663/rss.xml subscribe to my feed
+
+../sub-footer.scroll

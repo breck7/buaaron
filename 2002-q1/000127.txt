@@ -1,0 +1,9 @@
+January 20, 2002
+Validating Radio UserLand
+=========================
+
+Karl “Be Strict To Be Cool!” Dubost decided to try out Radio. Naturally, he’s as upset as everyone else I know at the awful HTML: “It doesn’t validate!!!” [via Kishore]
+
+To Bryan, whose designs I adore: getting your HTML to validate is not that hard! I wanted to use your Transmitter theme for another site so I ran it thru HTML Tidy a few times and it only needed a little more hand-tweaking before it validated. I’d be happy to help show you how. Just drop me a line.
+
+Of course you’re still left with the tabel gunk. However, Zeldman points to Eric Meyer’s great CSS/Edge, a great resource for cool uses of CSS. Bryan, I’d love to see some tableless designs.

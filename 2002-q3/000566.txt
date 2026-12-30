@@ -1,0 +1,5 @@
+September 4, 2002
+the neighborhood just got a lot bigger
+======================================
+
+Black Alchemy Enterprises: Fake AP. “If one access point is good, 53,000 must be better. Black Alchemy’s Fake AP generates thousands of counterfeit 802.11b access points. Hide in plain sight amongst Fake AP’s cacophony of beacon frames.” Perl, GPL.

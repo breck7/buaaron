@@ -1,0 +1,20 @@
+Why is it legal and easy to publish this and this but not this?
+ linkify false
+ link http://www.usatoday.com/news/washington/executive/rumsfeld-memo.htm this
+ link http://www.ferc.gov/industries/electric/indus-act/wem/03-26-03-release.asp this
+ link http://localh.kicks-ass.org/bbv/ this
+
+To recap:
+ linkify false
+
+OK: Publishing a government memo questioning the war on terror.
+ linkify false
+
+OK: Publishing all email Enron sent and received.
+ linkify false
+
+NO: Publishing evidence that electronic voting machines are insecure.
+ linkify false
+
+Not that it matters, it’s only fair elections that are at stake…
+ linkify false

@@ -1,0 +1,50 @@
+title [insert something witty here]
+date 2002-07-21
+canonicalUrl http://www.aaronsw.com/weblog/000433
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Jeremie Miller of Jabber has a weblog.
+ linkify false
+ link http://www.jeremie.com/ Jeremie Miller of Jabber has a weblog.
+
+The Doctor (Demento) is in (on the radio).
+ linkify false
+
+The true story of the PING program, by it’s author. Even includes information on the famed book.
+ linkify false
+ link http://ftp.arl.mil/~mike/ping.html The true story of the PING program, by it’s author.
+
+The latest drafts of the URI spec are being kept in CVS.
+ linkify false
+ link http://cvs.apache.org/viewcvs.cgi/ietf-uri/ The latest drafts of the URI spec are being kept in CVS.
+
+Publish your hashes while you can. A number of P2P systems are being developed that key off of the SHA1 hash of a file and use that to locate a copy. The one problem is that there’s no way to search for a file hash. One solution would be to put up web pages with some word (the name of the P2P system, for example) and “hash” that listed file information along with the SHA1 hash. So you’d have a table that mapped from “Radiohead - Kid A” to dc7cd111a1d8bee1e7b33b23b8c1924ead69a383. Scripts to make these would be easy to write. Then, when you wanted a hash you could just search Google for “p2pservicename hash radiohead kid a” and you’d probably get the answer within the first few results. This would be hard to shut down because they’d need to come up with lists of all the infringing pages which requires human involvement.
+ linkify false
+ bold Publish your hashes while you can.
+
+Argh! Just realized my mailer was wrapping my really cool .sig at 73 chars. I’ve taken out my last name to make it fit. :-(
+ linkify false
+
+Mike Cohen points out that iTunes 3 generates a ~/Music/iTunes/iTunes Music Library.xml file which has your music database in XML. Neat.
+ linkify false
+
+Woohoo! There’s a Zest SourceForge project and mailing list. Zest is the tool that makes cool mailing list archives like this sample from python-dev and this one from e-lang. Ooh, there’s even code and docs in CVS. I wonder what mailing lists I should try this on. I did a test on p2p-hackers but it’s not as useful as it could be because it chokes on the full archive (so I only did this month) and they’re munging the addresses so you don’t get the names displayed.
+ linkify false
+ link http://sourceforge.net/projects/zest/ Zest SourceForge project
+ link http://lists.sourceforge.net/lists/listinfo/zest-devel mailing list
+ link http://web.lfw.org/python/pydev-sample/ this sample from python-dev
+ link http://web.lfw.org/ping/e-archive/ this one from e-lang
+ link http://cvs.sourceforge.net/cgi-bin/viewcvs.cgi/zest/zest/ code and docs in CVS
+ link http://notabug.com/zest/p2p-hackers/ did a test on p2p-hackers
+
+The peephole display movie by Ka-Ping is very cool. Combined with small gyroscopes (like those in the Media Lab dance shoe) and a hold-and-reposition button like the mouse has I think this could actually make PDAs useful and usable to me. (Yet another reason to go to Berkeley…)
+ linkify false
+ link http://www.sims.berkeley.edu/~ping/peep/ peephole display
+ link http://www.media.mit.edu/resenv/danceshoe.html the Media Lab dance shoe
+
+Anyone else notice that iTunes 3 uses the new Jaguar tweaked UI elements? This seems odd to me because I thought that the UI elements were baked into the OS, not the app.
+ linkify false
+
+../sub-footer.scroll

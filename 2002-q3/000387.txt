@@ -1,0 +1,5 @@
+July 2, 2002
+Today’s Hack: html2text Converter
+=================================
+
+My new html2text Converter (Python source) will convert any HTML web page into gloriously plain ASCII text.

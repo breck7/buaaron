@@ -1,0 +1,45 @@
+title you may already have one
+date 2002-07-19
+canonicalUrl http://www.aaronsw.com/weblog/000429
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+I’m getting lots of OSCON spam all of the sudden. I guess someone’s spamming the Who’s Who list.
+ linkify false
+
+Theodore Gray of Wolfram has a wonderful rant on educational software. It covers everything from why we shouldn’t be afraid of calculators and other software that relieves kids of rote tasks to why video games are harmful (“The Army learned that the way to get soldiers to reliably pull the trigger was to use very basic, repetitive operant conditioning, along the lines of standard behaviorist theory.”) to why most educational software is awful (it’s made by the same people who make video games) all in a delightful dialog style filled with insight and humor. The only issue is that he uses “hard” when he means “complex”.
+ linkify false
+ link http://theodoregray.com/BrainRot/ a wonderful rant on educational software
+
+Two years in the making… Woody! Party time!
+ linkify false
+ link http://lists.debian.org/debian-devel-announce/2002/debian-devel-announce-200207/msg00011.html Woody!
+ italics Party time!
+
+McCusker on planned fragility: “It’s likely true Office uses such inflexible code that feature changes do need file format changes. But it’s certain this is planned fragility, in analogy to the better known concept of planned obsolescence. When formats are more fragile, it’s easy to force entire communities to upgrade software when new versions ship, because network effects punish users of old versions.”
+ linkify false
+ link http://www.treedragon.com/ged/mc/te/officeformats.htm McCusker on planned fragility
+ italics planned fragility,
+ italics planned obsolescence.
+
+Russ Nelson has been trying to hack the DMCA too. He’s got some One-Time-Pads that might be interesting someday. My legal-oriented friends say this kind of thing doesn’t work, because if the courts think you’re playing games with them they’ll rule against you. Courts don’t work rationally like programs do.
+ linkify false
+ link http://russnelson.com/dmca-hacking.html hack the DMCA
+ link http://russnelson.com/pads/ some One-Time-Pads
+
+Cool, Kevin “PythonCard” Altis and Russ Nelson are also giving lightning talks. I feel bad not being able to live up to such company. I wonder what else I could present.
+ linkify false
+ link http://russnelson.com/ Russ Nelson
+
+Judging from the people who signed his key Leland Wallace looks pretty interesting.
+ linkify false
+ link http://pgp.dtype.org:11371/pks/lookup?op=vindex&amp;search=0x2C54C8FA the people who signed his key
+
+Guido: “Your talk has been accepted for the Python Lightning Talks sessions”
+ linkify false
+
+ugh, I better do something today or I’ll have wasted the whole week. (that’s called vacation.)
+ linkify false
+
+../sub-footer.scroll

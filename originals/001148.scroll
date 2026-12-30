@@ -1,0 +1,14 @@
+I had a couple hours the other day, so wrote a new version of my script, rss2email.
+ linkify false
+ link http://www.aaronsw.com/2002/rss2email/ rss2email
+
+If you use Unix, rss2email will let you subscribe to a list of news feeds by email, so that whenever a new update is posted, you get an email message with the full text (it even renders HTML for you!).
+ linkify false
+
+Version 2.0 is better, faster, easier, and more reliable. It supports GUIDs, Unicode, quoted-printable, and errorReportsTo and more. I’m actively maintaining it, so your feature requests and bugs are often implemented within hours!
+ linkify false
+
+And, thanks to Joey Hess, it will soon be a part of Debian, so you can get it by simply doing apt-get install rss2email (package details).
+ linkify false
+ link http://kitenet.net/~joey/ Joey Hess
+ link http://packages.debian.org/rss2email package details

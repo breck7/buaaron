@@ -1,0 +1,5 @@
+January 20, 2002
+Hmm… want to send me
+====================
+
+Hmm… want to send me mail: &lt;%radio.macros.mailTo ()%&gt;

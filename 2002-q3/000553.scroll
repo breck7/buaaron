@@ -1,0 +1,19 @@
+title Books Consume Life
+date 2002-09-01
+canonicalUrl http://www.aaronsw.com/weblog/000553
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+I’m the kind of crazy web-head who finds replacing paper book marks by storing current page numbers on a remote web-accessible-server I don’t control but can get my data out of via XML appealing. That’s probably why I like All Consuming so much.
+ linkify false
+ link http://allconsuming.net/ All Consuming
+
+All Consuming is the weblogger’s book portal. It keeps track of the most mentioned books, let’s you post commentary on books via TrackBack and has a web/db set-up which lets you keep track of which books you’ve purchased, read and are reading, with export feeds in XML and RSS.
+ linkify false
+
+For now I’ll point you to the page for Emergence, the book I read this weekend.
+ linkify false
+ link http://allconsuming.net/item.cgi?id=068486875X Emergence
+
+../sub-footer.scroll

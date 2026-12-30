@@ -1,0 +1,45 @@
+As chaunceyt pointed out, the new stimulus bill’s implementation instructions require that each government agency report the money it gives out in RSS:
+ linkify false
+ link http://groups.google.com/group/sunlightlabs/browse_thread/thread/dfd9fd76be9b6f1b chaunceyt pointed out
+ link http://www.recovery.gov/files/Initial%20Recovery%20Act%20Implementing%20Guidance.pdf implementation instructions
+
+> For each of the near term reporting requirements (major communications, formula block grant allocations, weekly reports) agencies are required to provide a feed (preferred: Atom 1.0, acceptable: RSS) of the information so that content can be delivered via subscription.
+ linkify false
+
+The document is very clear that the items in the feed can’t simply be unstructured text, but have to be reusable data, e.g.:
+ linkify false
+
+> Formula Block Grant Allocation Reports: Agencies are asked to provide Formula Block Grant Allocation information as soon as it becomes available. Data elements for the formula block grant allocation feed should include:
+ linkify false
+ bold Formula Block Grant Allocation Reports:
+
+> Data Elements | Description | Field Type
+ linkify false
+
+> Recipient Name | The name of the recipient of the award. | varchar(45)
+ linkify false
+
+> Federal Funding Amount | Amount of federal government’s obligation or contingent liability, in dollars. A negative number represents a decrease in funding. | int(11)
+ linkify false
+
+> Recipient DUNS | Unique nine-digit number issued by Dun &amp; Bradstreet to the agency. Followed by an optional DUNS Plus 4 which allows an agency to submit different bank account data for a single DUNS (Assigned by Dun &amp; Bradstreet) | char(13)
+ linkify false
+
+> […]
+ linkify false
+ italics […]
+
+And it goes on like this for several pages.
+ linkify false
+
+Pretty amazing to see a government so tech-savvy.
+ linkify false
+
+Obligatory plug: Want to see more like this? Sign up to keep in touch with the PCCC. We’re trying to get better congresspeople elected thru Internet organizing and better tools.
+ linkify false
+ link http://boldprogressives.org/ Sign up to keep in touch with the PCCC
+ bold Obligatory plug:
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here

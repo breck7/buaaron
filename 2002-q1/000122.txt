@@ -1,0 +1,5 @@
+January 17, 2002
+Python RSS Parsing Tools
+========================
+
+Jeremiah is looking for Python tools to parse RSS files. I maintain a list of RSS tools but I personally recommend Orchard for the job. It’s a nice clean program, with great hooks to expand into other file formats and already supports most forms of RSS. (I added RSS 0.9x support to it.)

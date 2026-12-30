@@ -1,0 +1,29 @@
+title How Misleading Can You Get?
+date 2003-01-05
+canonicalUrl http://www.aaronsw.com/weblog/000790
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+The RIAA has a website, musicunited.org, which among other obviously misleading statements has a page on the law that strongly implies visiting a copyrighted web page could get you a $250,000 fine and five years in jail.
+ linkify false
+ link http://www.musicunited.org/2_thelaw.html a page on the law
+
+> What the Courts Have to Say About Illegal Uploading and Downloading
+ linkify false
+ bold What the Courts Have to Say About Illegal Uploading and Downloading
+
+> […] “When a person browses a website, and by so doing displays the [copyrighted] Handbook, a copy of the Handbook is made in the computer’s random access memory (RAM), to permit viewing of the material. And in making a copy, even a temporary one, the person who browsed infringes the copyright. […]”
+ linkify false
+
+> […] If you do not have legal permission, and you go ahead and copy or distribute copyrighted music anyway, you can be prosecuted in criminal court and/or sued for damages in civil court. Criminal penalties for first-time offenders can be as high as five years in prison and $250,000 in fines.
+ linkify false
+
+Of course they omit the fact that these criminal penalties are only for those who have willfully copied more than $1000 (retail value) of material in a 180-day period. And I really hope the RAM argument is invalid; I much prefer the server makes a copy theory.
+ linkify false
+ link http://cr.yp.to/rights.html server makes a copy
+
+(Thought: if loading something into RAM is making a copy, isn’t looking at it the same? “The copy in her memory isn’t fixed, she’ll forget it soon.” Neither is RAM, it can be overwritten and will go away if the power is pulled. “The copy isn’t tangible, you can’t pick it up like you can with the RAM.” If you pick up the RAM, you’ll lose the data. “With the RAM you can make a perfect copy.” You can also remember some text and write down a perfect copy.)
+ linkify false
+
+../sub-footer.scroll

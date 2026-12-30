@@ -1,0 +1,5 @@
+* #!/bin/sh
+ linkify false
+
+echo `cat year` + 1 | bc &gt; year; make happy # Happy year-counter increment!
+ linkify false

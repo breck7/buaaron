@@ -1,0 +1,23 @@
+title Search — buaaron
+description Search the full text of Aaron Swartz's writing.
+permalink search.html
+canonicalUrl search.html
+buildHtml
+buildJson
+buildCsv
+head.scroll
+
+container 1120px
+ tag main
+ id main
+ addClass search-page
+
+h1 Search all writing
+Search the full text of all posts.
+archivePosts Posts
+ select title titleLink date text
+  printTable
+
+tableSearch
+clearStack
+homeFooter.scroll

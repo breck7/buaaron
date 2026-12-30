@@ -1,0 +1,145 @@
+title The Road to RSS 3.0
+date 2002-09-06
+canonicalUrl http://www.aaronsw.com/weblog/000574
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Edd Dumbill: RSS Moves Forward. “The goal of RSS 1.0 has been to fix some problems, provide an extensible framework for the future, and bring RSS into community ownership. […] RSS 1.0 provides a solid framework on which to build.”
+ linkify false
+ link http://www.oreillynet.com/pub/a/network/2000/08/25/magazine/rss_intro.html RSS Moves Forward
+
+Dave Winer: The Road to RSS 2.0. “And further, there’s talk all over the place about RSS 2.0, a belief that now’s the time to really get RSS on a strong foundation, one that’s solid and frozen, and at the same time extensible.”
+ linkify false
+ link http://scriptingnews.userland.com/backissues/2002/09/06#theRoadToRss20 The Road to RSS 2.0
+
+There’s been a lot of talk in the community about how RSS 2.0 is too complicated. I haven’t heard any objections, so I’m going to move ahead with the following changes that will result in RSS 3.0.
+ linkify false
+
+* 1. Remove XML. XML is just too complicated and is against the spirit of RSS, which is Really Simple Syndication. I don’t want people to have to buy one of these 200 page XML books to understand RSS. And XML sucks up bandwidth like nobody’s business. Instead, we’ll go back to RFC822-style fields. There are lots of available parsers for those.
+ linkify false
+
+* 2. Remove namespaces. Namespaces are just a waste of time. If people want to add an element to RSS, then just send it to me and I’ll add it to my list of all elements in use. This system is easy to use and doesn’t result in any wasteful URIs all over the place.
+ linkify false
+
+* 3. HTML forbidden. No one needs HTML. Email has been just fine for years before Microsoft introduce their stupid rich HTML extensions. HTML is for those loser newbies. Any intelligent Internet user deals in plain text.
+ linkify false
+
+I’ll leave some time for comment and then put up a spec. Then we’ll deploy.
+ linkify false
+
+### Resources
+ linkify false
+
+A spec is up.
+ linkify false
+ link http://www.aaronsw.com/2002/rss30 A spec is up.
+
+We also have a cool icon:
+ linkify false
+
+image ../assets/img-fa7c18f53c.png
+
+. Thanks to Mark Pilgrim for the Movable Type Template. Stoyan Zhekov has added support to phosxom 0+3i.
+ linkify false
+ link http://diveintomark.org/public/rss3_draft.tmpl Movable Type Template
+ link http://zhware.net/phosxom/phosxom3.php.txt phosxom 0+3i
+
+Feeds: Aaron Swartz: The Weblog, Dive into Mark, Sam Ruby, Vertical Hold (Patrick Berry), Around My Room, Stoyan Zhekov, Disillusion, Internet Alchemy, Raelity Bytes.
+ linkify false
+ link http://www.aaronsw.com/weblog/index.rss Aaron Swartz: The Weblog
+ link http://diveintomark.org/xml/rss3.txt Dive into Mark
+ link http://www.intertwingly.net/blog/index.txt Sam Ruby
+ link http://www.patandkat.com/pat/weblog/rss3.txt Vertical Hold (Patrick Berry)
+ link http://www.aroundmyroom.com/blog/rss3.txt Around My Room
+ link http://www.openbg.net/weblog/phosxom.php/txt Stoyan Zhekov
+ link http://disillusion.net/rss3.txt Disillusion
+ link http://internetalchemy.org/index.txt Internet Alchemy
+ link http://www.raelity.org/?flav=rss3 Raelity Bytes
+ bold Feeds:
+
+Tools: blosxom, NewsBruiser, RSSLibJ.
+ linkify false
+ link http://www.raelity.org/apps/blosxom/ blosxom
+ link http://newsbruiser.tigris.org/ NewsBruiser
+ link http://enigmastation.com/rsslibj/ RSSLibJ
+ bold Tools:
+
+Many thanks to Chris Langreiter for a REBOL parser and a K parser as well as Sean B. Palmer for this one-line Python parser: [dict(re.compile('(?s)([^\n:]+): (.*?)(?=\n[^ \t]|\Z)').findall(item)) for item in s.split('\n\n')]
+ linkify false
+ link http://www.langreiter.com/space/2002-09-06-rssFiasco a REBOL parser and a K parser
+ link http://lists.w3.org/Archives/Public/www-archive/2002Sep/0089 one-line Python parser
+ italics Many thanks
+
+### Feedback
+ linkify false
+
+Robert Brook: “Sense at last with RSS 3.0! […] Congratulations, once again, for simplicity *where it’s needed*.”
+ linkify false
+
+Thomas Scott: “*Yes*.”
+ linkify false
+
+Don Park: “a complete waste of time”
+ linkify false
+ link http://www.docuverse.com/blog/donpark/2002/09/09.html#a36 Don Park
+
+Shelley Powers: “Aaron, do we really need a computer? I mean, I have a cellphone, you have a cellphone. I pick up my phone and call you and say ‘Aaron, I have a web page. Stop what you’re doing, and go look at it.’”
+ linkify false
+
+Chris Langreiter: “genius, aaron!”
+ linkify false
+
+Andew Wooster: “Aaron is Awesome”
+ linkify false
+ link http://nextthing.org/archive.php?date=2002-09-07#8-AaronIsAwesome Andew Wooster
+
+Joey deVilla: “It’s shockingly simple, and for some reason makes me happy in my Zen places.”
+ linkify false
+ link http://www.kode-fu.com/geek/2002_09_08_archive.shtml#85434371 Joey deVilla
+
+acme: “aaron rocks”
+ linkify false
+ link http://www.scribot.com/2002/09/09.html acme
+
+Traumwind: “this one-o-mega-cool”
+ linkify false
+ link http://traumwind.tierpfad.de/blog/?detail=2002-09-09_11-26 Traumwind
+
+Simon Fell: “Aaron is skipping straight onto RSS 3.0 sounds like he’s on the right track.”
+ linkify false
+ link http://www.pocketsoap.com/weblog/2002/09/06.html#a772 Simon Fell
+
+Juri Pakaste: “Now we’re really getting somewhere. I was, you know, all frustrated and stuff with the difficulty of parsing XML. This is what we really need.”
+ linkify false
+ link http://pakaste.blogspot.com/2002_09_01_pakaste_archive.html#81274086 Juri Pakaste
+
+Nicholas Riley: “It demonstrates some unstated assumptions about the core of site syndication.”
+ linkify false
+ link http://radio.weblogs.com/0100148/2002/09/09.html#a489 Nicholas Riley
+
+Brian Donovan: “I didn’t really find it very amusing. It says a lot about AaronSw, none of it positive.”
+ linkify false
+ link http://www.monokromatik.com/veethree/?viewNewsItem=1&amp;newsitemid=444 Brian Donovan
+
+Mark Pilgrim: ” He is, of course, kidding. At least I hope he’s kidding.”
+ linkify false
+ link http://diveintomark.org/archives/2002/09/09.html#quickly Mark Pilgrim
+
+Zooko: “[…] what a reasonable proposal […] No XML, no namespaces, no HTML. Such simplicity and reasonableness were really unexpected.”
+ linkify false
+ link http://zooko.com/log.html#d2002-09-06 Zooko
+
+Ben Hammersley: “it’s too complicated for the end user. I mean, you include vowels. And pronouns. keep diggin! my version of rss 4.0 will have no words. It will be entirely in interpretive dance”
+ linkify false
+
+Kevin Burton: “RSS 3.0 is easier than sexp”
+ linkify false
+
+Chris Croome: “I can’t think of any witty things to say about RSS 3.0”
+ linkify false
+
+Sean B. Palmer: “when you can parse a language in under 100 characters of Python, you know it has to be pretty good”
+ linkify false
+
+../sub-footer.scroll

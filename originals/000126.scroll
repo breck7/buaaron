@@ -1,0 +1,16 @@
+Ken Rawlings drops a line about his new XSLT script to convert OPML (especially mySubscriptions files) into HTML. His version includes links and orange XML buttons, but isn’t as pretty (IMHO) as Joshua Allen’s original so I made a few modifications to produce my own version.
+ linkify false
+ link http://radio.weblogs.com/0101156/ Ken Rawlings
+ link http://radio.weblogs.com/0101156/opml_html.xml XSLT script
+ link http://www.netcrucible.com/xslt/opml.html Joshua Allen’s original
+ link http://radio.weblogs.com/0100663/gems/renderopml.xml produce my own version
+
+So if you’re still with me after all that (or even if you’re not) here’s the RSS feeds I’m subscribed to.
+ linkify false
+ link http://www.w3.org/2000/06/webdata/xslt?xslfile=http%3A%2F%2Fradio.weblogs.com%2F0100663%2Fgems%2Frenderopml.xml&amp;xmlfile=http%3A%2F%2Fradio.weblogs.com%2F0100663%2Fgems%2FmySubscriptions.opml the RSS feeds I’m subscribed to
+
+Thanks to Joshua, Ken and Ted.
+ linkify false
+ link http://www.netcrucible.com/blog/about.html Joshua
+ link http://www.cs.indiana.edu/~krawling/AboutMe.html Ken
+ link http://www.w3.org/People/all#ted Ted

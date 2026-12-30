@@ -1,0 +1,6 @@
+It’s great when code falls on your head. I’ve been working for days on PyChord, an implementation of the Chord algorithm in Python. Zooko just pointed me to The Circle, a very similar system already written in Python. I’m investigating it now..
+ linkify false
+ link http://cvs.plexdev.org/viewcvs/viewcvs.cgi/plex/plex/chord/ PyChord
+ link http://pdos.lcs.mit.edu/chord/ the Chord algorithm
+ link http://www.zooko.com/ Zooko
+ link http://yoyo.cc.monash.edu.au/~pfh/circle/ The Circle

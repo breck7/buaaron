@@ -1,0 +1,7 @@
+October 21, 2002
+all the features, none of the fat
+=================================
+
+Yes! Experimental build of Phoenix for Mac. “This is not an official Mozilla.org product. Please do not file bugs in Bugzilla with this build. Using this program may cause flushing, blushing, running of the mouth, high stool, and shortness of pants.”
+
+If you wanted all the cool features in Phoenix (image blocking, google searching, name and address remembering) but couldn’t stand the bloat of Mozilla, then this is for you! It doesn’t look as Aquaey as Chimera, but it’s still fun. Also check out the Pinstripe theme which makes Moz and Phoenix look more Aqua-like.

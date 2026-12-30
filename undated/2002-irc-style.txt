@@ -1,0 +1,98 @@
+undated true
+
+Date not stated
+IRC Style Guide
+===============
+
+by Aaron Swartz, because he knows better than you
+
+Proper use of /me
+=================
+
+Imagine the IRC channel is a physical place. All the people in the channel are sitting around and talking. Normally you communicate by saying things, but occasionally you communicate thru physical actions. /me is for these times when you actually act. For example:
+
+```
+* exampleBoy punches exampleGirl in the nose
+```
+
+Often /me is abused, used for things that no one could possibly see and involve no physical action. For example:
+
+```
+* exampleBoy thinks that monkey salad is the right choice here
+```
+
+Instead, simply tell people this fact:
+
+```
+<exampleBoy> Monkey salad is the right choice here
+```
+
+There are occasional things that could go either way, such as:
+
+```
+* exampleBoy thinks about exampleGirl's new program
+```
+
+It's possible that a comic-style thought bubble has appeared above your head with this thought (although unlikely). Cases like these should be used sparingly. If you're not actually doing it or saying it, people probably don't care.
+
+Another common abuse is to put a period after an action and then go into a statement. For example:
+
+```
+* examplezilla eats a sandwich. Mmmm, yummy!
+```
+
+This is wrong. Please stop.
+
+Addressing
+==========
+
+There are three main kinds of addressing. The first is when you're making a comment to someone:
+
+```
+Morbus, can you please pass me the cheese?
+```
+
+The second is when you are quoting someone, such as when transcribing a telecon or movie.
+
+```
+Jon: lifestyle is a common cause of suicide in the young
+```
+
+Quote marks indicate that this is a direct quote.
+
+```
+Tim: "I hate peanuts, they get on my nerves."
+```
+
+The third kind is when quoting a comment that was made on IRC:
+
+```
+<exampleDude> wow, like, where are the tree files?
+```
+
+Other Common Problems
+=====================
+
+- Do not include the channel name in the topic. It is implicitly included.
+- Do not use ALL CAPS, colors, or bold. It's just annoying. Especially if you're Ash.
+- By the same token, running into a wall is a tactic that should be used sparingly. Especially if you're redmonk.
+- If you're in a wild off-topic discussion with just one other person, move it to another room and announce it in the channel. If you think it may be of interest to the majority of the channel, you may /invite the channel to the new room.
+- The same goes if you're making out with the female members of the channel. Like, get a room! Especially if you're Morbus.
+
+FAQs
+====
+
+Isn't this the most boring document in existence?
+=================================================
+
+No, that's the N3 Style Guide.
+
+How come you violate these rules?
+=================================
+
+When I violate them it's for experimentation and research. When you violate them it's out of ignorance.
+
+Um, do you just wish that IRC was a MUD or MOO where you could be in multiple rooms at the same time?
+=====================================================================================================
+
+Yeah, so? What's it to you, pal?

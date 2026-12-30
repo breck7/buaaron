@@ -1,0 +1,46 @@
+Internet Mail 2000
+ linkify false
+ link http://cr.yp.to/im2000.html Internet Mail 2000
+
+## Messages
+ linkify false
+
+Messages are stored on an HTTP server and identified by their URI. HTTP's Accept: headers can be used to allow multiple message formats to compete. All implementations should support message/rfc822 for the foreseeable future.
+ linkify false
+
+## Security
+ linkify false
+
+Messages should use PGP encryption to ensure privacy.
+ linkify false
+
+## Sending
+ linkify false
+
+The protocol for a user to send a message to his ISP is to be decided.
+ linkify false
+
+## Notification
+ linkify false
+
+Recipients are identified by name@fqdn. Notification is done to host fqdn using QMTP, except that messages are the URI of the message and the envelope sender address is omitted.
+ linkify false
+ italics name
+ italics fqdn
+ italics fqdn
+
+Typically fqdn is a dynamic DNS entry pointing to the user's current IP address.
+ linkify false
+ italics Typically
+ italics is a dynamic DNS entry pointing to the user's current IP address.
+
+## Mailing Lists
+ linkify false
+
+Mailing lists are stored as a directory of messages. List messages are numbered sequentially, starting at 1. Messages are located at the concatenation of the mailing list URI and the message number. GETing the mailing list URI itself should return the number of the most recent message, with content-type text/plain.
+ linkify false
+
+A typical client will allow the user to retrieve all previous messages and then periodically check for most recent message number + 1.
+ linkify false
+ italics A typical client will allow the user to retrieve all previous messages and then periodically check for
+ italics + 1.

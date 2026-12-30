@@ -1,0 +1,14 @@
+title steve@mac.com: Steve’s Resume. AFAIK, Steve
+date 2002-01-24
+canonicalUrl http://www.aaronsw.com/weblog/000144
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+steve@mac.com: Steve’s Resume. AFAIK, Steve isn’t looking for a job. Funny! [via Woz]
+ linkify false
+ link http://homepage.mac.com/steve/Resume.html Steve’s Resume
+ link http://www.woz.org/ Woz
+ italics Funny!
+
+../sub-footer.scroll

@@ -1,0 +1,12 @@
+title Folks are commenting on my
+date 2002-01-14
+canonicalUrl http://www.aaronsw.com/weblog/000098
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Folks are commenting on my old Dublin Core in RDF Draft. Feel free to send your comments.
+ linkify false
+ link http://logicerror.com/dcrdfDraft Dublin Core in RDF Draft
+
+../sub-footer.scroll

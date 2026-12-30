@@ -1,0 +1,16 @@
+title My new server vorpal shipped
+date 2002-01-16
+canonicalUrl http://www.aaronsw.com/weblog/000113
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+My new server vorpal shipped today. Dell, after taking forever to build it and having a horribly designed website, couldn’t seem to give me the tracking number for it. Luckily I found that UPS’ website has a search mechanism that let me find it myself. So now I’m eagerly following it. (Hmm, imagine that in RSS…)
+ linkify false
+ link http://wwwapps.ups.com/etracking/tracking.cgi?InquiryNumber1=1Z423E7W4202551871&amp;TypeOfInquiryNumber=T&amp;HTMLVersion=4.0&amp;tracknums_displayed=5&amp;sort_by=status&amp;line1=1Z423E7W4202551871%2C303187891862bb0000df8eaacbedaafba7202020%2C%2C303187891862bb0000df8eaacbedaa3948202020%2CI%2C%2C20020114%2C215700%2CCACH%2CIL%2CUS%2C%2C%2C%2C%2C%2C20020114%2CHIGHLAND+PARK%2CIL%2CUS%2CGROUND%2C40.00%2CLBS%2C1%2C20020117%2C%2C%2C+%2Ctdts%2CIT%2C%2C%2C%2C%2C%2C%2C%2C%2C%2C%2C2020202020202020202020202020202020202020202020202020202020202020202020%2C2020202020202020202020202020202020202020%2C423E7W%2C%2C%2C423E7W%2C%2C%2C%2C%2C&amp;DCRError=0&amp;tdts1.x=7&amp;tdts1.y=15 eagerly following it
+ italics vorpal
+
+The last time I tracked a UPS package, I reloaded the tracking page and found that it had been delivered. Somewhat surprised, I went downstairs and opened the door and there it was!
+ linkify false
+
+../sub-footer.scroll

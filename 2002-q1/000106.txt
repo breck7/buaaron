@@ -1,0 +1,5 @@
+January 14, 2002
+Hmmph, I’m running into the
+===========================
+
+Hmmph, I’m running into the old “Canêt evaluate the expression because the name –template” hasnêt been defined.” that I got back with the very first versions of Radio. It goes away when I quit and relaunch Radio, tho. It appears to occur when I modify the site template.

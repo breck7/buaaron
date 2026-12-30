@@ -1,0 +1,17 @@
+title Slithy Reboot Log
+date 0000-01-01
+undated true
+canonicalUrl http://www.aaronsw.com/2002/slithyRebootLog
+editBaseUrl https://github.com/breck7/buaaron/blob/main/undated/
+
+../sub-header.scroll
+
+Keeping track of the uptime for my Mac:
+ linkify false
+
+code
+ 2002-03-30T10:43PM CST (counting backwards from uptime)
+ 2002-04-20T02:20PM CST (put some stupid things in the Fonts folder)
+ 2002-04-24 (hooked up to external monitor. when disconnected, brightness stopped working)
+
+../sub-footer.scroll

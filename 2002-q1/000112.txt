@@ -1,0 +1,5 @@
+January 16, 2002
+Retrospect for OS X
+===================
+
+I noticed today that Retrospect for OS X is available as a free download from Dantz’s website. It installed and ran beautifully. I tried to backup my hard drive to another machine, but I ran out of diskspace. :-(

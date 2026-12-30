@@ -1,0 +1,58 @@
+Dan J. Bernstein on time: “Don’t contribute to the Y10K problem! Thanks to my lobbying, Internet mail messages are now allowed to have 5-digit years.”
+ linkify false
+ link http://cr.yp.to/y2k.html Dan J. Bernstein on time
+
+Ugh, head that the Bush Administration wants to invade Iraq. Can we throw them out of office yet?
+ linkify false
+
+Anyone know where I can get a list of registered domain names?
+ linkify false
+
+Announcing the Creative Commons Metadata Project. Tell all your friends, but not the newspapers. Only geeky stuff in there. Our technical specification is in beta so send us your feedback.
+ linkify false
+ link http://creativecommons.org/metadata/ Creative Commons Metadata Project
+ link http://creativecommons.org/metadata/spec technical specification is in beta
+
+What does it mean when someone else wrote the exact same program you did, with the exact same tools and the exact same implementation decisions? It’s a 10-line Python script I run as a cron job that uses Orchard to grab RSS files, html2text to convert them to ASCII and then emails them to me so I can use my nice mail client as my aggregator. I keep procrastinating and not releasing it. Today I learned that Mark Pilgrim wrote the same thing with the same tools.
+ linkify false
+
+I’m parsing RSS files with expat in Python and it seems to be overly picky about character codes. It’ll choke with a fatalError (not well-formed (invalid token)) on things like Smart Quotes when IE will let them through. Is there a way to turn this pickiness off?
+ linkify false
+
+Someone once told me that down south they called the US Civil War “The War of Northern Aggression”. And at P2PCon2, Lessig made the analogy to the fight between the Hollywood and Silicon Valley, where the North(ern Californians) thought content should be free and the South thought it should be owned. So does that mean that this is the war of southern agression (or regulation)?
+ linkify false
+
+After a long night, my favorite weblogs look like this: Hack the Planet, Doc Searls, Steve Ballmer.
+ linkify false
+ link http://web.lfw.org/jminc/Jaguar/http://wmf.editthispage.com/ Hack the Planet
+ link http://web.lfw.org/jminc/Infrastructure/http://doc.weblogs.com/ Doc Searls
+ link http://web.lfw.org/jminc/Developers/http://www.microsoft.com/presspass/exec/steve/default.asp Steve Ballmer
+
+BitTorrent 3.0 is out. They’ve got a Mac OS X GUI version now that integrates with IE and finished documentation.
+ linkify false
+ link http://bitconjurer.org/BitTorrent/download.html BitTorrent 3.0 is out.
+ link http://bitconjurer.org/BitTorrent/protocol.html finished documentation
+
+Cory’s back and spewing blog pieces. Hm. Somehow I missed Mena’s photos of Disneyland. I figured I did pretty well on the Cory Doctorow Replacement Test, I blogged 5 out of 20 of the things he’s posted. I’m one quarter Cory!
+ linkify false
+ link http://boingboing.net/2002_07_01_archive.html#85300828 Cory’s back and spewing blog pieces.
+ link http://www.stupidfool.org/disneyland/ Mena’s photos of Disneyland
+
+[Image not archived]
+ linkify false
+
+Don’t forget: tomorrow morning is the day to say rabbit, rabbit.
+ linkify false
+ link http://www.harrumph.com/rabbit/ rabbit, rabbit
+
+“And don’t forget, some bunny loves you, baby!”
+ linkify false
+ italics “And don’t forget, some bunny loves you, baby!”
+
+After this incident, I’m tempted to link to one of Heather’s images just to see what will happen.
+ linkify false
+ link http://www.harrumph.com/020727.shtml this incident
+
+The funnies, though, is what happened to her own page!
+ linkify false
+ link http://www.harrumph.com/020511.shtml what happened to her own page

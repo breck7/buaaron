@@ -1,0 +1,7 @@
+December 30, 2002
+secroll
+=======
+
+secroll is a python program to allow you to securely roll an n-sided die between two parties. If you remember secure coin flipping, this is a generalization of that.
+
+If you have expertise in the area, I’d really appreciate it if you could review it and let me know what you think. I’m especially interested in hearing about bugs and security holes. Thanks!

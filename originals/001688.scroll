@@ -1,0 +1,43 @@
+image assets/img-f0ec53f576.jpg
+ caption Book cover
+
+I happen to be taking a class on sociological methods. The other day we had a section where the TA showed us how to use SPSS, a GUI statistical analysis program. Usually such computer demos are pretty boring — pull down this menu here, click this button here, and so on — but this demo was magical: it used real data.
+ linkify false
+
+The TA downloaded a listing of venture capitalists from the State of California. Then he downloaded the records of political campaign contributions from the Federal Election Commission. He merged the two files and calculated an index of party loyalty — how likely each person was to donate to the Democrats or Republicans. Then he graphed it. He found an anomaly in the data and went back and investigated it.
+ linkify false
+
+The whole performance was oddly enthralling and I went up to ask him questions afterwards. ‘So you’re interested in statistics?’ he asked me and I said yes and began to think about why. I’ve decided it’s because I like truth. If you like finding out the truth — which is often surprising — the best technique to use is science. And if you want to do serious science, sooner or later you’ll probably need statistics.
+ linkify false
+
+In the field of surprising statistics, one name comes up frequently: Steven D. Levitt. And — surprise, surprise — Levitt has a new book out, Freakonomics. (As an aside, Levitt must have a great publicist because the book has been receiving tons of hype. It’s a good book, but not as good as the hype would make it seem. [^fn1] Nonetheless, I will put this aside in reviewing it.) The book consists of a popularization of the papers of Levitt and other interesting economists.
+ linkify false
+ italics Freakonomics
+
+As a result, the book doesn’t have much of a theme but covers a bunch of bizarre topics: how school teachers and sumo wrestlers cheat, how bagel eater don’t, how real estate agents and surgeons don’t have your best interests at heart, how to defeat the Ku Klux Klan, how The Weakest Link contestants demonstrates racism, how online daters lie, how drug dealing works like McDonalds, how abortion overthrows governments and fights crime, how to be a good parent, and what you can learn from children’s names.
+ linkify false
+ italics The Weakest Link
+
+Despite his unusual interests and open mind, Levitt remains an economist and has the economist’s typical right-wing assumptions: most notably, a strong commitment to incentives and an unquestioning faith in societal order. For the former, it makes fun of criminologists by insisting the evidence that punishment deters criminals is “very strong”, but fails to provide a single citation (almost everything else in the book, even well-known facts, is scrupulously cited). For the latter, they simply assume that IQ is an accurate and inherited measure of intelligence, despite a rather glaring lack of evidence for this.
+ linkify false
+
+Furthermore, in a section that uses parental interviews to pick out which parenting techniques are most effective, the authors almost entirely ignore the possibility that parents are lying — an omission they don’t make elsewhere. For example, they find no correlation between saying that you read to your children and your children doing well in school. From this they conclude that reading doesn’t matter; a far more likely explanation seems to be that nearly all parents claim they read to their children. (Thanks to Brad Delong for this criticism.)
+ linkify false
+ link http://delong.typepad.com/sdj/2005/03/freakonomics.html for this criticism
+ italics claim
+
+But it’s still a fun and interesting book. However, I believe its most important point is one that’s not stated explicitly: that through the proper investigation of the numbers we can better understand our world.
+ linkify false
+
+- Official website
+ linkify false
+ link http://freakonomics.com/ Official website
+- Buy from Amazon
+ linkify false
+ link http://www.amazon.com/exec/obidos/ASIN/006073132X/coolbooks02/ Buy from Amazon
+
+[^fn1]: The stuff that Levitt is interested in — the reason why his book is interesting — is society, the field studied by sociology. In this sense, Freakonomics is really a sociology book. Yet its attitude toward sociologists could be parodied as “And thank goodness a sociologist risked his life by spending four years embedded with a drug gang because he managed to find a couple notebooks of business transactions that he could give to an economist!” One might expect that the picture of a drug gang resulting from four years of embedded research might be more interesting than a couple of notebooks, but apparently no.
+ linkify false
+
+Sociologists write many amazingly well-written and fascinating books, even without the help of a professional co-author, yet none of them have seen anything like the publicity this book has. I don’t think it’s a coincidence that it took an economist to write a sociology book before it could be given publicity. Sociology raises too many problematic questions about society but an economist can do somewhat interesting things while continuing to endorse the status quo. (Even Levitt’s most radical finding — that legalizing abortion cut crime rates in half — leads him to insist that the finding has no direct relevance for public policy.)
+ linkify false

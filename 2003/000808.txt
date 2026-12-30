@@ -1,0 +1,7 @@
+January 17, 2003
+802.11b Theremin (two geeky pursuits that geek well together)
+=============================================================
+
+Seth Schoen has built an theremin in shell using an 802.11b card as a sensor. How cool!
+
+In other news, the spam conference is today and the DC/SF march against war is tomorrow. (Sadly, I won’t make any of them, but at least the spam conference is being webcasted.

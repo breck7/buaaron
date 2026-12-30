@@ -1,0 +1,125 @@
+I find it pretty funny that Google thinks my PGP key is in German and offers to translate.
+ linkify false
+ link http://www.google.com/search?q=aaronsw.com%2Fpgp Google thinks my PGP key is in German
+
+I know you’re really here for the cows.
+ linkify false
+ link http://instinct.org/cows/ the cows
+
+Nat: “NOTHING pisses me off more than those endless futile arguments with Python advocates.” It goes both ways of course. I’ve been trying to rid myself of my zealotry/advocacy tendencies for a while now. (I think it’s a lot better, even though it’s still pretty bad.) [via Why I Hate Advocacy by M.J. (Plover)]
+ linkify false
+ link http://prometheus.frii.com/~gnat/yapc/2000-advocacy/slide9.html “NOTHING pisses me off more than those endless futile arguments with Python advocates.”
+ link http://www.perl.com/pub/a/2000/12/advocacy.html Why I Hate Advocacy
+
+Plover gives awesome talks like Mailing List Judo (how to get your patches accepted into Perl). There’s also the thought-provoking Design Patterns Aren’t and the hilarious Identity Function.
+ linkify false
+ link http://perl.plover.com/yak/#mjudo Mailing List Judo
+ link http://perl.plover.com/yak/#design Design Patterns Aren’t
+ link http://perl.plover.com/yak/Identity/ Identity Function
+
+Plover: Why Questions Go Unanswered (I think this is the correct answer to the hard-link question.)
+ linkify false
+ link http://perl.plover.com/Questions.html Why Questions Go Unanswered
+ link http://groups.google.com/groups?selm=1991May10.210452.28889%40ux1.cso.uiuc.&lt;br/&gt;edu this is the correct answer
+
+Raymond: How To Ask Questions The Smart Way
+ linkify false
+ link http://www.tuxedo.org/~esr/faqs/smart-questions.html How To Ask Questions The Smart Way
+
+Raymond: How To Become A Hacker
+ linkify false
+ link http://www.tuxedo.org/~esr/faqs/hacker-howto.html How To Become A Hacker
+
+Google: hack (notice how they all use the “proper definition”)
+ linkify false
+ link http://www.google.com/search?q=hack hack
+
+Hot Corners: I want a way to activate the screen saver purposefully, but my mouse falls into the corners way too often accidentally (Fitt’s Law). Maybe a gesture or a keyboard command would be better.
+ linkify false
+ link http://www.asktog.com/columns/022DesignedToGiveFitts.html Fitt’s Law
+
+OSCOM: Open Source COntent Management. Too bad I can’t make it. It’d be nice to tell them about baking and good URIs and HTTP principles and such. Another reason to go to Berkeley. (As if one was needed with the anarchists and meetingpunks around.)
+ linkify false
+ link http://www.oscom.org/ OSCOM: Open Source COntent Management
+ link http://www.cryptorights.org/cypherpunks/meetingpunks.html meetingpunks
+
+Py: A hip Python zine [Joey]
+ linkify false
+ link http://www.pyzine.com/ Py: A hip Python zine
+ link http://kode-fu.com/geek/2002_07_07_archive.shtml#85236489 Joey
+
+Get your Pyth on! a funny (does everything have to be hilarious) Get Your War On parody for Pythonistas. (includes cussin’) [Joey]
+ linkify false
+ link http://kode-fu.com/geek/images/2002_07/get_your_pyth_on.gif Get your Pyth on!
+ link http://www.mnftiu.cc/mnftiu.cc/war.html Get Your War On
+ link http://kode-fu.com/geek/2002_07_07_archive.shtml#85236489 Joey
+
+Peek-a-Booty source is available! Take that, censorware. (official site, boingboing) Peek-a-Booty lets people who get thru to censored sites by letting them go thru other peers who run Peek-a-Booty.
+ linkify false
+ link http://sourceforge.net/projects/peekabooty Peek-a-Booty source is available! Take that, censorware.
+ link http://www.peek-a-booty.org/ official site
+ link http://boingboing.net/2002_07_01_archive.html#85241400 boingboing
+
+Joey’s open letter to Gene Kan.
+ linkify false
+ link http://kode-fu.com/shame/2002_07_07_archive.shtml#85234840 Joey’s open letter to Gene Kan.
+
+Joey explains the meaning of my train dream. agl comments on it too. Is uk:crumbs a bad thing?
+ linkify false
+ link http://kode-fu.com/shame/2002_07_07_archive.shtml#85236715 Joey explains the meaning
+ link http://www.aaronsw.com/weblog/000405 train dream
+ link http://imperialviolet.org/page5.html#e97 agl comments on it too.
+
+Help stress-test BitTorrent. BitTorrent makes large downloads faster by letting you download from other people downloading. (You can download a file without looking at it. Sheesh, some people.)
+ linkify false
+ link http://66.139.73.165/ Help stress-test BitTorrent.
+ link http://bitconjurer.org/BitTorrent/ BitTorrent
+
+What?! You haven’t pledged your support for the IMS/ISC .org proposal? Be sure to spread the dot while you’re at it. Look at all those dots waiting to be lit up! If nothing else, do it for bot.
+ linkify false
+ link http://not.invisible.net/MT/mt-comments.cgi?entry_id=55;add=1 pledged your support
+ link http://trusted.resource.org/ IMS/ISC .org proposal
+ link http://not.invisible.net/dot/ spread the dot
+ link http://not.invisible.net/dot/spread/ all those dots waiting to be lit up
+ link http://not.invisible.net/signals/usr/bot/id.shtml bot
+
+Bernstein on Baking. Tinderbox tracks dependencies cleverly, but looks like it rebakes each time. Nice, it’s done a good job of making this invisible.
+ linkify false
+ link http://markBernstein.org/Jun0201.html#note_17853 Bernstein on Baking
+ italics Tinderbox tracks dependencies cleverly, but looks like it rebakes each time.
+
+I was thinking that DNS should be signed, so it could be mirrored easily and securely and found DNSSEC. How widely is this deployed? Karl Auerback (the voted-in ICANN board member) has put together some Steps to Protect DNS from evil hax0r t3rr0r1sts.
+ linkify false
+ link http://www.google.com/search?q=DNSSEC DNSSEC
+ link http://www.cavebear.com/rw/steps-to-protect-dns.htm Steps to Protect DNS
+
+Corporate Crime Explained in comic form by Tom the Dancing Bug (also at uComics). Also check out his explanation why everything that can go wrong will go wrong with essential computers systems. You may know him from the hilarious Library System Terrorizes Publishing Industry (text description). [BoingBoing]
+ linkify false
+ link http://salon.com/comics/boll/2002/07/11/boll/print.html Corporate Crime Explained in comic form
+ link http://dir.salon.com/topics/ruben_bolling/ Tom the Dancing Bug
+ link http://www.ucomics.com/tomthedancingbug/ also at uComics
+ link http://www.salon.com/comics/boll/2002/06/13/boll/print.html his explanation why everything that can go wrong will go wrong with essential computers systems
+ link http://salon.com/comics/boll/2000/08/24/boll/print.html Library System Terrorizes Publishing Industry
+ link http://pw1.netcom.com/~dplourde/cartoons/ttdb20000826.html text description
+ link http://boingboing.net/2002_07_01_archive.html#85237879 BoingBoing
+
+My TiBook is back. Woohoo! Now, what to do with it… Apple was awesome. Even though it was out of warrantee they basically replaced the entire computer ($2200 or so) for only $300. They also replaced a bum AirPort card literally overnight for free, since the computer I used it in was still under warranty.
+ linkify false
+ italics Woohoo!
+
+Farberisms are interesting turns of phrase by Dave Farber of Interesting People, the EFF (donate now! — Brad explains why (it’ll change the world!)) and potentially the accidental grandfather of Microsoft’s Palladium DRM system.
+ linkify false
+ link http://www.cis.upenn.edu/~farber/farism.htm Farberisms
+ link http://www.cis.upenn.edu/~farber/ Dave Farber
+ link http://www.interesting-people.org/archives/interesting-people/ Interesting People
+ link http://www.eff.org/ EFF
+ link http://www.eff.org/perl/join donate now!
+ link http://www.templetons.com/brad/eff.html Brad explains why (it’ll change the world!)
+
+Tim “the tool man” Taylor has an extreme webpage. (very short) [Bugzilla]
+ linkify false
+ link http://tool-man.org/ Tim “the tool man” Taylor has an extreme webpage.
+
+Free or Proprietary? The Free Software Foundation explains all.
+ linkify false
+ link http://www.gnu.org/philosophy/categories Free or Proprietary? The Free Software Foundation explains all.

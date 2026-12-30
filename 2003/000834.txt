@@ -1,0 +1,21 @@
+February 10, 2003
+explain it to me
+================
+
+Tekka, the official magazine of Mark Bernstein, launched today. I found My Friend, Hamlet and Looking At The Bauhaus very interesting. They’re intelligent and innovative looks at modern technology, drawing from classical sources in other fields. Tekka sounds like it will be quite fun to read. And, being one of Mark’s friends, I’ll have a column in it.
+
+Update: Mark Bernstein replies.
+
+Tekka starts from the assumption that the reader is smart and interested, if not knowledgable about every subject. Doing this makes for great reading. Even if you know about the subject, hearing it described without all the jargon is often insightful. This is why I love reading things by D. J. Bernstein and Richard Feynman (thoughts on the Shuttle, Danny Hillis remembers). So why don’t more people do this?
+
+Most explanations either spare the interesting details and assume I’m an idiot (“Electricity makes the car go!”) or is so full of confusing people, places, dates, and jargon that it’s unreadable (“Kristof Elect created the first cyclatonic megatactor in 1927.”).
+
+I think there’s a great need for a series of explanations from experts for smart people: I’m curious about architecture. Explain it to me. What is the underlying goal? What are the great discoveries? What are the big ideas? If written well, I think this series would be fascinating.
+
+This would not only be greatly enjoyable (I love learning new things) but also important. As we learn more, we become increasingly more specialized and we ignore the lessons other groups have learned in other contexts, since we don’t understand the language they’re explained in. We stay away from the edge where our field blends into another, and we miss out on the richness that comes from mixing technology with design, science with engineering, functionality with art. (This is where some of the most interesting stuff in Tekka comes from; translating insights from other fields. But where’s the background so we can translate insights for ourselves?)
+
+Does anybody write these things? Does anyone want to? Does anybody else want it done?
+
+For my part, I’m trying to explain everything I understand over on LogicError in this fashion. (Although it’s taking me a while, since I have little incentive to do it.) I’d love to take submissions from other people, who want to explain their field or something they love in the same way. If you’re looking for a model, a good example is the section on The Internet which links to quality explanations by me, D. J. Bernstein, and Paul Jarc.
+
+If you know of other people who explain subjects in a similar way, or want to do so yourself, email me.

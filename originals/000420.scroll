@@ -1,0 +1,115 @@
+TidBits: Collatoral Spammage 2002 - How much spam do you get?
+ linkify false
+ link http://www.tidbits.com/ Collatoral Spammage 2002 - How much spam do you get?
+
+I just rewatched the Apple 1984 commercial and noticed that the first shot is of people tubes. Wow. Always thought they were rails to climb down into the sewers where the show takes place. Brings a whole new meaning to the ad.
+ linkify false
+ link http://the.ausmac.net/ftp/Quicktime-Movies/apple-1984-commercial.mov the Apple 1984 commercial
+
+Steve Jobs on school: “And they really almost got me. They came close to really beating any curiosity out of me. […] I’ve helped with more computers in more schools than anybody else in the world and I absolutely convinced that is by no means the most important thing. The most important thing is a person.”
+ linkify false
+ link http://www.geocities.com/franktau/interviewpart1.html Steve Jobs on school
+
+‘Twas the night of the Expo and Apple gave to me… QuickTime 6, QuickTime Broadcaster (Automatic Unicast still doesn’t seem to work). I notice that Apple’s already using Jaguar-style buttons.
+ linkify false
+ link http://www.apple.com/quicktime/download/ QuickTime 6
+ link http://www.apple.com/quicktime/download/broadcaster/ QuickTime Broadcaster
+ link http://www.apple.com/quicktime/download/images/upgrade_now_jaq.gif already using Jaguar-style buttons
+
+Wow, a real live .museum domain: nyc.moma.museum. Of course, it serves up the same content as moma.org. Do any living internationalized domain names exist?
+ linkify false
+ link http://nyc.moma.museum/ nyc.moma.museum
+ link http://moma.org/ moma.org
+
+McCusker: “You are now in the future: a maze of twisty days, all alike.”
+ linkify false
+ link http://www.treedragon.com/ged/map/ti/newOct02.htm “You are now in the future: a maze of twisty days, all alike.”
+
+Went for a walk. Ravinia is beautiful this time of year. Full green trees are everywhere, surrounding small streets filled with old buildings, small stores and public parks. Ravines snake through the houses and lead down to the beautiful lake side. I don’t know why I’ve not walked around more during the day, nor why nobody else seems to — the streets were practically empty except for the loud buzzing of the gasoline-burning gardeners and one kind businessman-with-suitcase who said “hi” as he passed.
+ linkify false
+
+Sign up at the Drug Policy Alliance Action Center to be notified when the government is considering actions on drug policy. They’ll send you email notifications making it very easy to send a letter or fax to your congressman about the issues. They currently need your support to stop the RAVE bill which could give you twenty years in prison if you support drug legalization.
+ linkify false
+ link http://ga1.org/alliance/home.html Drug Policy Alliance Action Center
+ link http://ga1.org/campaign/rave stop the RAVE bill
+ link http://stallman.org/extra/billS2633.html give you twenty years in prison if you support drug legalization.
+
+US Planning to Recruit Citizen Informants Wow, this is really hard to believe. I’m tempted to move to another country. On the other hand, maybe I should sign up and file reports of our governments unamerican attempts to take away our civil liberties.
+ linkify false
+ link http://www.smh.com.au/articles/2002/07/14/1026185141232.html US Planning to Recruit Citizen Informants
+ link https://www.citizencorps.gov/citizen/jsp/volunteerform.jsp sign up
+
+What? Rainbow aqua beachballs? What was wrong with the other ones? [mosxr]
+ linkify false
+ link http://www.macosXrumors.com/images/140702/wheel.jpg Rainbow aqua beachballs
+ link http://static.userland.com/images/wmf/ball2.gif the other ones
+ link http://macosxrumors.com/ mosxr
+
+They’re looking for more Python lightning talks at OSCON. I wonder if I should give one, and if so, what on.
+ linkify false
+ link http://python.org/workshops/oscon2002/ Python lightning talks at OSCON
+
+The Python Wiki has been updated and expanded. Wiki power!
+ linkify false
+ link http://python.org/cgi-bin/moinmoin/ Python Wiki
+
+Raph writes “A link can be a URL, but it can also be an immutable hash of the content. That way, if you have the file locally, you don’t need to go to the net to resolve it.” While hashes are useful, one thing you often here in W3C circles is that local file storage should keep track of the URIs from which it got the files and cache them so. So you’d just look for the cached file with that URL instead of the one with that hash.
+ linkify false
+ link http://advogato.org/person/raph/diary.html?start=240 writes
+
+No Zooko dance videos until we get more Irby videos.
+ linkify false
+
+phenomic (doo doo de do do) Ugh, can’t believe the editor dissed the schkurdle.
+ linkify false
+ link http://www.pseudodictionary.com/phenomic phenomic
+ link http://www.aaronsw.com/2002/phenomena.wav doo doo de do do
+
+I think it’d be cool to be kidnapped and taken to Burning Man. From the boredom of school to the insanity of Black Rock City. It sounds like a book.
+ linkify false
+
+Bruce Sterling on Burning Man: “It’s all exactly backward. If you want to have a naked pagan art fair, you ought to have it in the padded comfort of a sealed, air-conditioned casino. It would be perfect for this kind of activity. If you want to divorce somebody or feed the gambling bug or lick your chops over paid nudity, then you ought to have to creep off to do that in some remote boondocks where the rest of us don’t have to witness your gross behavior. I wonder how our culture got into this oxymoronic situation. It can’t be good for us.”
+ linkify false
+ link http://www.wired.com/wired/archive/4.11/burningman_pr.html Bruce Sterling on Burning Man
+
+I think there should be a conference for people with beards, long hair and small children. I know a lot of people like that and they’re all very smart and seem to be interested in similar things. I added list of them (along with links to my bestest friends) at notabug.com.
+ linkify false
+ link http://notabug.com/ notabug.com
+
+Tom Lyon thinks we need to build a utility which delivers IPv6 over Ethernet and standardize ISPs who agree as IP-OK. This utility would simply route packets. It wouldn’t tell users what they could or could not do over the network, nor provide better service for certain kinds of packets. This is the ultimate manifestation of the end-to-end argument. [/.]
+ linkify false
+ link http://www.ipipu.org/npn.htm we need to build a utility which delivers IPv6 over Ethernet
+ link http://www.reed.com/Papers/EndtoEnd.html end-to-end argument
+ link http://slashdot.org/articles/02/07/15/1217214.shtml?tid=95 /.
+
+And thus began Free Software Foundation vs. Apple Computer.
+ linkify false
+ link http://www.joyoftech.com/joyoftech/joyimages/328.gif Free Software Foundation vs. Apple Computer
+
+The Register: Confirmed: MS to ship beefed up 802.11 security in XP SP1. They’re deploying PEAP, which is an IETF Internet-Draft, but seems to provide pretty decent security, using TLS. [Sifry]
+ linkify false
+ link http://www.theregister.co.uk/content/4/26188.html Confirmed: MS to ship beefed up 802.11 security in XP SP1
+ link http://search.ietf.org/internet-drafts/draft-josefsson-pppext-eap-tls-eap-02.txt PEAP
+ link http://www.sifry.com/alerts/archives/000085.html Sifry
+ bold Draft
+
+Myanmar makes unlicensed computer networks illegal “Offenders face seven to 15 years in jail […] Individuals can subscribe to e-mail services, but must give their passwords to authorities. […] Once licensed, the networks will be subject to checks by the ministry to allow for encrypted data to be decoded if necessary, says the order.” [Sifry]
+ linkify false
+ link http://www.boston.com/dailynews/193/economy/Myanmar_makes_unlicensed_compuP.shtml Myanmar makes unlicensed computer networks illegal
+ link http://www.sifry.com/alerts/archives/000084.html Sifry
+
+I saw a great T-Shirt at the Museum of Contemporary Art. It said “I * Chicago” except the * was the big blue dot from the IMS/ISC logo. Hm, since I have animation turned off I didn’t know that dot was animated.
+ linkify false
+ link http://www.mcachicago.org/ Museum of Contemporary Art
+ link http://trusted.resource.org/ big blue dot from the IMS/ISC logo
+
+That’s right, it’s round 3 of clicktoaddtitle, where Harpold and Sippey battle for master of the PowerPoint deck. This round is called “Truth and Beauty” and unlike the others it makes you think, not cringe.
+ linkify false
+ link http://www.clicktoaddtitle.com/ round 3 of clicktoaddtitle
+
+And if that wasn’t enough, you can watch some past games of Photoshop tennis. It’s sort of like those stories you make by going around in a circle, each person adding a bit, except done by graphic designers and far more powerful.
+ linkify false
+ link http://www.coudal.com/tennis.html Photoshop tennis
+
+I’ve been trying to play a game of tennis each day. I’ve been feeling much better, although hungrier. I’m also not getting much work done.
+ linkify false

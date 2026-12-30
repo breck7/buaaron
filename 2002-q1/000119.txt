@@ -1,0 +1,5 @@
+January 16, 2002
+Anyone know if there’s a
+========================
+
+Anyone know if there’s a “dtop”? I want something like the UNIX utilities top or ntop, except it should tell me who is using the hard drive. I get curious whenever I hear the hard drive grinding away.

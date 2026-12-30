@@ -1,0 +1,16 @@
+title Weekend Update
+date 2006-09-24
+canonicalUrl http://www.aaronsw.com/weblog/comedown2
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2006/
+
+../sub-header.scroll
+
+I lost.
+ linkify false
+ link http://meta.wikimedia.org/wiki/Election_results_2006 I lost.
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here
+
+../sub-footer.scroll

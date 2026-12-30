@@ -1,0 +1,16 @@
+title iCal!
+date 2002-09-10
+canonicalUrl http://www.aaronsw.com/weblog/000579
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+So today Apple released iCal, the Internet calendaring component of their application suite. It imports straight from Entourage, lets you publish calendars to the Web (here’s my travel calendar) and subscribe to it with one click (although they invented a new URI scheme…).
+ linkify false
+ link http://www.apple.com/ical/ iCal
+ link http://ical.mac.com/aaronsw/Travel here’s my travel calendar
+
+It integrates with Address Book (drag user to news item to invite them) and Mail (uses it to send invitations). Here at the OpenForce office, I’m converting all the Entourage users over.
+ linkify false
+
+../sub-footer.scroll

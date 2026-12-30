@@ -1,0 +1,13 @@
+September 10, 2002
+RSS 3.0 Update
+==============
+
+Thanks for all the great feedback on RSS 3.0. I’ve been in New York the past few days, but I’ll try to process it all ASAP. I’m also pushing back removing the disclaimers on the spec by 24 hours.
+
+Thanks to Sean B. Palmer, my eye in the sky, for sending me a whole batch of updates to my RSS 3.0 info page. There’s some great feedback and a new feed.
+
+Thanks to everyone for your help, it’s been a lot of fun.
+
+Watch this space for spec updates…
+
+I’ve changed it to use the language tag syntax of RFC 3066 thanks to a suggestion from Sean M. Burke.

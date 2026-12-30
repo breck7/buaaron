@@ -1,0 +1,24 @@
+Draft. [history and introduction] Send your comments.
+ linkify false
+ link http://www.aaronsw.com/weblog/000738 history and introduction
+ link mailto:rssxp@aaronsw.com Send your comments.
+ bold Draft.
+
+If you use this URI as a profile in your document, then:
+ linkify false
+ link http://www.aaronsw.com/2002/rssXP this URI
+
+- the value of the &lt;title&gt; is the title of your site
+ linkify false
+- (optional)the element with class="description" contains a short description
+ linkify false
+- each element with class="item" on your page is an item, inside which:
+ linkify false
+ - the element with class="title" is the item's title
+  linkify false
+ - everything else is the content of the item
+  linkify false
+ - the link with rel="bookmark" is the URI of the item
+  linkify false
+ - (optional) the element with class="date" is the date
+  linkify false

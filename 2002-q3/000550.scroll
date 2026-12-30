@@ -1,0 +1,40 @@
+title IMS/ISC Takes their Case to the BOGSAAT
+date 2002-08-31
+canonicalUrl http://www.aaronsw.com/weblog/000550
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+IMS/ISC: Comments on .org Preliminary Evaluation Report.
+ linkify false
+ link http://www.icann.org/tlds/org/applicant-comments/ims-isc-29aug02.htm Comments on .org Preliminary Evaluation Report
+
+> The analysis was an impressive display of committee logistics and resulted in three different rating algorithms, which fed a staff meta-algorithm, which in turn produced a summary result. Unfortunately, your code didn’t compile on our systems:
+ linkify false
+
+- There was no technical due diligence conducted as part of the evaluation. Past performance claims are not documented and no examination of code, logs, or configurations was conducted.
+ linkify false
+- The evaluation was all theory and no practice. Since the distance between theory and practice is so much smaller in theory than in practice, it is no surprise that the evaluations were able to boil complex problems down to simple metrics.
+ linkify false
+
+ICANNWatch: Old Internet Thinking RIP. “See, the problem is that Malamud’s entire essay is consumed with irrelevant Old Internet considerations like running code, technical merit, and whether it makes sense to evaluate a program without ever looking at it. This IETF-style approach to the problem of finding reasonable solutions to problems has no place in the Brave New Internet of today where expensive consulting firms decide that proposals produced by expensive consulting firms have the most merit, where merit is defined as producing familiar-looking paper.”
+ linkify false
+ link http://www.icannwatch.org/article.php?sid=927 Old Internet Thinking RIP
+
+SWITCH Comments: “This evaluation process was an All-American play.”
+ linkify false
+ link http://www.icann.org/tlds/org/applicant-comments/switch-29aug02.pdf SWITCH Comments
+
+DotOrg Foundation Comments: “Our spreadsheets demonstrate what happens when one or more errors are corrected. Scoring can shift to a startling degree.”
+ linkify false
+ link http://www.icann.org/tlds/org/applicant-comments/dotorgfoundation-29aug02.htm DotOrg Foundation Comments
+
+.Org Foundation Comments: “The NCDNHC Report stated on page 20 that The .Org Foundation “did not respond to the NCDNHC questions, nor to any other substantive questions on the list”. This is a completely false and highly prejudicial statement.” “Based on the significant inaccuracies stated as justification for our low ranking we hereby request that Gartner or the ICANN Staff re-evaluate our proposal and publish the findings.”
+ linkify false
+ link http://www.icann.org/tlds/org/applicant-comments/orgfoundation-29aug02.htm .Org Foundation Comments
+
+Organic Names Comments: “Emails that appeared to be from the subcommittees (whose identities were not known to Organic Names) were referred to ICANN to determine whether ICANN wished us to answer them. In each case, the answer was �no�.”
+ linkify false
+ link http://www.icann.org/tlds/org/applicant-comments/organic-29aug02.pdf Organic Names Comments
+
+../sub-footer.scroll

@@ -1,0 +1,21 @@
+title Standards and the Law
+date 2002-08-05
+canonicalUrl http://www.aaronsw.com/weblog/000470
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Is the W3C illegal? While reading some relatively unrelated things I found a message where djb discussed US requirements for standards bodies. The court ruled that they must “prevent the standard-setting process from being biased by members with economic interests in stifling product competition”. I wonder if you could make an argument about this and Microsoft and XML Schema…
+ linkify false
+ link http://rdfig.xmlhack.com/2002/08/05/2002-08-05.html#1028562955.897173 Is the W3C illegal?
+ link http://cr.yp.to/djbdns/namedroppers/20000204012814-28947-qmail@cr-yp-to I found a message where djb discussed US requirements for standards bodies
+ link http://caselaw.lp.findlaw.com/cgi-bin/getcase.pl?court=US&amp;vol=456&amp;invol=556 court ruled
+
+Clark v. W3C, here we come. Somebody call the EFF. ;-)
+ linkify false
+
+Meanwhile, why should you trust VeriSign as your Certificate Authority when a US court finds they’ve lied under oath!
+ linkify false
+ link http://icann.blog.us/2002/07/27.html lied under oath!
+
+../sub-footer.scroll

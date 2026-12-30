@@ -1,0 +1,113 @@
+// Site-specific behavior; shared parsers live in bu.scroll.
+
+undatedParser
+ cue undated
+ extends abstractTopLevelSingleMetaParser
+ atoms cueAtom stringAtom
+ javascript
+  buildTxt() { return "" }
+
+postDateParser
+ cue postDate
+ extends printDateParser
+ javascript
+  buildHtml() {
+   if (this.root.get("undated") === "true" || this.root.date === "0000-01-01")
+    return `<div class="printDateParser">Date not stated</div>`
+   return super.buildHtml()
+  }
+  buildTxt() {
+   if (this.root.get("undated") === "true" || this.root.date === "0000-01-01")
+    return "Date not stated"
+   return super.buildTxt()
+  }
+
+archivePostsParser
+ cue archivePosts
+ extends scrollPostsParser
+ javascript
+  get coreTable() {
+   const fs = require("fs")
+   const indexPath = this.root.path.join(this.root.folderPath, ".archive-search.json")
+   if (fs.existsSync(indexPath)) {
+    return JSON.parse(fs.readFileSync(indexPath, "utf8"))
+   }
+   return super.coreTable
+  }
+  postToRow(file) {
+   const row = super.postToRow(file)
+   const {scrollProgram} = file.file
+   if (scrollProgram.get("undated") === "true" || row.date === "0000-01-01") {
+    row.date = ""
+    row.year = ""
+   }
+   return row
+  }
+
+printArchiveParser
+ extends abstractTableVisualizationParser
+ cue printArchive
+ javascript
+  buildHtml() {
+   const fs = require("fs")
+   const indexPath = this.root.path.join(this.root.folderPath, ".archive-index.json")
+   let rows = this.parent.coreTable
+   if (fs.existsSync(indexPath)) {
+    rows = JSON.parse(fs.readFileSync(indexPath, "utf8"))
+   }
+   const groups = new Map()
+   const undated = []
+   for (const post of rows) {
+    const isUndated = post.undated || !post.date || String(post.date).startsWith("0000-") || !post.year || Number(post.year) === 0
+    if (isUndated) {
+     undated.push(post)
+     continue
+    }
+    const yearKey = String(post.year)
+    if (!groups.has(yearKey)) groups.set(yearKey, [])
+    groups.get(yearKey).push(post)
+   }
+   if (undated.length) groups.set("Undated", undated)
+   const source = [...groups].map(([year, posts]) => {
+    const isUndatedGroup = year === "Undated"
+    const items = posts.map(post => {
+     const dateLabel = isUndatedGroup ? "Undated" : this.root.dayjs(post.date).format("MMM")
+     const datetimeAttr = isUndatedGroup ? "" : this.root.dayjs(post.date).format("YYYY-MM-DD")
+     return `  a\n   href ${post.permalink}\n   addClass post-row\n   time ${dateLabel}\n    datetime ${datetimeAttr}\n   span ${post.title}\n    addClass post-title\n   span ${post.minutes} min\n    addClass read-time\n   span ↗\n    addClass row-arrow\n    aria-hidden true`
+    }).join("\n")
+    const aria = isUndatedGroup ? "Undated writing" : `Writing from ${year}`
+    return `section\n addClass year-group\n data-year ${year}\n aria-label ${aria}\n h3 ${year}\n div\n  addClass year-posts\n${items}`
+   }).join("\n")
+   const particles = this.root.concat(source)
+   const html = particles.map(particle => particle.buildHtml()).join("\n")
+   particles.forEach(particle => particle.destroy())
+   return html
+  }
+
+originalLinkParser
+ extends scrollLinkParser
+ cue originalLink
+ atoms cueAtom
+ javascript
+  get link() {
+   const url = this.root.get("canonicalUrl") || ""
+   return /^https?:\/\//.test(url) ? url : this.root.get("originalBlogUrl")
+  }
+
+viewSourceParser
+ extends editLinkParser
+ cue viewSource
+ string text View source
+ javascript
+  get link() { return this.root.filename }
+  buildTxt() { return "" }
+
+blogTextLinkParser
+ extends scrollLinkParser
+ cue link
+ javascript
+  buildTxt() { return "" }
+
+originalBlogUrlParser
+ extends abstractUrlSettingParser
+ cue originalBlogUrl

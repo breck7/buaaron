@@ -1,0 +1,9 @@
+October 22, 2002
+Sinister RSS Conspiracy
+=======================
+
+Mark Pilgrim, Sam Ruby and the Internet Archive are all in a vast underground conspiracy to validate RSS feeds.
+
+The site claims to be hosted by Bill Kearney and the server appears to be at the Internet Archive.
+
+Seriously, though: very nice work.

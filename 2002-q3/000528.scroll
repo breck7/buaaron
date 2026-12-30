@@ -1,0 +1,19 @@
+title Screen Savers on the Desktop
+date 2002-08-26
+canonicalUrl http://www.aaronsw.com/weblog/000528
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Pat Jensen has posted a cool trick for running your screen saver on your desktop. Just open a terminal, and type:
+ linkify false
+ link http://apple.slashdot.org/comments.pl?sid=38678&amp;cid=4141399 has posted a cool trick for running your screen saver on your desktop
+
+/System/Library/Frameworks/ScreenSaver.framework/Resources/ScreenSaverEngine.app/Contents/MacOS/ScreenSaverEngine -background
+ linkify false
+
+Neat. Bill Bumgarner points out that if you replace background with foreground you can see them in the foreground too. He has a prefPanel, FackBore that lets you configure all this.
+ linkify false
+ link http://www.versiontracker.com/moreinfo.fcgi?id=15965&amp;db=macosx FackBore
+
+../sub-footer.scroll

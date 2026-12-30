@@ -1,0 +1,45 @@
+September 28, 2004
+Stanford: Day 8
+===============
+
+Now came the big decision. What classes to take? Since looking for classes in topics I was interested in didn’t work too well, I decided to try a different tack. I went to the bookstore, looked for books that looked interesting, and wrote down what courses they were for. After investigating these and paring them down, I ended up with:
+
+Accelerated Computer Programming (CS106x)
+
+American Sign Language
+
+Introduction to Sociology
+
+Introduction to the Humanities: Freedom Equality Difference (required)
+
+Noam Chomsky: The Drama of Dissent
+
+Unfortunately, that’s apparently more classes than you can take. (For my own good, I guess.) So I’m going to visit them all and see if I want to drop one (apparently called “shopping”).
+
+I grab breakfast (it turns out they don’t close early, they just move the door to another side of the room — how stupid is that?) and head to my first class: CS. I wanted to take a SICP course, the MIT-based text that teaches programming through the mind-expanding LISP, but they don’t have it. The only thing close is CS107, which has CS106 has a pre-req — and, oh man, I just noticed this, Blake Ross is a TA there. So perhaps I will doom myself with more computer programming.
+
+The class in in Skilling Auditorum, which gets the excellent song Sokol Auditorium stuck in my head. The audience has a handful of girls — maybe seven out of 50-100. Still, it’s an improvement, I guess. Some might say the reason so few girls apply to CS is because of comments like those made by the kids behind me, about who would get more “hot CS girls” to sit next to them, and whether a “hot CS girl” was even possible.
+
+The class is broadcast over TV to surrounding companies, so what appears to be an auto-following camera tracks the professor overhead. Somewhere away from here (there is no room for a booth) a guy controls the lights and cuts between the various cameras in the room to produce the show live. (You can watch it, or at least I can.) Since he doesn’t seem to take questions (that’d slow things down, I guess), I’m not sure why I shouldn’t just watch the show on TV.
+
+I can sort of see why they made it a TV show. The professor talks really fast, filling his comments with humorous asides that you only get a couple minutes later, when he’s already on the next chapter. “If I could not grade, I would, but I can’t, so I won’t,” he says quickly. I want to ask him exactly what he means (can’t he just pick a grade at the end of the term to placate Stanford and get rid of all the intermediate ones? or give everyone As, like Demming?).
+
+We also learn that CS has more honor code violations than the rest of the university combined, which he attributes to the fact that they use automated software to catch them. If he doesn’t want to grade, why does he want to catch honor code violations? Apparently you can get suspended for simply showing your code to another student. Way to teach cooperation, geniuses!
+
+Apparently also unaware of the volumnous research that has shown rewards for an activity to lower the motivation to do the same activity, he offers candy to anyone who participates in class. Although, I guess if you want to train people to shut up, this isn’t such a bad strategy…
+
+Next is American Sign Language. I’m taking ASL, I tell people only half-joking, because it’s the only language where it’s not the other person’s fault that they don’t speak English. This is sort of rude, but as the world increasingly speaks English, it seems like the most efficient use of my time.
+
+Here the audience’s gender is reversed. There are almost 20 girls and only three or four guys (and even they look a little effeminate). I wonder if this is because girls (and presumably effem guys) have more empathy, and thus empathize with deaf people or something. Maybe it’s because they’re visual thinkers?
+
+It turns out the teacher to our course is actually deaf. Today we have an interpreter, but that’s for today only. (It will be interesting to see how that works out.) It turns out sign language is really a fascinating language, full of cruel puns (“pastuerized milk” is signed by moving the sign for milk past-your-eyes) and beautiful imagery. As the teacher shows us what signs mean, they translate from elegant wavings of the hands to some sort of beautiful pantomime. As she signs the words, you can truly see the events she’s describing around her. Now she’s in the car, on the phone, behind a cow, turned into a cat — it’s an amazing sight.
+
+It’s over all too soon, and as I walk back to class I begin to reflect on how I see different people. I begin to realize that however much I hate predjudice at a conscious level, I am nonetheless extemely predjudiced. At my CS class, my eyes just passed over the large number of foreign and asian students to land on mostly white ones (black ones too, occasionally). My asian neighbor tried to make conversation with me and even though he had no accent, because of his face I imagined that he did. Had he been white, there is no question I would have started talking to him about stuff, but instead I brushed him off. I begin to wonder how many people I’ve skipped over looking for places to sit in the cafeteria and elsewhere.
+
+And deaf people: despite consciously feeling sympathy for them, I’ve also treated them badly. They’re just a little weird, with their pops and grunts and handwaving. When we invest so much on getting to know people based on conversation, what do we do with people who talk different? I didn’t have these problems on the Net, where the major differentiator was whether you talked in capital letters or not.
+
+I can’t explain these predjudices — are they just the natural result of being around a lot of white people? I certainly can’t pinpoint anything in my environment as inducing such feelings. I watched the West Wing, where a deaf woman was my favorite character, Foreign faces are all over TV and movies. And yet I still behave like this. How can anyone say we’re past racism?
+
+My reverie is interrupted by the gang of LaRouchies which has formed on our campus. I try to understand what they stand for, but it’s tough to get a straight answer out of them. Still they seem nice enough, and they’re certainly dedicated and hardworking — by the time I get to my room they have distributed a pamphlet or four to every room (presumably in every dorm). They sell books like “Spawn of Satan II: The People Running the Bush Administration”, which make them sound a little crazy, but from what I’ve read they sound like pretty normal liberals.
+
+That night I head up to San Francisco for my friend Seth David Schoen’s birthday party. It’s nice being able to do these things here in California and it’s great to see all these people. Who needs friends when you’ve got baby bullet Caltrain?

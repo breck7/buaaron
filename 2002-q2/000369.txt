@@ -1,0 +1,5 @@
+June 26, 2002
+Shorter Than TinyURL!
+=====================
+
+shorl.com not only is a shorter domain name than TinyURL, they use MeRS (which they call Koremutake). Nice! They also have a log-in interface to get statistics.

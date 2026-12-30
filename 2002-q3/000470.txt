@@ -1,0 +1,9 @@
+August 5, 2002
+Standards and the Law
+=====================
+
+Is the W3C illegal? While reading some relatively unrelated things I found a message where djb discussed US requirements for standards bodies. The court ruled that they must “prevent the standard-setting process from being biased by members with economic interests in stifling product competition”. I wonder if you could make an argument about this and Microsoft and XML Schema…
+
+Clark v. W3C, here we come. Somebody call the EFF. ;-)
+
+Meanwhile, why should you trust VeriSign as your Certificate Authority when a US court finds they’ve lied under oath!

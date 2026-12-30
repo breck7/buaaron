@@ -1,0 +1,9 @@
+March 3, 2002
+Aaron’s Photo Albums
+====================
+
+I’ve started putting up photos on my website in Aaron’s Photo Albums. I’ve got photos from my trip to the UK, and some snow photos up now. I hope to put some more up soon. Technical details below.
+
+On the technical side, I’m using this as an occasion to play with Zope, which pains me because it has a lot of big things done right, but so many little things done wrong. I’m hoping Zope3 comes out better.
+
+I’m also using this as a way to generate some more RDF for RDFWeb, specifically their codepiction work (pics of me).

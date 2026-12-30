@@ -1,0 +1,12 @@
+title Anyone know if there’s a
+date 2002-01-16
+canonicalUrl http://www.aaronsw.com/weblog/000119
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Anyone know if there’s a “dtop”? I want something like the UNIX utilities top or ntop, except it should tell me who is using the hard drive. I get curious whenever I hear the hard drive grinding away.
+ linkify false
+ link http://www.ntop.org/ ntop
+
+../sub-footer.scroll

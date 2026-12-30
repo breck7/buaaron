@@ -1,0 +1,18 @@
+title Fireworks of Failure
+date 2002-08-21
+canonicalUrl http://www.aaronsw.com/weblog/000520
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+It’s 1:30AM. Hours ago, my server seemed to stop working. I could ping it, but I couldn’t do anything else. We drove over to see what was up. Load times, which had never before gone over 1.00 skyrocketed into the 100s. We went back home to pick up some more memory for it. In short, it didn’t work. I’ll spare you the gory details because I sold them to ABC for a Sunday-night TV movie, but I’m allowed to hype it so I’ll just say that everything broke. Repeatedly.
+ linkify false
+
+I suspect the reason was that the new warchalking site was featured on TechTV (and BoingBoing), which caused a flood of visitors to my poorly-tuned Scoop site. I was TechTVdotted. Now I know why Matt wanted to get this warchalking thing off his hands real fast.
+ linkify false
+
+I think I have a small idea what it’s like to be Evan now. This is not what I want to be when I grow up.
+ linkify false
+ link http://www.evhead.com/ Evan
+
+../sub-footer.scroll

@@ -1,0 +1,14 @@
+title Fancy Stats-Man
+date 2002-02-07
+canonicalUrl http://www.aaronsw.com/weblog/000161
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+I’ve just added Aaron Swartz: The Stats, thanks to Mark Pilgrim’s awesome sitestats.py software. It was easy to install, only took a few modifications and works beautifully. Thanks!
+ linkify false
+ link http://www.aaronsw.com/stats/ Aaron Swartz: The Stats
+ link http://diveintomark.org/archives/00000079.html Mark Pilgrim’s awesome sitestats.py
+ italics Thanks!
+
+../sub-footer.scroll

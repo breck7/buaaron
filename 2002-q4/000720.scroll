@@ -1,0 +1,30 @@
+title The Case for Source Code Escrow
+date 2002-11-07
+canonicalUrl http://www.aaronsw.com/weblog/000720
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q4/
+
+../sub-header.scroll
+
+Lessig’s latest post, please, no philosophy, explains why he thinks source code escrow is important. Here’s a reformulation of the argument:
+ linkify false
+ link http://cyberlaw.stanford.edu/lessig/blog/archives/2002_11.shtml#000597 please, no philosophy
+
+* 1. Copyright law restricted copies, but in return required that the government hold onto a copy and let others make copies when that copyright expired.
+ linkify false
+
+* 2. Now copyright law restricts modifications too. In return, it should require that the government let others make copies when the copyright expires.
+ linkify false
+
+* 3. With books, it’s not so difficult to make modifications from the printed copy. But with software, it’s nearly impossible: you’ll probably end up rewriting much of the source code to get things to work right.
+ linkify false
+
+[3a. Some have suggested this is analogous to making writers give their brains to the public. This is wrong: writers already distribute their work in a form that’s easy to modify—a form that’s rarely different from what the writer used themselves.
+ linkify false
+
+3b. A better analogy is that of an architect’s plans: you can “reverse-engineer” a building (take pictures, walk around, maybe punch some holes in the walls) but if you want to modify it and make a derivative building, you’ll probably end up recreating the plans and adding your modifications.]
+ linkify false
+
+* 4. To best let others make modifications of software, the government must ensure that the source code is made available when the copyright is up. The best way to do this is with source code escrow.
+ linkify false
+
+../sub-footer.scroll

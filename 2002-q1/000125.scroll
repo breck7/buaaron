@@ -1,0 +1,11 @@
+title Hmm… want to send me
+date 2002-01-20
+canonicalUrl http://www.aaronsw.com/weblog/000125
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Hmm… want to send me mail: &lt;%radio.macros.mailTo ()%&gt;
+ linkify false
+
+../sub-footer.scroll

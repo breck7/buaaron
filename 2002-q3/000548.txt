@@ -1,0 +1,13 @@
+August 30, 2002
+Spring has Sprung!
+==================
+
+[Image not archived]
+
+User Creations: Spring. Available now for OS X. Has problems on Jaguar.
+
+If you’re lucky, you should be able to drag and drop my image on the left to your Spring canvas.
+
+Rael has more (and more insightful!) comments.
+
+Spring and Tinderbox need to get together, methinks. I think it’d be cool to see all this stuff on one backend, like BFS. You could use Spring’s visual interface, iTunes/Find/Mail’s list/search interface, etc. all as different views on the same data.

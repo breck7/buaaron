@@ -1,0 +1,29 @@
+July 14, 2002
+the circle of life continues
+============================
+
+I wonder if it’s just me, but I’m seeing a lot of project-oriented wikis popping up. Maybe wikis are hitting their prime, just like weblogs have. Wikis in the New York Times, anyone? Ooh, they’re already there, thanks to Steven Johnson. Hm, warwikis… and wiki wars.
+
+Neat. Raph and Bram came up with the same idea I did about a proof repository. It’d be interesting to see if they actually made it happen. I wish I could help, but I think I need to study math quite a bit more.
+
+Poor Matt is having even worse server luck than me. Best wishes and a happy third birthday.
+
+Reading back thru my weblog I realized that my writing is really awful. Bleech.
+
+Hillary Rosen speaks the truth! UserFriendly connects the dots between file sharing and the economy.
+
+Wow, the famed John C. Dvorak writes to Joey complaining about some rude things Joey recently wrote about Dvorak. Hm, if I link to this comic that calls Dvorak a monkey will I get an email too? Dvorak’s rants are so non-sensical that I never bother mentioning them.
+
+Teresa Nielsen Hayden has an awesome list of weird videos. Of course, she left out the famous sheep video.
+
+As Hixie and Blake Ross have hinted, David Hyatt is moving to Apple. This should get the rumor mill churning again about that iBrowser, since Hyatt is one of the leads on Mozilla.
+
+We got our tangerine iMac fixed and set it up as a software base station with the hopes that it will support AppleTalk and allow us to print. Unfortunately the software base station doesn’t support AppleTalk. Doh!
+
+Bwahaha: “Glenn fears for his job, as Aaron is bound to take over the whole CC enterprise - ha ha.” - Bag and Baggage. So that’s why they’re being so nice. ;-) Wes cracked that I’d rename it to the Semantic Commons.
+
+Don’t you hate it when… you try and update the operating system on your server but you accidentally hit the reset switch in the middle causing the machine to reboot and fsck to seriously fail forcing a manual fsck causing several hours of downtime?
+
+Zooko is back! Zooko is back! (AaronSw does the Zooko dance.)
+
+While one TiBook is (re)born, another dies. We send our condolences.

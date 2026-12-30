@@ -1,0 +1,9 @@
+November 5, 2002
+Quality Software
+================
+
+I’ve put together a list of Quality Software Designers. Funny how all the software either runs on OS X or UNIX (including OS X). [More things in my recently reorganized archive.]
+
+I have really high standards, which seems to frustrate and annoy some other people. For example, I’m getting yelled at now for complaining that the new round of RDF specs doesn’t meet my standards. I’m not really sure what to do about it.
+
+I’ve also got a series of Web tests. Does your browser: support stying of HTML namespaces? support the HTML quote tag? support dynamic text? Each page has an opportunity to send in your results.

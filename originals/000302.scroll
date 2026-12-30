@@ -1,0 +1,7 @@
+TinyURL.com - where tiny is better! [via MarkF]
+ linkify false
+ link http://tinyurl.com/ TinyURL.com - where tiny is better!
+ link http://boingboing.net/2002_05_01_archive.html#85124180 MarkF
+
+Not only are these URLs shorter than MakeAShorterLink, but they’re real redirects, and even let you point deeper inside a site. For example, if you set up your site to be http://tinyurl.com/3 then you can use http://tinyurl.com/3/my-links-page.html to link to your links page.
+ linkify false

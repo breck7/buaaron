@@ -1,0 +1,5 @@
+September 4, 2002
+MAKE RSS FAST!!!
+================
+
+mnot: RSS Tutorial for Content Publishers and Webmasters. “This tutorial explains the features and benefits of a Web format called RSS, and gives a brief technical overview of it. The reader is assumed to have some familiarity with XML and other Web technologies. It is not meant to be exhaustive; for more information, see the ‘More Information about RSS’ section.”

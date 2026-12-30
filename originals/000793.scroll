@@ -1,0 +1,31 @@
+Source code to Safari’s HTML renderer: WebCore (announcement and list of changes). Hopefully 3rd-party apps (NNWL, WebDesktop) will use this.
+ linkify false
+ link http://developer.apple.com/darwin/projects/webcore/ WebCore
+ link http://lists.kde.org/?l=kfm-devel&amp;m=104196912316326&amp;w=2 announcement and list of changes
+ link http://ranchero.com/software/netnewswire/ NNWL
+ link http://www.panic.com/~stevenf/mt/archives/000136.php#000136 WebDesktop
+
+The Apple X Server: X11 for Mac OS X. Awesome!
+ linkify false
+ link http://www.apple.com/macosx/x11/ X11 for Mac OS X
+ italics Awesome!
+
+Funny AlBook commercial: Big and Small.
+ linkify false
+ link http://www.apple.com/hardware/video/powerbookg4bigandsmall.html Big and Small
+
+Safari made me realize that I really don’t like tabbed browsing; I was just using it because everyone else liked it so much. (Update: Or maybe it was because Chimera is so slow otherwise. Either way, another point to mpt.)
+ linkify false
+ link http://www.apple.com/safari/ Safari
+ link http://improbable.org/chris/?ID=95 because Chimera is so slow otherwise
+ link http://mpt.phrasewise.com/2002/07/03#a292 another point to mpt
+ bold Update:
+
+On the other hand, I do like spell checking in text-edit forms like this one! :-)
+ linkify false
+
+Do you have a copy of Keynote? Email me, I have a few questions. Also, if you’re at Macworld, be sure to pick up a Panic CD.
+ linkify false
+ link http://www.apple.com/keynote/ Keynote
+ link mailto:keynote@aaronsw.com Email me
+ link http://www.panic.com/goodies/macworld/ pick up a Panic CD

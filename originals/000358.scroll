@@ -1,0 +1,13 @@
+[Image not archived: Cloudmark Logo]
+ linkify false
+
+The folks behind the free-software razor have teamed up started a new company: cloudmark. They’ve build Cloudmark SpamNet, a plugin for Outlook that lets Windows users get in on the spam-filtering fun. Now all they need to do is build in SpamAssassin…
+ linkify false
+ link http://razor.sourceforge.net/ razor
+ link http://www.cloudmark.com/ cloudmark
+ link http://www.cloudmark.com/products/spamnet/ Cloudmark SpamNet
+ link http://spamassassin.sourceforge.net/ SpamAssassin
+
+Wait, Deersoft Inc. is developing SpamAssassin Pro, an Outlook plugin that uses SpamAssassin.
+ linkify false
+ link http://www.deersoft.com/sp_pro.html SpamAssassin Pro

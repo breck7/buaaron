@@ -1,0 +1,38 @@
+title Products That Should Exist
+date 2006-12-29
+canonicalUrl http://www.aaronsw.com/weblog/buildme
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2006/
+
+../sub-header.scroll
+
+A free Gmail clone. A lot of people I know use Gmail for email. It’s not because they don’t have access to servers or can’t afford a couple gigabytes of disk space. It’s because Gmail is simply the best interface for email out there right now. It’d be even better if it was free software, though.
+ linkify false
+ bold A free Gmail clone.
+
+The biggest problem with Gmail is that you can’t run it offline. But if it was free software, you could run it on your local machine and use it even when not connected to the net. This would also have the nice benefit of making it much faster for the user. Some synchronization code would be necessary, but it’d be worth it.
+ linkify false
+
+Gmail isn’t all that complicated; this really shouldn’t be that hard.
+ linkify false
+
+A nice OS X Tor interface. I’ve talked to a bunch of people who would like to use Tor, but find it just too complicated. Ideally, the interface should be very simple. You download the Tor binary and double-click it to start using Tor and quit out to stop. And so that you know it’s working, it’ll have a little window that will show you the names of servers you’re connected to.
+ linkify false
+ bold A nice OS X Tor interface.
+
+OS X has APIs for changing the system preferences; just use those to set the SOCKS server properly. Tor has APIs for finding out when you connect to a server, use those to set the display. For a decent Mac programmer, this can’t be more than a day’s worth of work, but it’d make Tor vastly more usable.
+ linkify false
+
+Decent backup software. I’ve already written about this. It still hasn’t happened.
+ linkify false
+ link http://www.aaronsw.com/weblog/lazybackup already written about this
+ bold Decent backup software.
+
+If anyone’s interested in building any of these, let me know and perhaps we can work something out.
+ linkify false
+ link mailto:me@aaronsw.com let me know
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here
+
+../sub-footer.scroll

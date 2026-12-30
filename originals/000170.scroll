@@ -1,0 +1,33 @@
+CodeCon 2002 (blog entry) is now over. After three days of presentations from friends and fellow hackers, I now know what most of them sound like and what some of them look like. Plus there are a bunch of cool goodies…
+ linkify false
+ link http://codecon.deor.org/ CodeCon 2002
+ link http://www.aaronsw.com/weblog/000166 blog entry
+ link http://codecon.deor.org/schedule.html three days
+ link http://codecon.deor.org/program.html presentations
+
+After getting slashdotted, jwz has pulled the audio archive… maybe someone will offer to help host using BitTorrent, one of the P2P file swarming tools presented at the conference.
+ linkify false
+ link http://slashdot.org/comments.pl?sid=28189&amp;cid=3028647 slashdotted
+ link http://www.jwz.org/ jwz
+ link http://cerebrum.dnalounge.com/archive/ pulled the audio archive
+ link http://bitconjurer.org/BitTorrent/ BitTorrent
+
+Meanwhile, when the CodeCon folks decided to host the Freedom Server 2.x source code and got slashdotted themselves, Ryan of Sealand/HavenCo pulled their access to his server (where CodeCon.org is hosted) and refused to give up the domain name. The site was moved to codecon.deor.org in the middle of the conference. Ryan plans to use the CodeCon name for a set of conferences run the way he wants them to be run.
+ linkify false
+ link http://www.linuxfund.org/mirrors/codecon/goodies/freedom/ host the Freedom Server 2.x source code
+ link http://www.venona.com/rdl/ Ryan
+ link http://www.sealandgov.com/ Sealand
+ link http://www.havenco.com/ HavenCo
+ link http://www.codecon.org/ CodeCon.org
+ link http://codecon.deor.org/ codecon.deor.org
+
+The interesting parts of the conference were the unscheduled bits. The Freedom source code release, Eric Hughes revealing that the he posted the RC4 source code to sci.crypt from a diskette he received in the mail and Tinfoilhat Linux (a Linux distro for really paranoid people).
+ linkify false
+ link http://groups.google.com/groups?selm=3555ls%24fsv%40news.xs4all.nl RC4 source code
+ link http://tinfoilhat.cultists.net/ Tinfoilhat Linux
+
+The panels were also interesting, and revealed the hacker value system on display. The first night was “Money: Do we need it?” where hackers explained they just wanted a way to hack on their code with a nice machine and fast Internet connection and not starve. The second night was “Legality: Could we be in trouble?” where hackers explained how they dodged the less-liked parts of the law.
+ linkify false
+
+Overall, CodeCon was an insightful look into the hackers who are developing today’s interesting software. Now we just need to find a way to keep them developing it.
+ linkify false

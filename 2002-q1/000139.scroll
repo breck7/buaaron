@@ -1,0 +1,12 @@
+title Scoble blogs the Blogger Pro
+date 2002-01-24
+canonicalUrl http://www.aaronsw.com/weblog/000139
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Scoble blogs the Blogger Pro demo.
+ linkify false
+ link http://radio.weblogs.com/0001015/stories/2002/01/22/scoblesNotesFromTheBloggerProDemo.html blogs the Blogger Pro demo
+
+../sub-footer.scroll

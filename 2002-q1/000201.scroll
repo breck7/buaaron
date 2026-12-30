@@ -1,0 +1,13 @@
+title Aaron Swartz Movies
+date 2002-03-25
+canonicalUrl http://www.aaronsw.com/weblog/000201
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Introducing: Aaron Swartz Movies, proving my insanity once again. Let me know what you think.
+ linkify false
+ link http://www.aaronsw.com/movies/ Aaron Swartz Movies
+ link mailto:me@aaronsw.com Let me know
+
+../sub-footer.scroll

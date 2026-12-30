@@ -1,0 +1,15 @@
+title Local Wireless
+date 2002-05-26
+canonicalUrl http://www.aaronsw.com/weblog/000297
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q2/
+
+../sub-header.scroll
+
+I’d been seeing a second wireless network in my Airport menu so I finally got around to investigating. I opened up my iBook, launched tcpdump and MacStumbler and started walking. Locating base stations is harder than you might expect, but finding that they exist sure is easy. In the one-block radius around my house I found three base stations (not including my own)! I live in a small suburb with not a lot of people so I was blown away.
+ linkify false
+ link http://homepage.mac.com/macstumbler/ MacStumbler
+
+Now I’m left wondering what to do next. Any ideas?
+ linkify false
+
+../sub-footer.scroll

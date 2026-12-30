@@ -1,0 +1,16 @@
+title secroll
+date 2002-12-30
+canonicalUrl http://www.aaronsw.com/weblog/000780
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q4/
+
+../sub-header.scroll
+
+secroll is a python program to allow you to securely roll an n-sided die between two parties. If you remember secure coin flipping, this is a generalization of that.
+ linkify false
+ link http://www.aaronsw.com/2002/secroll.py secroll
+ link http://www.aaronsw.com/weblog/000218 secure coin flipping
+
+If you have expertise in the area, I’d really appreciate it if you could review it and let me know what you think. I’m especially interested in hearing about bugs and security holes. Thanks!
+ linkify false
+
+../sub-footer.scroll

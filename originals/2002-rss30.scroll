@@ -1,0 +1,252 @@
+Introduction (you should probably read it first). This spec is not yet finalized. Feedback appreciated.
+ linkify false
+ link http://www.aaronsw.com/weblog/000574 Introduction
+ link http://www.aaronsw.com/weblog/000574 it
+ italics This spec is not yet finalized. Feedback appreciated.
+
+## Format
+ linkify false
+
+An item consists of a series of lines separated by "\n".
+ linkify false
+ bold item
+ bold lines
+
+Each line is a series of letters, numbers, "-", "." or "_" (called the name) followed by ": " followed by a series of characters (called the value). No two lines should start with the same name. If a line starts with a space or tab character, then it is a continuation of the value on the previous line. The newline in between is preserved. UTF-8 encoding is always used.
+ linkify false
+ bold line
+ bold name
+ bold value
+
+An item ends at the first blank line (that is, a line with no characters).
+ linkify false
+
+## Document
+ linkify false
+
+An RSS 3.0 document consists of one head item followed by zero or more body items.
+ linkify false
+
+### Head
+ linkify false
+
+The head is an item. Names for the lines are globally assigned. Names are case-insensitive. The assigned names are:
+ linkify false
+ bold item
+
+* title
+ linkify false
+
+* description
+ linkify false
+
+* link
+ linkify false
+
+generator
+ linkify false
+
+errorsto
+ linkify false
+
+creator
+ linkify false
+
+created
+ linkify false
+ link #created created
+
+last-modified
+ linkify false
+
+language
+ linkify false
+
+rights
+ linkify false
+
+license
+ linkify false
+
+guid
+ linkify false
+
+uri
+ linkify false
+
+subject
+ linkify false
+
+Most properties refer to the whole feed in adddition to the item. i.e. last-modified is the last-modified date of the feed.
+ linkify false
+
+## Body
+ linkify false
+
+The body is a series of zero or more items. Names for the lines are globally-assigned and case-insensitive. The assigned names are:
+ linkify false
+
+* title
+ linkify false
+
+* description
+ linkify false
+
+* link
+ linkify false
+
+generator
+ linkify false
+
+creator
+ linkify false
+
+created
+ linkify false
+ link #created created
+
+last-modified
+ linkify false
+
+language
+ linkify false
+
+rights
+ linkify false
+
+license
+ linkify false
+
+guid
+ linkify false
+
+uri
+ linkify false
+
+subject
+ linkify false
+
+## Tokens
+ linkify false
+
+* title
+ linkify false
+ bold title
+
+The title of the item.
+ linkify false
+
+* description
+ linkify false
+ bold description
+
+A short description of the item.
+ linkify false
+
+* link
+ linkify false
+ bold link
+
+A link to the item.
+ linkify false
+
+generator
+ linkify false
+ bold generator
+
+The person or program that generated the item.
+ linkify false
+
+errorsto
+ linkify false
+ bold errorsto
+
+An email address, optionally followed by a space and a name, of the person to send error reports about the feed to.
+ linkify false
+
+creator
+ linkify false
+ bold creator
+
+An email address, optionally followed by a space and a name, of the person who created the item.
+ linkify false
+
+created The date (in W3CDTF format) the item was created.
+ linkify false
+ id created
+ link http://www.w3.org/TR/NOTE-datetime W3CDTF format
+
+last-modified
+ linkify false
+ bold last-modified
+
+The date (in W3CDTF format) the item was modified.
+ linkify false
+ link http://www.w3.org/TR/NOTE-datetime W3CDTF format
+
+language
+ linkify false
+ bold language
+
+The language of the item, using the language tag format specified in RFC 3066.
+ linkify false
+ link http://www.ietf.org/rfc/rfc3066.txt RFC 3066
+
+rights
+ linkify false
+ bold rights
+
+The copyright statement for the item.
+ linkify false
+
+license
+ linkify false
+ bold license
+
+A URI for the copyright license of the item.
+ linkify false
+
+guid
+ linkify false
+ bold guid
+
+A globally unique identifier for the item.
+ linkify false
+
+uri
+ linkify false
+ bold uri
+
+A globally unique identifier in the form of a URI for the item.
+ linkify false
+
+subject
+ linkify false
+ bold subject
+
+The topic of the item.
+ linkify false
+
+## Example
+ linkify false
+
+code
+ title: RSS 3.0 News
+ description: Latest updates on RSS 3.0.
+ link: http://www.aaronsw.com/2002/rss30
+ creator: me@aaronsw.com Aaron Swartz
+ errorsTo: me@aaronsw.com Aaron Swartz
+ language: en-US
+ 
+ title: Spec Introduced
+ created: 2002-09-06
+ guid: 00795648-C1E0-11D6-9AA6-003065F376B6
+ description: 
+  The spec was introduced to the world.
+  
+  A few people noticed.
+ 
+ Title: Zooko Likes It
+ Created: 2002-09-06
+ GUID: 0894CB2F-C1E0-11D6-9649-003065F376B6
+ Description: Zooko says he likes the spec.

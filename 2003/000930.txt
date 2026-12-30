@@ -1,0 +1,19 @@
+May 21, 2003
+RFC: Annals of Planet Hacking
+=============================
+
+Elevator pitch: CodeCon in writing.
+
+A peer-reviewed journal on the Web, with articles that describe the details of your latest hack (what? why? how? lessons?) in relaxed technical language. I expect articles to be sorta like written CodeCon presentations: geeky, detailed, and raw.
+
+I’ve got a real rough mockup of what the site would look like. Abstracts on the left (these are made up), paragraph summaries of interesting hacks on the right (these are real). A navbar with About, Archives, and Contribute.
+
+So here’s what I’m looking for (email me!):
+
+Your thoughts: good idea? bad idea? suggestions? criticisms?
+
+Names: got a better one? like this one? hate this one?
+
+Volunteers: I need designers, writers, editors, reviewers, etc.
+
+Once again, email me!

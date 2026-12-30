@@ -1,0 +1,15 @@
+title rfc822 has no chance to survive. take your mime.
+date 2002-08-13
+canonicalUrl http://www.aaronsw.com/weblog/000505
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+I put together Aaron’s Internet Mail 2000 Proposal earlier today for the im2000 list. It was sort of fun. Someone complained that the message URIs were “security through obscurity” so I did some fun calculations:
+ linkify false
+ link http://www.aaronsw.com/2002/im2000 Aaron’s Internet Mail 2000 Proposal
+
+> A relatively small 20-character string (like EzYlONo9JI3hnffmyLl8) provides for 7e+35 possibilities. Even if everyone in the world sent 1000 email messages every day for 100 years and stored them all on the same server, you’d still only have a .0000000000000000003 chance of guessing a valid number.
+ linkify false
+
+../sub-footer.scroll

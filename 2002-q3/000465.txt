@@ -1,0 +1,25 @@
+August 3, 2002
+miller reminds you to think when you link
+=========================================
+
+The Toaster Tinkers or What’s Wrong With Proprietary Software is an article I wrote about the analogy between software hackers and mechanical tinkerers. Something RMS said at OSCON made me realize that physical things were a good metaphor for the free software movement. In the physical world, things are almost always open for inspection, but we lost this with computers. This is clearly extremely valuable and it’s the goal of the free software movement to win it back.
+
+It’s a little odd that the Open Source Intiative comes up first when you search Google for free software movement.
+
+Casey West: HighWLAN: A Driving Wireless Network. “I was on a mission. Create the first documented case of 802.11b networking at 85, scratch that, 65 mph. The most important goal of this project was to create a usable, local network between multiple vehicles.” Yes, the Perl people are this crazy.
+
+Neat, Dave Bayer, the math advisor for A Beautiful Mind was Mark Bernstein’s roomate. There was a great article about him in the New Yorker. [Thanks to Dreamworks SKG Fansite Gladiator for the link.]
+
+Don’t link to us! is a weblog that catalogs stupid linking policies. It’s scary how many there are.
+
+David P. Reed: NSA Blocked Internet Crypto. “The NSA itself, in 1976-77, blocked a fully worked out end-to-end encryption approach created at MIT for TCP.”
+
+Wired News: Women of Defcon. “Flash a bit of nip at a Defcon vendor and you can basically get whatever you want for free. I think it’s so weird that some chicks have a problem with that.” “You have to prove you have coding skills every time you meet a new person at Defcon. Eventually, attending these shows just became a major effort for me, so I don’t go any more. I know a lot of women who feel the same way.”
+
+Mac OS X users: Security Update 2002-08-02 is out. Includes Apache, OpenSSH, OpenSSL, mod_ssl, SunRPC.
+
+I got the Bernard Shifman spam today.
+
+A fun game: one person closes their eyes, the other runs around. The first tries to follow. Everything looks so different when you’re blind.
+
+I came up with two pieces last night, need to write them. I think people will find them interesting.

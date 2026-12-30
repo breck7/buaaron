@@ -1,0 +1,19 @@
+title Aaron’s Censorware
+date 2003-07-06
+canonicalUrl http://www.aaronsw.com/weblog/000998
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+Ed Felten half-seriously suggests that we create censorware that doesn’t overblock and has an open list, so that US libraries who want to receive federal funding can do so without unduly harming free speech. (A recent Supreme Court ruling says that the CIPA law which makes having censorware a condition of federal funding is constitutional.)
+ linkify false
+ link http://www.freedom-to-tinker.com/archives/000412.html half-seriously suggests that we create censorware
+
+Up for the challenge, I’ve written a simple censorware program (the censor code is only a couple of lines): censor.py
+ linkify false
+ link http://www.aaronsw.com/2002/censor/ censor.py
+
+By default it only blocks www.microsoft.com, but the list is adjustable.
+ linkify false
+
+../sub-footer.scroll

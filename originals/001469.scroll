@@ -1,0 +1,11 @@
+Knuth: Open Letter to Condolezza Rice
+ linkify false
+ link http://www-cs-faculty.stanford.edu/~knuth/rice.html Knuth: Open Letter to Condolezza Rice
+
+> When I knew you at Stanford I had the greatest admiration for your abilities and good sense. (And I was disappointed that we never were able to get together to play four-hands music.) But now I cannot help but express to you my chagrin that the warm feelings I once had have basically evaporated. I hope you can pause to try to understand why this might be the case.
+ linkify false
+
+Donald Knuth is the widely-respected author of the classic series The Art of Computer Programming. Condolezza Rice is the National Security Advisor to President Bush.
+ linkify false
+ italics Donald Knuth is the widely-respected author of the classic series
+ italics Condolezza Rice is the National Security Advisor to President Bush.

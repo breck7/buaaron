@@ -1,0 +1,5 @@
+January 14, 2002
+I just completed a major
+========================
+
+I just completed a major switchover on the RSS feeds I provide. I hope I didn’t break anything, but if you experience problems, please let me know. The move was necessary to alleviate some scaling issues I was having.

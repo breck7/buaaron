@@ -1,0 +1,22 @@
+title Quality Software
+date 2002-11-05
+canonicalUrl http://www.aaronsw.com/weblog/000717
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q4/
+
+../sub-header.scroll
+
+I’ve put together a list of Quality Software Designers. Funny how all the software either runs on OS X or UNIX (including OS X). [More things in my recently reorganized archive.]
+ linkify false
+ link http://www.aaronsw.com/2002/qualitySoftware Quality Software Designers
+ link http://www.aaronsw.com/2002/ More things in my recently reorganized archive
+
+I have really high standards, which seems to frustrate and annoy some other people. For example, I’m getting yelled at now for complaining that the new round of RDF specs doesn’t meet my standards. I’m not really sure what to do about it.
+ linkify false
+
+I’ve also got a series of Web tests. Does your browser: support stying of HTML namespaces? support the HTML quote tag? support dynamic text? Each page has an opportunity to send in your results.
+ linkify false
+ link http://www.aaronsw.com/2002/HTMLnamespaces support stying of HTML namespaces
+ link http://www.aaronsw.com/2002/htmlquotes support the HTML quote tag
+ link http://www.aaronsw.com/2002/testjs support dynamic text
+
+../sub-footer.scroll

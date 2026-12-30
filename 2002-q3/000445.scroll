@@ -1,0 +1,48 @@
+title Carl Malamud: NetTopBox
+date 2002-07-25
+canonicalUrl http://www.aaronsw.com/weblog/000445
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Carl Malamud’s giving a status report on the NetTopBox project. (Slides, O’Reilly Page)
+ linkify false
+ link http://mappa.mundi.net/pub/docs/ntb/2002_oscon/ Slides
+ link http://conferences.oreillynet.com/cs/os2002/view/e_sess/2528 O’Reilly Page
+
+Does an overview of IMS. “We look for an artificially constrained marketplace that stops us as engineers.” Domain names: “We’d like to see the value of that industry decrease significantly.” Core technologies: “Lot of work on annotation, etc.”
+ linkify false
+
+SetTopBox industry: “totally closed environment”. “smack of the 1970s […] mainframe-style of programming” They were frustrated that the computers in their house weren’t controllable. Why? Consumers are dumb so the things need to be dumbed-down and totally closed. Managers are convinced PCs will go away and people will start using these set top boxes.
+ linkify false
+
+He rails against Gemstar. He’s really passionate about this.
+ linkify false
+
+How do I find the best media out there? Who are the mavens? What’s the best Sinatra movie?
+ linkify false
+
+So what can they do about it? Scrape schedules and put them into some standard format. They’ve got a SpaceMapper tool which turns semi-structured HTML and email into more structured data. Hired NoLimits technology through SourceXChange, some good guys in Romainia.
+ linkify false
+ link http://mappa.mundi.net/signals/memes/spacemapper.shtml SpaceMapper tool
+
+Next is set of Universal Remotes. Got an EZZapper which you program from your PC but then you have to take it off. He wants it to be online. Can surf websites, send it email, etc. If we build the devices for techies now then the dumbed-down ones will come later.
+ linkify false
+
+Trying to sue the government for granting the patents. May be illegal because they’re taking public property and giving it to private orgs w/o due process. Law people said they hadn’t heard that one before. Alternately, claim that EPGs give you news and events and patents take away your free speech. Talked to “the lessigs of the world”. Getting advice from people who think it’s quite important.
+ linkify false
+
+Not currently on funding trail but not-for-profit status helps get free law advice. Can’t say “i’ll do this if you fund me” but “i’m doing this, please fund me”.
+ linkify false
+
+Don’t want giant list of channels, want list of interesting collections. Sort of like a search engine, also finds DVDs.
+ linkify false
+
+Sign up to the mailing lists.
+ linkify false
+ link http://mappa.mundi.net/pub/docs/ntb/2002_oscon/13.html the mailing lists
+
+Has some weird obsession with XML database. He should get a TiVo.
+ linkify false
+
+../sub-footer.scroll

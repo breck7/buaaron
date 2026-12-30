@@ -1,0 +1,14 @@
+title Transform Your Mac with CandyBar
+date 2002-08-29
+canonicalUrl http://www.aaronsw.com/weblog/000544
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Panic, one of my favorite Mac developers, and the iconfactory have teamed up to create CandyBar, an OS X app that lets you customize your OS X icons.
+ linkify false
+ link http://www.panic.com/ Panic
+ link http://www.iconfactory.com/ the iconfactory
+ link http://www.iconfactory.com/cb_home.asp CandyBar
+
+../sub-footer.scroll

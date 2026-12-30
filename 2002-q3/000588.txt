@@ -1,0 +1,5 @@
+September 11, 2002
+Wayback Machine Adds Diff
+=========================
+
+The Wayback Machine has added support for diffing two updates, using technology licensed from DocuComp. HTML Diff is extremely difficult and they do a half decent job, but it’s got plenty of room to improve. Here’s an example featuring two Scripting News Pages from the same day.

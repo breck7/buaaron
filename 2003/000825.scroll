@@ -1,0 +1,24 @@
+title Activity Log
+date 2003-01-27
+canonicalUrl http://www.aaronsw.com/weblog/000825
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+About a week ago I started keeping an activity log on the Web. It details what I’ve done and plan to do on a day-to-day basis, along with some links and thoughts. It’s automatically generated from a file I update on my computer throughout the day.
+ linkify false
+ link http://www.aaronsw.com/log/ an activity log
+
+It has a simple little interface that allows you to filter for only the things you’re interested in (such as just website updates, just links and comments, just past and future activities). Each page has an RSS feed (the link is in the page header, so any decent RSS reader should be able to pick it up).
+ linkify false
+
+I mainly plan to use it so that people know whether it’s a good time to reach me. (I want to add a “$n minutes ago, Aaron said he was $activity.” note to my homepage.) Also, I hope it will be a rich source of interesting statistics (“You have spent the equivalent of 3 months goofing off this year.”).
+ linkify false
+
+I also hope that people more interesting than me will adopt something like this, so I’ve made the source code available (although it’s very messy). If you’re more interesting than me and want to adopt something like this and need help, let me know.
+ linkify false
+
+Anyway, I hope that you might find this interesting or useful. Enjoy!
+ linkify false
+
+../sub-footer.scroll

@@ -1,0 +1,9 @@
+July 5, 2002
+today’s featured superhero: Brad Templeton
+==========================================
+
+It seems fitting that for the day we celebrate our freedom, the superhero is Brad Templeton, Chairman of the EFF (donate now!) and all-around net.hero and a very smart guy.
+
+He’s got some really great and clearly presented ideas on how to solve difficult problems (all must reads): How to Fix DNS (and get rid of ICANN) (summary) (basically, give out registry domains like .wipo, .yahoo and .w3c, each of which with its own policy for how to assign names but none of them are generic terms like .museum or washington.apples. then create new root servers with this policy but which also support the legacy domains and get people to switch), Returning privacy to email (give it zero user-interface), Anti-micropayments: the don’t buy button (instead of having to click buy for every doc, simply click don’t buy when its too expensive or low quality).
+
+He also has some thought-provoking writing on privacy: A Watched Populace Never Boils, Larry Ellison’s new national ID card.

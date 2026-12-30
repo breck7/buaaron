@@ -1,0 +1,5 @@
+February 3, 2002
+Plucky Headline Viewer for Mac
+==============================
+
+Plucky Headline Viewer for Mac. A very nice GUI aggregator, which supports RSS and Perl regexps. They even link to RSS info: “Simple layout, but contains a number of great sites.”

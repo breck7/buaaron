@@ -1,0 +1,14 @@
+title Ask and you will receive.
+date 2002-01-13
+canonicalUrl http://www.aaronsw.com/weblog/000085
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Ask and you will receive. Thanks, Dave.
+ linkify false
+ link http://groups.yahoo.com/group/radio-userland/message/11005 Ask
+ link http://groups.yahoo.com/group/radio-userland/message/11014 will receive
+ link http://groups.yahoo.com/group/radio-userland/message/11017 Thanks
+
+../sub-footer.scroll

@@ -1,0 +1,15 @@
+title Hack Yo’ Mac
+date 2002-09-14
+canonicalUrl http://www.aaronsw.com/weblog/000600
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Marc Liyanage has a great list of Mac OS X customization tools, I’ve found myself downloading a bunch of them to try on his recommendation… I’ll see how they work out.
+ linkify false
+ link http://www.entropy.ch/software/macosx/docs/customization/ a great list of Mac OS X customization tools
+
+The coolest thing I learned about were the pbpaste and pbcopy command-line commands which let you use the clipboard (pasteboard) to move things between the command-line and the rest of your Mac.
+ linkify false
+
+../sub-footer.scroll

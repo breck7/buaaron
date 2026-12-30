@@ -1,0 +1,23 @@
+title Am I Insane or Not?
+date 2002-08-30
+canonicalUrl http://www.aaronsw.com/weblog/000549
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Rael was looking at me funny for not being able to ping his entry, but of course it turned out that he had simply made an error in his embedded RDF.
+ linkify false
+ link http://www.raelity.org/archives/2002/08/30#computers/internet/weblogs/blosxom/youve_got_trackbacks not being able to ping his entry
+
+AaronSw: aha, i wasn’t crazy
+ linkify false
+
+Rael: well, that remains to be seen, but you were right about the tb
+ linkify false
+
+Hm, perhaps we’ll need another creation from Jim and James to settle this one.
+ linkify false
+ link http://www.whoisreport.com/insaneornot.com creation
+ link http://www.hotornot.com/pages/about.html Jim and James
+
+../sub-footer.scroll

@@ -1,0 +1,81 @@
+title i love it when a plan comes together
+date 2002-07-30
+canonicalUrl http://www.aaronsw.com/weblog/000456
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Ever wondered what was in the blank space in Escher’s Print Gallery? The answer, as this awesome movie shows is (not suprisingly) the picture itself.
+ linkify false
+ link http://web.archive.org/web/20020730151436/http://btr0xw.rz.uni-bayreuth.de/cjackson/escher/escher13.jpg Escher’s Print Gallery
+ link http://escherdroste.math.leidenuniv.nl/index.php?menu=animation&amp;sub=bmpeg&amp;a=0&amp;b=1 answer, as this awesome movie shows
+
+Jef Raskin has a SourceForge project for implementing his ideas in Python.
+ linkify false
+ link http://sourceforge.net/projects/humane/ a SourceForge project for implementing his ideas in Python
+
+I was thinking it would be interesting to have a network flow sort of payment system. That is, I give “Aaron Points” to people who do things I like or believe in. Other people do the same with their currency system. Then, when someone puts money in, it flows through the network, each person taking a bit and passing the rest on. I guess this is like the PageRank algorithm except with money. I should talk to Raph about this. (See Raph’s Attack Resistant Trust Metric Metadata HOWTO for background.)
+ linkify false
+ link http://www.levien.com/free/tmetric-HOWTO.html Attack Resistant Trust Metric Metadata HOWTO
+
+This puzzle has three parts. 1) Distributing the works. (Lots of people are already working on this and there are lots of systems to do it.) 2) Figuring out who should get paid for them. (This is much harder, and I don’t know of any working systems here. I guess you could watermark the songs with a payment address.) 3) Making it easy to send money to people. (PayPal does a pretty good job of this, but as Stallman points out, the minimum amounts are too high.)
+ linkify false
+
+Kevin Marks: mediAgora. “Getting heard and getting credit are great, but wouldn’t you like to get paid too? mediAgora defines a fair, workable market model that works with the new realities of digital media, instead of fighting them.”
+ linkify false
+ link http://www.mediagora.com/ mediAgora
+
+Tech Translator:
+ linkify false
+ bold Tech Translator:
+
+Intellectual Property -&gt; Information (Intellectual) Monopoly
+ linkify false
+
+Digital Rights Management -&gt; Digital Restrictions Mandate
+ linkify false
+
+Trusted Computing -&gt; Treacherous Computers (Computing)
+ linkify false
+
+Piracy, Theft -&gt; Sharing
+ linkify false
+
+Palladium -&gt; Policeware
+ linkify false
+
+C# -&gt; D flat
+ linkify false
+
+Salon: Sour notes. “During the last three years, the battle against file sharing has become the entertainment industry’s version of the War on Drugs, an expensive, protracted, apparently ineffective and seemingly misguided battle against a contraband that many suggest does little harm.”
+ linkify false
+ link http://www.salon.com/tech/feature/2002/07/30/file_trading/print.html Sour notes
+
+Stallman: Copyright vs. Community. “[Information on how to make a copy of a DVD] is being is being treated as even more dangerous than how to make an atomic bomb, and that is perfectly understandable, because an atomic bomb could only be used to kill people, whereas this might endanger the profits of the corporations which the US Government exists to serve.”
+ linkify false
+ link http://216.239.39.100/search?q=cache:x2ZI-2NLvJwC:www.cai.ie/2001%2520Lecture%2520papers/rs060201.pdf Copyright vs. Community
+
+AP: Bush to crush “world’s worst leaders”
+ linkify false
+ link http://asia.search.yahoo.com/search/news_asia_pf?p=ukey%3A748166&amp;img=http://sg.yimg.com/xp/afp/20020730/4027277343.jpg Bush to crush “world’s worst leaders”
+
+Bijan:
+ linkify false
+
+> I wonder if he intends to start with himself? Argh! he uses the Bush Patented Stupid Repetitive Rhetoric ploy:
+ linkify false
+
+> “We are going to respond in a determined, focused, effective way by defending freedom no matter what the cost, and that includes understanding we cannot let the world’s worst leaders blackmail the United States…with the world’s worst weapons,”
+ linkify false
+
+> Oh geez! Aside from the hypocracy and brute evil of this line, the repetition of “world worst” is straight out of “10 ways to ineffective use repeition, again”
+ linkify false
+
+Robb might like 1do3.
+ linkify false
+ link http://www.1do3.com/ 1do3
+
+Exciting news on the metadata front.
+ linkify false
+
+../sub-footer.scroll

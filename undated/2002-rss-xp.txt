@@ -1,0 +1,17 @@
+undated true
+
+Date not stated
+RSS: XHTML Profile
+==================
+
+Draft. [history and introduction] Send your comments.
+
+If you use this URI as a profile in your document, then:
+
+- the value of the &lt;title&gt; is the title of your site
+- (optional)the element with class="description" contains a short description
+- each element with class="item" on your page is an item, inside which:
+ - the element with class="title" is the item's title
+ - everything else is the content of the item
+ - the link with rel="bookmark" is the URI of the item
+ - (optional) the element with class="date" is the date

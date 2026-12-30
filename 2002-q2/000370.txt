@@ -1,0 +1,5 @@
+June 27, 2002
+Trackback
+=========
+
+Movable Type has an exciting new feature called TrackBack, which allows blogs to communicate with one another. If you have a Movable Type weblog, you may want to go straight to the TrackBack Demo. Otherwise, check out the TrackBack manual.

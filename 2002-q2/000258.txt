@@ -1,0 +1,7 @@
+May 19, 2002
+The Secret alife of Webloggers
+==============================
+
+Mark Bernstein is doing some fascinating experiments with a simulated weblog community. He’s recently release his first report: ALife and Loyalty which shows how sticking with a few favorite weblogs (your “friends”) quickly creates a weblog A-List.
+
+Meanwhile, Rael Dornfest hints at a blog-tracker he’s working on with Clay Shirky and Steven Johnson.

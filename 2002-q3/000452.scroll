@@ -1,0 +1,88 @@
+title irby nation
+date 2002-07-28
+canonicalUrl http://www.aaronsw.com/weblog/000452
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Lots of new O’Reilly books. I bought IP Routing today. There’s also IPv6 Essentials (the snail book!), OpenSSL, Creating Applications with Mozilla, HTTP: The Definitive Guide, VoIP, Mac OS X for Unix Developers, Learning Unix for Mac OS X. 10 OS X books.
+ linkify false
+ link http://www.oreilly.com/catalog/iprouting/ IP Routing
+ link http://www.oreilly.com/catalog/ipv6ess/ IPv6 Essentials
+ link http://www.oreilly.com/catalog/openssl/ OpenSSL
+ link http://www.oreilly.com/catalog/mozilla/ Creating Applications with Mozilla
+ link http://www.oreilly.com/catalog/voip VoIP
+ link http://www.oreilly.com/catalog/macosxunixdev/ Mac OS X for Unix Developers
+ link http://www.oreilly.com/catalog/lunixmacosx Learning Unix for Mac OS X
+ italics snail
+
+seen on a .sig: “A day without sunshine is like a day in Seattle.” When I was at OSCON, a nice fellow from Aferro gave me a t-shirt that says ‘.sigs for the commons’ on the back.
+ linkify false
+ link http://www.affero.com/ Aferro
+
+Every day makes me want to move to California more. It seems like everyone is there. Kragen sure seems to be the center of attention. He appears on several diaries I read, including that of Seth Schoen. I wonder what it would like to live near cool and smart people like them. (Kragen has a dirary of his own, BTW.) Ping emailed saying he’s also a friend of Kragen’s. See! I have little intelligent face-to-face discussion outside my family these days.
+ linkify false
+ link http://vitanuova.loyalty.org/latest.html Seth Schoen
+ link http://lists.canonical.org/pipermail/kragen-journal/ has a dirary of his own
+ italics See!
+
+Heh, the PSF holds meetings on IRC.
+ linkify false
+ link http://python.org/psf/records/board/minutes-2002-06-11.html holds meetings on IRC
+
+In the same spirit of my HTML hack (below) I put together a module that makes RDF more palatable to Python programmers. It uses RDFLib for the parsing and such. Here’s a simple example that prints out an RSS 1.0 item:
+ linkify false
+ link http://www.aaronsw.com/2002/tramp.py a module that makes RDF more palatable to Python programmers
+ link http://rdflib.net/ RDFLib
+
+code
+ for item in channel[rss.items]:
+     print item[rss.title], "(" + str(item[rss.link]) + ")"
+     print item[rss.description]
+     print
+
+Mark Bernstein, who soaks up more media than anyone I know has a list of hypertext movies.
+ linkify false
+ link http://markBernstein.org/Jul0201.html#note_18777 a list of hypertext movies
+
+Neat, David McGuire of the Washington Post for has some key points on each of the dot-org proposals. This is the first kind of summary of the proposals I’ve seen. I hope people do more, and more in-depth ones.
+ linkify false
+ link http://www.washingtonpost.com/wp-dyn/articles/A12982-2002Jul28.html has some key points on each of the dot-org proposals
+
+Based on some code of Ka-Ping’s I wrote a little Python HTML module that lets you create HTML files like this:
+ linkify false
+ link http://www.aaronsw.com/2002/html.py a little Python HTML module
+
+code
+ html(head(
+     title("This is a page.")), 
+     body(
+         h1("This is a page.", c="fool"), 
+         p("This ", em('is'), " a paragraph.")
+     )
+ )
+
+It needs some work still, but feel free to let me know what you think. Mark Pilgrim pointed me to HTMLgen. He also sent me pointers to a table example and a funny example from an article by Guido. It’s interesting but I think this is a little cleaner/simpler. Since the functions just return text you can add them together and create new functions for templates. Like:
+ linkify false
+ link http://diveintomark.org/ Mark Pilgrim
+ link http://starship.python.net/crew/friedrich/HTMLgen/html/main.html HTMLgen
+ link http://users.binary.net/thehaas/htmlex.py a table example
+ link http://www.w3j.com/6/s3.vanrossum.html#MARKER-9-23 a funny example from an article by Guido
+
+code
+ def default(t, c): return html(
+     head(
+         title(t), 
+         link(rel="stylesheet", type="text/css", href="style.css")
+     ),
+     body(
+         div(h1(t), id="banner"), 
+         div(c, c="content"), 
+         div(address(a("Aaron Swartz", href="http://www.aaronsw.com/")
+     ))))
+
+I didn’t know there was a gnu.* series of newsgroups.
+ linkify false
+ link http://groups.google.com/groups?group=gnu gnu.* series of newsgroups
+
+../sub-footer.scroll

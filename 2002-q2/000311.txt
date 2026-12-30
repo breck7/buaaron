@@ -1,0 +1,115 @@
+June 2, 2002
+My Social Network
+=================
+
+Mark Pilgrim’s been on a roll lately, with one cool hack after another. First he’s been working on a system for auto-discovery of RSS feeds and now a blogroll comparison system. Check out my results.
+
+Name | Links
+
+live.curry.com | 4
+
+www.wired.com | 3
+
+www.codingtheweb.com | 3
+
+w3future.com/weblog/ | 3
+
+tomalak.org | 3
+
+theshiftedlibrarian.com | 3
+
+slashdot.org | 3
+
+scriptingnews.userland.com | 3
+
+radio.weblogs.com/0103807/ | 3
+
+radio.weblogs.com/0001015/categories/radioUserland/ | 3
+
+radio.userland.com | 3
+
+jrobb.userland.com | 3
+
+doc.weblogs.com | 3
+
+curry.com | 3
+
+chris.pirillo.com | 3
+
+blackholebrain.editthispage.com | 3
+
+80211b.weblogger.com | 3
+
+zeldman.com | 2
+
+www.tomalak.org | 2
+
+www.newsisfree.com | 2
+
+www.lisnews.com | 2
+
+werbach.com/blog/ | 2
+
+weblogs.com | 2
+
+soapbox.radiopossibility.com | 2
+
+siliconvalley.com/mld/siliconvalley/business/columnists/dan_gillmor/ejournal/ | 2
+
+schoolblogs.com | 2
+
+reiter.weblogger.com | 2
+
+rageboy.com/blogger.html | 2
+
+radio.weblogs.com/0106797/ | 2
+
+radio.weblogs.com/0102755/ | 2
+
+radio.weblogs.com/0101679/ | 2
+
+radio.weblogs.com/0100887/ | 2
+
+radio.weblogs.com/0100243/ | 2
+
+radio.weblogs.com/0100059/ | 2
+
+radio.weblogs.com/0001283/ | 2
+
+radio.weblogs.com/0001195/categories/wirelessBlogging/ | 2
+
+radio.weblogs.com/0001011/ | 2
+
+paulboutin.weblogger.com | 2
+
+news.cnet.com | 2
+
+memepool.com | 2
+
+kuro5hin.org | 2
+
+kottke.org | 2
+
+joelonsoftware.com | 2
+
+jd.manilasites.com | 2
+
+inessential.com | 2
+
+hyperorg.com/blogger/ | 2
+
+evhead.com | 2
+
+diveintomark.org | 2
+
+camworld.com | 2
+
+buzz.weblogs.com | 2
+
+bluetooth.weblogs.com | 2
+
+backupbrain.com | 2
+
+archipelago.phrasewise.com | 2
+
+2020hindsight.org | 2

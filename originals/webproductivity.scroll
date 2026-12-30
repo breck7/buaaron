@@ -1,0 +1,34 @@
+My new Python web application library, web.py, is out.
+ linkify false
+ link http://webpy.org/ web.py
+
+An essay of mine about productivity has made the rounds. I’m not sure it’s finished, but lots of people have already read it and loved it, so I thought I might as well tell you about it.
+ linkify false
+ link http://www.aaronsw.com/weblog/productivity An essay of mine about productivity
+
+On a similar note, over the winter break I wrote a program called arcget to download web sites from the Internet Archive’s Wayback Machine. There are still a few more changes I’d like to make, but I’m unlikely to get to them anytime soon.
+ linkify false
+ link http://www.aaronsw.com/2002/arcget/ arcget
+
+The reason I built arcget was so I could put up the Lingua Franca archive. Lingua Franca was a fantastic magazine about academic life that ran for several years before going bust in the recession. Their website, with many of their fantastic articles, sadly disappeared with it (and thus from Google).
+ linkify false
+ link http://linguafranca.mirror.theinfo.org/ Lingua Franca archive
+ italics Lingua Franca
+
+Now you can read such classics as Oh My Darwin!, A Most Dangerous Method, and Who Owns The Sixties?.
+ linkify false
+ link http://linguafranca.mirror.theinfo.org/9911/darwin.html Oh My Darwin!
+ link http://linguafranca.mirror.theinfo.org/9402/method.html A Most Dangerous Method
+ link http://linguafranca.mirror.theinfo.org/9605/sixties.html Who Owns The Sixties?
+
+Of course, these and many others are collected into the wonderful collection Quick Studies which, along, with Boob Jubilee is some of the most enjoyable and edifying material out there — combining both dazzlingly intriguing writing with meaty subjects.
+ linkify false
+ link http://www.amazon.com/o/ASIN/0374528632/coolbooks02 Quick Studies
+ link http://www.amazon.com/o/ASIN/0393324303/coolbooks02 Boob Jubilee
+
+Anyway, that should keep you busy for a while.
+ linkify false
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here

@@ -1,0 +1,99 @@
+April 16, 2005
+SFP: Come see us
+================
+
+Editorial note: This entry has more dialogue and so on than usual and I’m pretty uncertain about ordering and attribution, so don’t start changing your opinions of people on the basis of things I say they said.
+
+Update: Earlier versions of this post contained some glaring errors which I have corrected. (Thanks to Paul Graham for pointing them out.)
+
+After yesterday’s talk, I head back with my friend Seth to my dorm room and he helps me pack. We walk to the train together and head back to his house, where he lends me his airplane neck pillow and some Boston subway tokens. I take the BART to Oakland airport where I catch my flight to Cambridge, Mass.
+
+As I leave, my roommates ask where I am going. “Well, the least impressive answer is that I’m interviewing for a summer job. The most impressive answer is that I’m getting funding for a startup company.” ‘Actually, you could make it more impressive,’ Seth says. ‘You could tell them that the guy you’re getting startup money from is a famous programmer and author of a popular book and already thinks that your idea is worthwhile.’ ‘Yeah,’ I say, ‘but they won’t know who that is.’
+
+Seth couldn’t find any earplugs but despite the fact that a crying baby sits exactly one row in front of me, I sleep fine through the redeye. When I wake up, I am in Boston and it’s morning, which I have a little trouble wrapping my head around.
+
+I take the shuttle to the nearby subway terminal and deposit one of Seth’s coins, transfer twice, and find myself outside the hotel. I check in, take a shower, iron some clothes, put them on, and lie down. Then I jump up and start reviewing all sorts of things in preparation: imagining answers, trying out competitors, etc.
+
+Around 11 Dad arrives (he frequently works around here, so he flew in today) and he takes me out to lunch. We walk to restaurant after restaurant he knows about; all of them are closed. Eventually we end up at a pizza place and try to eat quickly.
+
+We leave to find the offices of Y Combinator, the funding company. It turns out that they’re a lot further down the street than we imagined, so as we watch the clock strike later we begin walking quickly and then jogging. We arrive at a sort of modern-looking “light green concrete box” with a skylight in the center.
+
+We open the door and a woman (who I will call 4 of 4) answers it. We enter, me sweaty and my Dad out of breath. Paul Graham appears from behind the corner, looking just like his picture brought to life. We shake hands. Paul notes my Daring Fireball shirt. ‘I just found out about that site the other day,’ he says. Paul beckons me in further as my Dad leaves.
+
+The building is decorated as a modernist home, with an expensive kitchen and some nice furniture. The other two are out getting lunch, so Paul tries to chat a bit about the big table they’ll need to fit everyone in here (they plan on serving us dinners in, so we’ll at least get some real food — “vegetables” — and some friends we aren’t spending all our days with). But he can’t resist getting down to business. ‘We’ve got another idea that we think might be better for you,’ he says.
+
+Paul begins to pace the floor, as if composing an essay right there and then; I try to spin around to keep facing him. Current technology in the area is all other things which just happened to be used this way, “like people eating out of jam jars” because they haven’t discovered plates. I mistakenly try to respond, but he’s still spinning the story.
+
+We flesh out the idea some and eventually Trevor Blackwell and Robert Morris, who Paul consistently calls rtm, turn up. Trevor also looks just like his photo, down to the form-fitting burgundy shirt. rtm looks just like his photo except for more pimples. Paul leads the conversation. Trevor fiddles with a PowerBook, occasionally chiming in with comments. rtm sits quietly eating or flipping through some pieces of paper. 4 of 4 plays the overseeing mother, careful to keep the boys on track. ‘Maybe we should give Aaron a chance to pitch his idea?’ she suggests.
+
+I tell them my idea and we discuss it for a bit and they later try to merge it with their idea. At one point we’re discussing trying to match people’s writing. ‘You can just look for similar words,’ Paul says. ‘I don’t think that will work,’ Trevor responds. ‘It works pretty well for spam filtering!’ Paul reports. ‘Yeah, but people writing about different things use the same words — people might talk about both capitalism and communism but they might be on completely different sides’ ‘True, but they generally use different words. If you find capitalism and sexism in the same paragraph it’s a pretty good guess the author’s liberal. They all believe it’s some grand conspiracy.’
+
+4 of 4 pushes Paul to explain the idea behind Y Combinator and he reiterates the things from his VCs article. He looks over our application, which he appears not to have read very carefully. He points to our company name, a long word meaning something like “insubstantial dot com”. ‘As the proud owner of hardtoremember.com, I can get that,’ he says. ‘I used to have easytoforget.com but I let the renewal lapse,’ Trevor retorts. ‘Actually, the only reason you have hardtoremember.com is because I let that lapse too and you snatched it up!’ I laugh rather loudly.
+
+He looks at the personnel. “A sophomore at 22? What’s his story?” After high school he went to join a startup. ‘Went to join a startup? Sounds like our kind of guy! Did you know him before?’ Yeah, we met through the ArsDigita Prize. ‘Oh, because he was emailing me too. You know that undergraduation essay I wrote? He’s the guy. Well, he was the straw that broke the camel’s back.’ (I think of the same phrase a moment before Graham says it.) ‘And Sean B. Palmer? Know him, like him?’ ‘Yeah,’ I say, ‘h—’. Paul cuts me off, moving on.
+
+‘When would you have the first prototype done?’ ‘Well, we’d hope to work on it over the next term so we’d have it ready over the summer.’ ‘Oh, wonderful, wonderful.’ he says. ‘What about this name? Infogami? You’re going to always have to spell it out.’ Paul says. ‘Isn’t it just origami with info at the beginning?’ 4 of 4 asks. ‘Well, it’s confusing,’ Paul says. ‘In-FAH-gomee,’ Trevor chimes in. ‘All the names with blog in it are probably taken,’ 4 of 4 says. ‘No, you don’t want blog in it,’ Paul says. ‘You want something bigger, something that can face the world. You’re not wedded to the name, are you?’ ‘No, we just picked it so we could stop discussing the name and move on,’ I said. ‘Oh, good,’ Paul says, and moves on.
+
+‘How much time do we have?’ he asks 4 of 4. ‘Well, you’re, uh, right on schedule — should be finishing up now.’ ‘Oh,’ he says, and gets up. ‘So you’ll start working on this right away?’ he asks. ‘Yeah, i—’. I try to say ‘if we’re accepted’ but he talks right over me. ‘Alright! Sounds great.’ He shakes my hand. ‘We’ll probably call you around 7.’
+
+We say goodbye. ‘Feel free to take anything you like on your way out,’ 4 of 4 says; ‘sounds good,’ I reply. Paul and Trevor squeal. ‘Food! Any food you like!’ she exclaims. ‘See, I corrected myself,’ she adds to Paul and Trevor as I head out the door.
+
+I walk down the sunny Cambridge street, smiling. I feel pretty confident of being accepted. I head back to the apartment and email my cofounders.
+
+---
+
+We spend the afternoon, sightseeing around MIT — visiting the MIT museum with its Arthur Ganson sculptures and walking around the deserted Media Lab (we try to smile at Kismet but while it locks onto our faces it doesn’t respond).
+
+Eventually we head back to the hotel and I take a nap. I begin to wake up around 7:15 when the phone rings. I hear my Dad answer it and start talking so I jump out of bed to grab it for myself. But he’s using his phone not mine. I sit at the computer, hungry and tired, trying to wake up.
+
+At 7:23pm the phone rings. ‘Hi Aaron, it’s Paul Graham. We’re willing to invest [such-and-such an amount]. Call me back in five minutes. You got a pen?’ He gave me the phone number and hung up.
+
+So I think about it for a minute or two, cal back and say yes. ‘OK. (off-phone) When’s Aaron tomorrow? (pause) Can you come by at 10am?’ Sure.
+
+We go to the Cheesecake Factory to celebrate.
+
+---
+
+The next morning I wake up and take the T to Cambridge Square and take the long walk down Garden Street to the Y Combinator offices. (Bizarrely, the street always seems longer walking there than walking back.) I get there early and, my stomach burbling (not sure why I’m nervous now that I’ve already won), I sit down for a few minutes and fiddle with the zipper on my backpack.
+
+I eventually summon the courage to knock on the door — no response. I begin to wonder how I ever got inside last time. After some hemming and hawing I open the door, only to reveal: another door. I knock on this one. No luck. I slowly open it, only to hear voices chatting about Microsoft and something. I spy a backpack lying in the corner so I assume the previous appointment is still going on and retreat. I wander around the outside of the fancy little building, looking for anything interesting (wow, trash bags!). Finally, I manage to just walk in.
+
+Paul is talking to the previous appointment, who turns out to also be from Stanford, and welcomes me in. Paul points to a whiteboard and lists off all the winners.
+
+‘We ended up flying everybody out to Cambridge. On the site we said we’d respond either yes, no, or come see us, but we ended up just using the last two. We figured it’s worth the $300 to see them face-to-face. Real life is so much more high-bandwidth. There were a lot of people whose ideas looked good on paper but weren’t so great when we talked about them in person. But we probably ended up making tons of mistakes.’
+
+Stanford kid offers me a ride from the airport, but I get in too late. Trevor mentions he’s flying back tonight too. ‘Oh? I thought you lived here,’ StanfordBoy says. ‘No, he has a robotics startup in Mountain View,’ Paul explains. ‘Haven’t you seen the Segway he built?’ We walk into the other room. ‘See, this is typical Trevor-logic. He wants to lose weight so he starts biking to work, but biking is too easy so he teaches himself to unicycle. Then when he builds his own Segway, he decides that two wheels are redundant, so he builds a self-balancing unicycle.’
+
+Trevor happens to have the Eunicycle right here and demos it for us. He manages to maneuver it right past me, sneaking into the little place between me and the counter. I almost jump out of the way, afraid to knock him over, but he’s quite good at it. ‘The problem is you still have to balance it laterally, so you really have to be a trained unicyclist. Even I haven’t ridden it,’ Paul says. ‘Do you ever go anywhere with it?’ StafordBoy asks. ‘Oh yeah, I ride it into Mountain View for coffee all the time.’ (That must really stop traffic, I think, remembering how much attention my little bicycle gets.) StanfordBoy and Trevor chat about (StanfordBoy plays with Segways, apparently) and Paul takes me into the other room to give me my checks.
+
+‘How much did your flight cost?’ ‘Two hundred and eighty-six dollars and ninety cents,’ I say. He begins writing that out before realizing his error. ‘I just wrote “Pay to the order of two hundred and eighty-six dollars”. I wish I could just type these; I can’t write anything anymore.’ I sympathize. ‘How much do you think plane tickets and rent will cost?’ ‘I have no idea.’ ‘Well, two thousand dollars ought to cover it.’ He writes out another check and slides it over.
+
+‘Now you want to go about finding an apartment. You want to get a place on the red line [the local subway] because then you can go see people and people can go see you. The best place to go is Davis Square, because it’s cheap, fun, and on the red line. Harvard is fun and on the red line but not cheap, Porter is cheap and on the red line but not fun, so I recommend Davis, Inman, and Central, in that order.’ Underneath the table I sneak my notebook and pencil out of my pocket and begin secretly taking notes.
+
+‘Now the thing you want to get is one of these triple-decker houses converted into apartments, where the top floor is slightly smaller than the other two. And then you’ll be in exactly the same place as VisiCalc when they started it — in the top floor of a triple-decker in Davis Square.’ (Actually, Paul later told me VisiCalc was started in the neighboring town of Arlington.) ‘Yeah, but you don’t want to code like VisiCalc,’ Trevor says, ‘that stuff was rotten.’ ‘Well, it made money, didn’t it?’ Paul replies.
+
+‘Oh, there’s one other charge we forgot to tell you about. It will cost $1000 to incorporate in the State of Delaware,’ Paul says. ‘How much will it cost to renew it?’ ‘It costs $400 to renew it after a year, but the $1000 takes care of the first year. I think that in a year you’ll be able to realize whether it’s worth the $400 or not.’
+
+‘Do you have any other questions?’ I know I have tons, but I can’t really think of any and two other kids are waiting in the other room. i see myself out. I smile at the two kids, since I figure we’re all friends now or something, but they just seem to glare at me.
+
+---
+
+I head back to see my dad at his office in MIT’s Media Lab (which I dislike, only in part to annoy my dad) and begin looking for apartments. Some Media Lab big shot comes in to say hi and my dad introduces me and says I’m looking for apartments. ‘Well, you could stay here,’ he says. ‘You could set up in the conference room. There’s a shower just down the hall and coffee every morning. It’d probably be a month before [the boss] finds out.’ We all laugh extremely loudly, although my dad later insists this offer was serious. ‘You could put up flyers asking for volunteers for an undergraduate research program. You’d just say “Come to our office in the Media Lab” — you’d get tons of people, people love this place. And if they tried to ask you for paychecks, you could just say “oh, don’t worry, it’s for credit”.’
+
+We decide to go have a look around Davis Square for lunch. (The T is fast; I notice it takes me the same amount of time to travel the three miles on the T between the two as it takes me to walk to class.) The area seems nice enough, although nothing special. A few places where bands play and so on, I guess, but I’m not really enamored of concerts. We eat lunch and head back to MIT.
+
+Arguing about the merits of MIT, my dad plays the Noam Chomsky card. I call him on it and we decide to go find Noam Chomsky’s office, which turns out to be in the fancy new Frank Gehry-designed Stata Center. I think we do, but it’s sort of surrounded by desks with people at them, so we’re too afraid to get close. Peeking in though, it looks like it’s being used for something else, since we see a couple sets of desks, although there is a jacket hanging outside the door. Maybe I’ll try a little harder over the summer sometime.
+
+We then set off to find my old friend Ben, who’s now a graduate student here and also works in the Stata Center. Since the building is rather complicated (I mean, just look at it!), I look him up on the directory computers and we head off in search of his listed office. We find the floor and proceed to walk down the hallway checking every office for his, but failing to find it. The number just isn’t listed. We walk back and check again. We check the number on a computer terminal and find we got it wrong, it’s on the other side, so we check that hallway. Still no luck. The number doesn’t seem to exist. We ask some people; they have no idea. Finally one confirms there’s no such number here. They suggest we try the same number in the opposite tower, so we do, and he’s there. (Lying directory!)
+
+Ben’s as bright and animated as ever and he sits down to talk with us. He asks what I’m doing out here and I tell him and he congratulates me. ‘Wow, that thing was everywhere,’ he says. (With some irony, this is partially my fault — according to Paul at least, I am partially responsible for getting the thing posted to Slashdot. I didn’t really think about how this might hurt my chances if I decided to apply.) ‘You must have been really impressive to get accepted.’ Ben tells us what he’s up to and we chat until we have to get going.
+
+Back at the Media Lab, I realize that it’s really not practical for me to get home from the airport. I thought I would just take public transportation, like I did to get there in the first place, but my flight gets in at exactly the same time the last bus to the train leaves. And even if I did manage to catch a taxi to the train station or something, I wouldn’t get home until 3AM. A taxi, on the other hand, apparently costs $100. My dad eventually finds some obscure site for a Chinese shuttle company with poor English that will do it for half that, so we pick that.
+
+It’s getting late so I head back to the hotel and quickly pack my stuff and catch a taxi to the airport. I again sleep most of the way back but we manage to get in like half-an-hour early, so I resign myself to sitting outside waiting for the bus to arrive. About ten minutes after it’s supposed to arrive I check my phone and see they’ve been calling me repeatedly to see if I’ve gotten in yet. I call them to say yes and they soon arrive.
+
+The shuttle is driven by a kid with his friend in front, neither of them are Chinese. ‘How is everything?’ the driver asks. ‘We’re a little new at this,’ says his buddy. ‘What’s wrong with you?’ shouts the driver. ‘You never tell the customer you’re new! That just scares them!’ I take out my book, trying not to get scared, but there’s hardly enough light to read by.
+
+We manage to get back around 1AM and I’m stunned to see that kids are sitting and talking and playing ping-pong. What’s wrong with them?, I wonder. I just came back from an arduous journey and they’re playing like it’s nothing! I head up to my room, but nobody seems to notice a thing. My roommates are also just sitting at their computers, as if everything is normal.
+
+I put my computer away and go to sleep, sleeping the sleep of a man who, whatever his surroundings, knows that at heart he is a capitalist.

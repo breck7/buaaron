@@ -1,0 +1,15 @@
+title Shorter Than TinyURL!
+date 2002-06-26
+canonicalUrl http://www.aaronsw.com/weblog/000369
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q2/
+
+../sub-header.scroll
+
+shorl.com not only is a shorter domain name than TinyURL, they use MeRS (which they call Koremutake). Nice! They also have a log-in interface to get statistics.
+ linkify false
+ link http://shorl.com/ shorl.com
+ link http://logicerror.com/MeRS MeRS
+ link http://shorl.com/koremutake.php Koremutake
+ italics Nice!
+
+../sub-footer.scroll

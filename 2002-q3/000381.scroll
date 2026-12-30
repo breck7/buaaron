@@ -1,0 +1,18 @@
+title Introducing web.resource.org
+date 2002-07-02
+canonicalUrl http://www.aaronsw.com/weblog/000381
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+I’m proud to announce that I launched a new site today, web.resource.org/. There’s not much there now, but I hope for it to grow into a busy and useful site. From the site:
+ linkify false
+ link http://web.resource.org/ web.resource.org/
+
+> We’re building a home for information that’s useful to the Web community, like specifications, namespaces and schemas. Links to pages on this server should never break and the data should never go away.
+ linkify false
+
+I’m eager to see how this site will work out.
+ linkify false
+
+../sub-footer.scroll

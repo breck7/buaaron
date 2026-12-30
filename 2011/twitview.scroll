@@ -1,0 +1,39 @@
+title My Twitter Viewer
+date 2011-01-04
+canonicalUrl http://www.aaronsw.com/weblog/twitview
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2011/
+
+../sub-header.scroll
+
+I published this on Twitter, but here’s a blog post as well:
+ linkify false
+ link http://twitter.com/aaronsw on Twitter
+
+I made a little Twitter viewer that takes a Tweet ID (you can find them in the URL of a tweet’s page on twitter.com) and shows you the whole conversation for that tweet.
+ linkify false
+ link http://twitter.theinfo.org/ Twitter viewer
+
+Some examples:
+ linkify false
+
+- Glenn Greenwald on the insurance file
+ linkify false
+ link http://twitter.theinfo.org/20496113098301440 Glenn Greenwald on the insurance file
+- The epic Ptacek-Kaminsky debate
+ linkify false
+ link http://twitter.theinfo.org/21994946588319745 The epic Ptacek-Kaminsky debate
+- Kevin Poulsen explains what’s not in the logs
+ linkify false
+ link http://twitter.theinfo.org/20293552433004544 Kevin Poulsen explains what’s not in the logs
+
+The idea is to a) make it easier to read these conversations, b) make it easier to provide replies, c) provide a permanent link to what’s becoming an increasingly-important conversation space.
+ linkify false
+
+Let me know what you think.
+ linkify false
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here
+
+../sub-footer.scroll

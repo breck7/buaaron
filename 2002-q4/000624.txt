@@ -1,0 +1,5 @@
+October 1, 2002
+quick hack
+==========
+
+New York Times as a Weblog (source code) Comments appreciated. Yes, I know UserLand had something like this but as you can see it doesn’t seem to be working anymore.

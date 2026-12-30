@@ -1,0 +1,5 @@
+July 2, 2002
+Recursive Blogging
+==================
+
+Matthew Langham is presenting on blog aggregation at OSCON and doing something I thought should have been done a while back. He’s getting someone to liveblog the talk, then including that in his presentation. This could make for really funny jokes (blogging “Geez, this presentation is so boring…” etc.).

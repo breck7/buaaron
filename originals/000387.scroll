@@ -1,0 +1,5 @@
+My new html2text Converter (Python source) will convert any HTML web page into gloriously plain ASCII text.
+ linkify false
+ link http://www.aaronsw.com/2002/html2text html2text Converter
+ link http://www.aaronsw.com/2002/html2text.py Python source
+ link http://www.aaronsw.com/2002/html2text?url=http%3A%2F%2Fwww.aaronsw.com%2Fweblog%2F gloriously plain ASCII text

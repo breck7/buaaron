@@ -1,0 +1,14 @@
+title glTron: The Tron Lightcycle game.
+date 2002-01-29
+canonicalUrl http://www.aaronsw.com/weblog/000149
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+glTron: The Tron Lightcycle game. Binaries available for Mac OS X and other UNIX-like platforms. [via Ken MacLeod aka bitsko]
+ linkify false
+ link http://www.gltron.org/ glTron
+ link http://kmacleod.static.iaxs.net/ Ken MacLeod
+ link http://bitsko.slc.ut.us/ bitsko
+
+../sub-footer.scroll

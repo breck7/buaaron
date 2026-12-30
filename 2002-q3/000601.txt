@@ -1,0 +1,5 @@
+September 14, 2002
+CBDTPA Requires Open Source
+===========================
+
+I was reading through the text of the CBDTPA (Consumer Broadband and Digital Television Promotion Act) and noticed that it specifically requires that “any software portion of such [DRM] standards is based on open source code”. Odd…

@@ -1,0 +1,13 @@
+title little voices in my head
+date 2002-10-21
+canonicalUrl http://www.aaronsw.com/weblog/000681
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q4/
+
+../sub-header.scroll
+
+Morning diversion: Want to make my computer say stupid things? Check out Speak to Me!, a series of little shell scripts I put together to make my computer say what you tell it to. Play nice, now.
+ linkify false
+ link http://www.aaronsw.com/2002/speak Speak to Me!
+ italics Morning diversion:
+
+../sub-footer.scroll

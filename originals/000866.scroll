@@ -1,0 +1,21 @@
+I’m proud to introduce my new series: How to Do Stuff. It currently features two articles:
+ linkify false
+ link http://www.aaronsw.com/2002/howto/ How to Do Stuff
+
+- How to Do Version Control with CVS
+ linkify false
+ link http://www.aaronsw.com/2002/howto/cvs How to Do Version Control with CVS
+- How to Do Live Streaming
+ linkify false
+ link http://www.aaronsw.com/2002/howto/stream How to Do Live Streaming
+
+I’m especially proud of How to Do Live Streaming. It covers how to do broadcasting, reflection, encoding, recording, etc., all using pipes of small Unix tools.
+ linkify false
+ link http://www.aaronsw.com/2002/howto/stream How to Do Live Streaming
+
+The whole section is written using my humane structured text format, atx. You can see the source code of a page by adding .atx to the end.
+ linkify false
+ link http://www.aaronsw.com/2002/atx/ my humane structured text format, atx
+
+(These Movable Type entries are also written in atx. I wrote a small Movable Type plugin to pass the entries through my atx converter before publishing.)
+ linkify false

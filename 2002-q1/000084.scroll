@@ -1,0 +1,12 @@
+title Discover the Plex.
+date 2002-01-13
+canonicalUrl http://www.aaronsw.com/weblog/000084
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Discover the Plex.
+ linkify false
+ link http://plexdev.org/ the Plex
+
+../sub-footer.scroll

@@ -1,0 +1,38 @@
+August 25, 2002
+Dear Bigshot
+============
+
+NYTimes quotes Brewster Kahle: ‘To Mr. Kahle, the Internet’s diversity, good and bad, means that people will find the information they want, as narrowly and as deeply as they care to explore it. While he, too, would like some method to control the spam that flows into his e-mailbox, he said he preferred a complex ecosystem to a monoculture as bland and regular as a suburban lawn. “I grew up where almost everybody could sing all three verses of the `Gilligan’s Island’ theme song,” he said. “I don’t want my children to grow up like that.”’
+
+In comments and in blogs, do not tell what but why.
+
+Damien Conway: Exegesis 5. A lot of examples explaining how to use the new pattern matching (neé regular expression) features in Perl 6. I’m finding this stuff incredibly attractive. Has my brain rotted away?
+
+Superhero John Gilmore weighs in on .org: “a bid to price domains at $0.25/year after the first year would not be considered seriously by ICANN. I presume that
+
+this is because ICANN doesn’t want it to become too obvious that putting an entry in a database for a year really doesn’t cost $6.” “the whole job can be done reliably by co-located commodity PC servers running readily available software.” “The problem is not that $6 is a lot of money for a .ORG to pay. […] The problem is that excess money gets paid to the service, and that attracts the wrong kind of people to try to run it.”
+
+> Words get used by many people for many things. Something about a First Amendment and freedom of speech and propagation of culture and all that stuff. Expecting your domain registry database to “do something about this” is like expecting your dog to solve the China vs. Taiwan conflict.
+
+Great stuff.
+
+Hm, conspiracies afoot? A post on inessential.com indicates the reason OmniGroup got rid of their beautiful OmniWeb icon is because it looked too much like the Network control panel. Say it ain’t so!
+
+[Image Omitted]
+ NetNewsWire: More news, less junk. Faster
+
+I’m having fun trying out NetNewsWire. It’s got a beautiful design (almost competely silent) and is lightning fast. I used to thnk that a Cocoa app was a silly way to read news feeds, but I’m quickly being convinced otherwise. Congratulations to Brent for doing such a wonderful job; it’s slowly convincing me to try writing Cocoa applications again.
+
+New Yorkers: I’ll probably be in town the ninth and tenth of September. I can’t think of anyone there off the top of my head (hold still, Lars!) but there are supposed to be lots of interesting stuff in New York, right?
+
+Fair Use has an Outreach Coordinator.
+
+I have to believe that our congressman aren’t malicious, but simply not getting our side of the story. To remedy that I wrote a (relatively) shorty letter, Dear Congressman, that outlines the background of copyright issues and the negative effects that some of the proposed bills will have. Please adapt this letter and send it to your congressman. Find your elected representatives at Congress.org. Share and enjoy!
+
+Mac OS X “helpfully” accepts your password if you’re off by a character. Hmm. Update: Kevin Marks points out this may be because of a length limit. Apple’s website confirms that passwords are limited to eight characters so the other characters are just ignored. Michel Benevento confirms this is an old BSD limitation.
+
+Also, there’s a new security update for Jaguar out.
+
+Apple at WWDC2002: “Long term, we’re focussing on 802.11g and 802.11b base stations and cards will fit into g networks.” New AirPort base stations will let you dial in and use PPP to acces your cable modem and home network when you’re on the road. You can add a welcome message for your base station that will appear as a dialog box when someone connects. Teachers were complaining that students were making fun of them and giving out quiz answers by creating computer-to-computer networks with the messages as answers (those clever kids!) so they added an option to not let non-administrator to users create computer-to-computer networks.
+
+Zeroconf has an awful lot of web sites: Zeroconf, MulticastDNS, DNS-SD. The stuff is pretty cool. First, zeroconf has a P2P IP address system (that’s what the 169.264 IPs are). Then, they’ve got a multicast DNS system so that you can give all your computers nice names without a DNS server. When you type “myname.local” into your web browser, it asks your network if anyone calls themself “myname”. Finally, DNS-SD lets you use DNS SRV records to ask questions like “Who supports the LPR printing protocol?” and get back IPs and port numbers to use. There’s a lot of advanced caching and backoff protocols so that it doesn’t use up a lot of bandwidth.

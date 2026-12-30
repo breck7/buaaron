@@ -1,0 +1,18 @@
+title movable code
+date 2002-07-28
+canonicalUrl http://www.aaronsw.com/weblog/000451
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+It’s neat that Stallman went to see Raph. The most interesting thing I learned at the conference was how human Stallman is. As people asked him long questions he would practice his dance steps. He’d make jokes about everything. I could really see being him.
+ linkify false
+ link http://www.advogato.org/person/raph/diary.html?start=246 Stallman went to see Raph
+
+His presence made me feel ashamed for using non-free software (although I’m still wondering why it’s wrong to use non-free software if you can’t modify the code… perhaps it’s because you’re making it harder for others who want to use free software). I found something he said rather novel, but I’m not sure how to put it properly. I believe he would like to outlaw non-free software. He made an analogy to slavery and how as an intelligent country we outlawed slavery to protect people. This raised a long series of questions in my head, but I think I resolved most of them.
+ linkify false
+
+Movable Type, the non-free software that powers this weblog may become free. Ben and Mena said they were constantly reconsidering the license but that they needed a way to make money. However, I pressed them on this point. They make money off of other things: donations, installation and hosting. If someone were to violate the license, would they really have the resources to sue? I think it would be much better for them to release it under the GPL (or something similar) and politely ask that people donate and not steal their business. That way we can all be safe in using the software, but their heartfelt plea (which is rather convincing…you might donate to them even out of self-interest since they likely won’t improve the software if they have to work at McDonalds) will still go out to those who will listen and respect their wishes.
+ linkify false
+
+../sub-footer.scroll

@@ -1,0 +1,5 @@
+October 21, 2002
+little voices in my head
+========================
+
+Morning diversion: Want to make my computer say stupid things? Check out Speak to Me!, a series of little shell scripts I put together to make my computer say what you tell it to. Play nice, now.

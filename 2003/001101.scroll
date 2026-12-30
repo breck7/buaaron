@@ -1,0 +1,43 @@
+title Software that Sucks
+date 2003-12-24
+canonicalUrl http://www.aaronsw.com/weblog/001101
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+“How sad to see two leading Democrats fall for, even feed the lie that they can create user-oriented software for free.”
+ linkify false
+
+* - Dave Winer, Scripting News, 12/24/2003
+ linkify false
+ link http://archive.scripting.com/2003/12/24#editorial Dave Winer, Scripting News, 12/24/2003
+
+We have recently learned that the following software is not oriented to users. All users should stop using these products immediately.
+ linkify false
+
+- Mail to the Future (spare time)
+ linkify false
+ link http://www.mailtothefuture.com/ Mail to the Future
+- Friendster (ads)
+ linkify false
+ link http://www.friendster.com/ Friendster
+- NetNewsWire Lite (trial version)
+ linkify false
+ link http://ranchero.com/netnewswire/#lite NetNewsWire Lite
+- iTunes (bundled)
+ linkify false
+ link http://www.apple.com/itunes/ iTunes
+- SubEthaEdit (volunteers)
+ linkify false
+ link http://www.codingmonkeys.de/subethaedit/ SubEthaEdit
+- Creative Commons (grant)
+ linkify false
+ link http://creativecommons.org/ Creative Commons
+- OpenSecrets (donations)
+ linkify false
+ link http://www.opensecrets.org/ OpenSecrets
+
+Once again, the only way user-oriented software can be made is if users purchase it. Anything else is physically impossible.
+ linkify false
+
+../sub-footer.scroll

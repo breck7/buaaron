@@ -1,0 +1,22 @@
+title Aaron’s Photo Albums
+date 2002-03-03
+canonicalUrl http://www.aaronsw.com/weblog/000173
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+I’ve started putting up photos on my website in Aaron’s Photo Albums. I’ve got photos from my trip to the UK, and some snow photos up now. I hope to put some more up soon. Technical details below.
+ linkify false
+ link http://www.aaronsw.com/photos/ Aaron’s Photo Albums
+
+On the technical side, I’m using this as an occasion to play with Zope, which pains me because it has a lot of big things done right, but so many little things done wrong. I’m hoping Zope3 comes out better.
+ linkify false
+ link http://www.zope.org/ Zope
+
+I’m also using this as a way to generate some more RDF for RDFWeb, specifically their codepiction work (pics of me).
+ linkify false
+ link http://rdfweb.org/ RDFWeb
+ link http://rdfweb.org/2002/01/photo/ codepiction work
+ link http://swordfish.rdfweb.org/discovery/2001/08/codepict/codepict.jsp?mbox=mailto:me@aaronsw.com pics of me
+
+../sub-footer.scroll

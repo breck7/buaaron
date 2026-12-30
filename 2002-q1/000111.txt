@@ -1,0 +1,9 @@
+January 14, 2002
+“I think there is a
+===================
+
+“I think there is a world market for maybe five computers.” - Thomas Watson Senior, Chairman of IBM, 1943.
+
+Now that we have global networks, perhaps Dr. Watson was off by four…or four million.
+
+The future will be made of thousands of small pieces—computers, protocols, programming languages and people—all working together. We need to stop worrying about how to make everyone do the same thing, and instead work on how to connect the (not so) different things that people do together.

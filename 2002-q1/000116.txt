@@ -1,0 +1,5 @@
+January 16, 2002
+It’s great when code falls
+==========================
+
+It’s great when code falls on your head. I’ve been working for days on PyChord, an implementation of the Chord algorithm in Python. Zooko just pointed me to The Circle, a very similar system already written in Python. I’m investigating it now..

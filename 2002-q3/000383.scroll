@@ -1,0 +1,14 @@
+title Recursive Blogging
+date 2002-07-02
+canonicalUrl http://www.aaronsw.com/weblog/000383
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Matthew Langham is presenting on blog aggregation at OSCON and doing something I thought should have been done a while back. He’s getting someone to liveblog the talk, then including that in his presentation. This could make for really funny jokes (blogging “Geez, this presentation is so boring…” etc.).
+ linkify false
+ link http://radio.weblogs.com/0103021/ Matthew Langham
+ link http://conferences.oreillynet.com/cs/os2002/view/e_sess/3000 on blog aggregation
+ link http://www.aaronsw.com/weblog/000371 OSCON
+
+../sub-footer.scroll

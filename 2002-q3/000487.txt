@@ -1,0 +1,15 @@
+August 8, 2002
+I’m Baaaaaack!
+==============
+
+A .nym TLD would be cool. I’d give people &lt;fingerprint&gt;.pgp.nym if they could prove that they owned the key with that fingerprint (probably by signing a nonce or something). This would also be good for djbdnssec and signed web pages.
+
+D. J. Bernstein’s trip to Russia is quite funny, in a comedy of errors kind of way.
+
+The Sysadmin Card Game looks pretty funny. The whole Dvorak Game thing looks a lot like Aron Wall’s self-modifying and open source card game.
+
+“I have discovered that there are two types of command interfaces in the world of computing: good interfaces and user interfaces.” - D. J. Bernstein, qmail security guarantee
+
+Did you miss me? What was supposed to be a smooth OS upgrade turned out to be a nightmare, requiring days of tortured devotion to my computer. And in the middle of it all I was dragged to Milwaukee to look at cows. But now I’m back and better than ever.
+
+My brothers are at GenCon (with Mom) for the next few days, leaving me home alone with Dad. GenCon is incredibly huge. The whole city seemed to be filled with geeks. Whenever you saw anyone walking down the street they’d have a GenCon badge. In the late evening the registration line had hundreds of people. Where’s the equivalent computer conference? Is it DefCon? (Guess I should have gone…)

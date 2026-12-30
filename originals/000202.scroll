@@ -1,0 +1,7 @@
+I just whipped up display.cgi (source), a little CGI script to display some HTML that you type in. I’ve wanted something like this for a while for various reasons, so today I finally sat down and wrote it.
+ linkify false
+ link http://www.aaronsw.com/2002/display.cgi display.cgi
+ link http://www.aaronsw.com/2002/display.py source
+
+I don’t know if anyone else will find it useful, but I’m linking to it in case they do. The HTML is bare-bones so that you can drop in your own as you test.
+ linkify false

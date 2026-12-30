@@ -1,0 +1,7 @@
+Well, on some good recommendations I’ve decided to try Movable Type. I’m really loving it so far, especially the stunning template that ships by default. It’s all done with CSS!
+ linkify false
+ italics It’s all done with CSS!
+
+Thanks to Radio’s XML export and Movable Type’s text-based import, all my old Radio posts are available here for your enjoyment. I hacked up a simple Python script to do it. Thanks to the folks at UserLand and Movable Type for some great software — I’m really enjoying it.
+ linkify false
+ link http://www.aaronsw.com/weblog/converter.py a simple Python script

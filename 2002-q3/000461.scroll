@@ -1,0 +1,20 @@
+title today’s featured superhero: D. J. Bernstein
+date 2002-08-01
+canonicalUrl http://www.aaronsw.com/weblog/000461
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+D. J. Bernstein quickly won my heart with his sparse writing style (“You can send me email at […]; I might respond within a few months.”), clean web pages and beautifully elegant code. I use his software, including djbdns and qmail. Its utter simplicity, transparency and operational elegance is deeply moving. His work is some of the best examples of the Unix “small is beautiful” philosophy I’ve ever seen. His mathematical work is impressive and I admire his support of putting papers online. He teaches several courses downtown — I’m very tempted to go there to see him. Ooh, there’s are videos of some of his courses (grep for “video”)… Wow, in this one he doesn’t sound like I imagined from his writing nor look like I imagined from his voice.
+ linkify false
+ link http://cr.yp.to/djb.html D. J. Bernstein
+ link http://cr.yp.to/ web pages
+ link http://cr.yp.to/djbdns.html djbdns
+ link http://cr.yp.to/qmail.html qmail
+ link http://cr.yp.to/papers.html mathematical work
+ link http://cr.yp.to/bib/online.html support of putting papers online
+ link http://cr.yp.to/courses.html teaches several courses
+ link http://cr.yp.to/talks.html there’s are videos of some of his courses
+ link http://www.msri.org/publications/ln/msri/2000/introant/bernstein/1/index.html in this one
+
+../sub-footer.scroll

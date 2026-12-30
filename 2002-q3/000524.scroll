@@ -1,0 +1,80 @@
+title Dear Bigshot
+date 2002-08-25
+canonicalUrl http://www.aaronsw.com/weblog/000524
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+NYTimes quotes Brewster Kahle: ‘To Mr. Kahle, the Internet’s diversity, good and bad, means that people will find the information they want, as narrowly and as deeply as they care to explore it. While he, too, would like some method to control the spam that flows into his e-mailbox, he said he preferred a complex ecosystem to a monoculture as bland and regular as a suburban lawn. “I grew up where almost everybody could sing all three verses of the `Gilligan’s Island’ theme song,” he said. “I don’t want my children to grow up like that.”’
+ linkify false
+ link http://www.nytimes.com/2002/08/26/technology/26CYBE.html?pagewanted=print quotes Brewster Kahle
+
+In comments and in blogs, do not tell what but why.
+ linkify false
+ italics what
+ italics why
+
+Damien Conway: Exegesis 5. A lot of examples explaining how to use the new pattern matching (neé regular expression) features in Perl 6. I’m finding this stuff incredibly attractive. Has my brain rotted away?
+ linkify false
+ link http://www.perl.com/lpt/a/2002/08/22/exegesis5.html Exegesis 5
+
+Superhero John Gilmore weighs in on .org: “a bid to price domains at $0.25/year after the first year would not be considered seriously by ICANN. I presume that
+ linkify false
+ link http://sagewire.sage.org/article.pl?sid=02/08/23/1453236 weighs in on .org
+
+this is because ICANN doesn’t want it to become too obvious that putting an entry in a database for a year really doesn’t cost $6.” “the whole job can be done reliably by co-located commodity PC servers running readily available software.” “The problem is not that $6 is a lot of money for a .ORG to pay. […] The problem is that excess money gets paid to the service, and that attracts the wrong kind of people to try to run it.”
+ linkify false
+
+> Words get used by many people for many things. Something about a First Amendment and freedom of speech and propagation of culture and all that stuff. Expecting your domain registry database to “do something about this” is like expecting your dog to solve the China vs. Taiwan conflict.
+ linkify false
+
+Great stuff.
+ linkify false
+
+Hm, conspiracies afoot? A post on inessential.com indicates the reason OmniGroup got rid of their beautiful OmniWeb icon is because it looked too much like the Network control panel. Say it ain’t so!
+ linkify false
+ link http://inessential.com/?comments=1&amp;postid=2074 A post on inessential.com
+
+image ../assets/img-ac25974a05.jpg
+ caption NetNewsWire: More news, less junk. Faster
+
+I’m having fun trying out NetNewsWire. It’s got a beautiful design (almost competely silent) and is lightning fast. I used to thnk that a Cocoa app was a silly way to read news feeds, but I’m quickly being convinced otherwise. Congratulations to Brent for doing such a wonderful job; it’s slowly convincing me to try writing Cocoa applications again.
+ linkify false
+ link http://ranchero.com/software/netnewswire/ NetNewsWire
+ link http://inessential.com/?comments=1&amp;postid=2064 silent
+ italics lightning fast
+
+New Yorkers: I’ll probably be in town the ninth and tenth of September. I can’t think of anyone there off the top of my head (hold still, Lars!) but there are supposed to be lots of interesting stuff in New York, right?
+ linkify false
+ link http://www.pinds.com/ Lars
+ bold New Yorkers:
+
+Fair Use has an Outreach Coordinator.
+ linkify false
+ link http://www.dnalounge.com/gallery/2002/08-22/005.html Fair Use has an Outreach Coordinator.
+
+I have to believe that our congressman aren’t malicious, but simply not getting our side of the story. To remedy that I wrote a (relatively) shorty letter, Dear Congressman, that outlines the background of copyright issues and the negative effects that some of the proposed bills will have. Please adapt this letter and send it to your congressman. Find your elected representatives at Congress.org. Share and enjoy!
+ linkify false
+ link http://www.aaronsw.com/2002/dearCongressman Dear Congressman
+ link http://congress.org/ Congress.org
+ italics Share and enjoy!
+
+Mac OS X “helpfully” accepts your password if you’re off by a character. Hmm. Update: Kevin Marks points out this may be because of a length limit. Apple’s website confirms that passwords are limited to eight characters so the other characters are just ignored. Michel Benevento confirms this is an old BSD limitation.
+ linkify false
+ link http://docs.info.apple.com/article.html?artnum=106765 passwords are limited to eight characters
+ link http://bsdvault.net/sections.php?op=printpage&amp;artid=89 confirms this is an old BSD limitation
+ bold Update:
+
+Also, there’s a new security update for Jaguar out.
+ linkify false
+
+Apple at WWDC2002: “Long term, we’re focussing on 802.11g and 802.11b base stations and cards will fit into g networks.” New AirPort base stations will let you dial in and use PPP to acces your cable modem and home network when you’re on the road. You can add a welcome message for your base station that will appear as a dialog box when someone connects. Teachers were complaining that students were making fun of them and giving out quiz answers by creating computer-to-computer networks with the messages as answers (those clever kids!) so they added an option to not let non-administrator to users create computer-to-computer networks.
+ linkify false
+
+Zeroconf has an awful lot of web sites: Zeroconf, MulticastDNS, DNS-SD. The stuff is pretty cool. First, zeroconf has a P2P IP address system (that’s what the 169.264 IPs are). Then, they’ve got a multicast DNS system so that you can give all your computers nice names without a DNS server. When you type “myname.local” into your web browser, it asks your network if anyone calls themself “myname”. Finally, DNS-SD lets you use DNS SRV records to ask questions like “Who supports the LPR printing protocol?” and get back IPs and port numbers to use. There’s a lot of advanced caching and backoff protocols so that it doesn’t use up a lot of bandwidth.
+ linkify false
+ link http://www.zeroconf.org/ Zeroconf
+ link http://www.multicastdns.org/ MulticastDNS
+ link http://www.dns-sd.org/ DNS-SD
+
+../sub-footer.scroll

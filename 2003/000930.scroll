@@ -1,0 +1,36 @@
+title RFC: Annals of Planet Hacking
+date 2003-05-21
+canonicalUrl http://www.aaronsw.com/weblog/000930
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+Elevator pitch: CodeCon in writing.
+ linkify false
+ link http://codecon.org/ CodeCon
+
+A peer-reviewed journal on the Web, with articles that describe the details of your latest hack (what? why? how? lessons?) in relaxed technical language. I expect articles to be sorta like written CodeCon presentations: geeky, detailed, and raw.
+ linkify false
+
+I’ve got a real rough mockup of what the site would look like. Abstracts on the left (these are made up), paragraph summaries of interesting hacks on the right (these are real). A navbar with About, Archives, and Contribute.
+ linkify false
+ link http://www.aaronsw.com/2002/codemag/ a real rough mockup
+
+So here’s what I’m looking for (email me!):
+ linkify false
+ link mailto:codemag@aaronsw.com email me!
+
+Your thoughts: good idea? bad idea? suggestions? criticisms?
+ linkify false
+
+Names: got a better one? like this one? hate this one?
+ linkify false
+
+Volunteers: I need designers, writers, editors, reviewers, etc.
+ linkify false
+
+Once again, email me!
+ linkify false
+ link mailto:codemag@aaronsw.com email me!
+
+../sub-footer.scroll

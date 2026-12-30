@@ -1,0 +1,12 @@
+title the neighborhood just got a lot bigger
+date 2002-09-04
+canonicalUrl http://www.aaronsw.com/weblog/000566
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Black Alchemy Enterprises: Fake AP. “If one access point is good, 53,000 must be better. Black Alchemy’s Fake AP generates thousands of counterfeit 802.11b access points. Hide in plain sight amongst Fake AP’s cacophony of beacon frames.” Perl, GPL.
+ linkify false
+ link http://www.blackalchemy.to/Projects/fakeap/fake-ap.html Fake AP
+
+../sub-footer.scroll

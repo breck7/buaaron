@@ -1,0 +1,26 @@
+October 5, 2004
+Stanford: Day 15
+================
+
+Time moves very slowly here. Even though it’s only been two weeks, it feels like I’ve been here months. Back at home, the weeks would flow like water and two would have past before I’d even woken up. It can’t really go on like this, can it?
+
+One of the side effects of time moving slowly is that it’s really easy to get everything done. There’s so much time that I’m like a week ahead in my school work. Part of this may be that I came to school after reading and trying to apply the philosophy expressed in the book Getting Things Done, which has been a tremendous psychological help. (One of my side projects is writing some software to implement the philosophy, but it might not be so needed here.)
+
+At CS class, before class has officially started, I imagine our always cheery and upbeat professor cruelly barking orders at the TAs until the cameras come on. Maybe this is because he says “happy-scrappy” a lot, which isn’t even a real word. This class, presumably representative of how most professional programmers are trained, sends some odd mixed messages.
+
+First, they make it very clear that you are not to work with others when possible, because of Honor Code violations and zeros. (At dinner I sit with some TAs who say that last year, after the first assignment was turned in, the professor claimed that one student had already been caught in an Honor Code violation. They were skeptical, since all the software they see is so similar they don’t even think the professors bother to check for honor code violations.)
+
+Second, the professor claims the software engineering world cares more about code quality than about new features, so this is reflected in the grading. With the possible exception of Google (where the professor apparently works), this can’t possibly be true, as anyone who’s used computer software surely knows.
+
+And yet, despite this exhortation to code well, he claims it’s almost impossible to write software without bugs. This kind of defeatist attitude probably reduces motivation to code well. But it’s also false, as djb has clearly shown by releasing numerous large software projects without bugs. It just takes a little more time and a little less concern about features. But with defeatist attitudes like these, who’s going to put in the effort?
+
+Today I also have my first Sociology “section”. (All the large classes are broken into sections which meet individually to discuss things.) The discussion is typically inane, but I am surprised by how quiet I am in it, as opposed to my talkativeness in the Humanities section. I feel like a thick fog of oppresiveness hangs in the air, and it is so threatening that I can barely get out my name and something interesting about me. (Unable to think of something for the latter, I say I’m interested in “how stuff works”.) What accounts for this? It could be situational factors, but they weren’t that different. It could be that I’m less comfortable with sociological issues, but I’ve actually read sociology books and I haven’t read any philosophy. I don’t know what explains this.
+
+At lunch, the person sitting next to me is taking “Technology and National Security” from William Perry, Clinton’s poetry-writing Secretary of Defense (I only know this because of an episode of Michael Moore’s The Awful Truth where he alleged a poetry-writing girly-man couldn’t protect the country). This, of course, is as opposed to Bush’s Secretary of Defense, whose poetry-writing is purely accidental.
+
+As part of my quest to create a club for people who don’t like clubs, I consider starting a local chapter of the Candor Clib. The basic rules of the Candor Club are that as long as you wear your Candor Club button and are speaking only to other Candor Club members, you must:
+
+1. answer all questions honestly (e.g. “Yes, that shirt really does look ugly on you.”)
+2. be explicit about what you want (e.g. “Can we talk about something else now? I’m no longer interested.”)
+
+People who subscribe to these tenets seem like people who would make cool friends. The only problem is that I don’t know how to advertise it well and I don’t really have any space to hold meetings. Maybe just walking around with my Candor Club button will be enough.

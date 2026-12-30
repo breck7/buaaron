@@ -1,0 +1,7 @@
+January 1, 2003
+install in cron.yearly
+======================
+
+#!/bin/sh
+
+echo `cat year` + 1 | bc &gt; year; make happy # Happy year-counter increment!

@@ -1,0 +1,28 @@
+title Fixing Public Transportation
+date 2003-12-17
+canonicalUrl http://www.aaronsw.com/weblog/001097
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+Public transportation is hobbled by a lack of several things: cleanliness, convenience, status. I can’t easily solve any of those problems and they don’t matter all that much to me. But there is one thing I can solve and care about: public transportation’s lack of usability.
+ linkify false
+
+Currently things are a hodge-podge of different, mostly incompatible systems, set out in archaic routes which only make sense to transport geeks. (Because there’s such a hodgepodge, I’ll collectively refer to things like trains, trams, and busses as “cars” and rails, lines, and routes as “tracks”.) And because most tracks have low visibility, status information is also rare. I propose a simple technological solution. (Credit: 146 to 149 of Edward Tufte’s Visual Explanations describes a similar system for art museums.)
+ linkify false
+ link http://www.amazon.com/exec/obidos/ASIN/0961392126/coolboks02/ Visual Explanations
+
+First, attach wireless beacons to all the cars. Then, at each stop install at least one computer kiosk. The kiosk can receive the beacon so it knows when each car comes by. It’s also connected to the Internet (perhaps indirectly) so it can report this information to the transit website. When not in use, the kiosk will display a simple status message like “Next car in 3 minutes.”
+ linkify false
+
+However, you can also use the kiosk. You enter your destination, and optionally your other constraints. It determines the best route for you, asks you to insert the appropriate amount of money, and prints out your instructions and tickets.
+ linkify false
+
+To simplify the instructions, clearer signage with simple termininology will be installed throughout the system. That way the instructions can be something simple and unambiguous like “follow the signs to the Q train” and “wait for the L bus”. If any significant amounts of walking need to be done, it’ll also print you out a clear walking map. The tickets will all be simple labeled cards (“Give to conductor on Q train.”, “Insert into gate at L tram.”). Color coding could also be used to make things even clearer.
+ linkify false
+
+Of course, we’d have to make sure this system was usable, but I don’t think that should be too difficult. I suspect you could find talented public transport geeks willing to do much of the work for free/cheap. I also don’t think the kiosks and signage will be expensive. (You might even be able to get some company to donate the computers in exchange for advertising.) However, I think this will lead to a noticable increase in the use of public transportation — visitors will be less afraid of using a confusing and unfamiliar system and residents, having seen how easy it is, will use it more often.
+ linkify false
+ italics this
+
+../sub-footer.scroll

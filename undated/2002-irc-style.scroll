@@ -1,0 +1,115 @@
+title IRC Style Guide
+date 0000-01-01
+undated true
+canonicalUrl http://www.aaronsw.com/2002/ircStyle
+editBaseUrl https://github.com/breck7/buaaron/blob/main/undated/
+
+../sub-header.scroll
+
+by Aaron Swartz, because he knows better than you
+ linkify false
+
+## Proper use of /me
+ linkify false
+
+Imagine the IRC channel is a physical place. All the people in the channel are sitting around and talking. Normally you communicate by saying things, but occasionally you communicate thru physical actions. /me is for these times when you actually act. For example:
+ linkify false
+ italics act
+
+code
+ * exampleBoy punches exampleGirl in the nose
+
+Often /me is abused, used for things that no one could possibly see and involve no physical action. For example:
+ linkify false
+
+code
+ * exampleBoy thinks that monkey salad is the right choice here
+
+Instead, simply tell people this fact:
+ linkify false
+
+code
+ <exampleBoy> Monkey salad is the right choice here
+
+There are occasional things that could go either way, such as:
+ linkify false
+
+code
+ * exampleBoy thinks about exampleGirl's new program
+
+It's possible that a comic-style thought bubble has appeared above your head with this thought (although unlikely). Cases like these should be used sparingly. If you're not actually doing it or saying it, people probably don't care.
+ linkify false
+
+Another common abuse is to put a period after an action and then go into a statement. For example:
+ linkify false
+
+code
+ * examplezilla eats a sandwich. Mmmm, yummy!
+
+This is wrong. Please stop.
+ linkify false
+
+## Addressing
+ linkify false
+
+There are three main kinds of addressing. The first is when you're making a comment to someone:
+ linkify false
+
+code
+ Morbus, can you please pass me the cheese?
+
+The second is when you are quoting someone, such as when transcribing a telecon or movie.
+ linkify false
+
+code
+ Jon: lifestyle is a common cause of suicide in the young
+
+Quote marks indicate that this is a direct quote.
+ linkify false
+
+code
+ Tim: "I hate peanuts, they get on my nerves."
+
+The third kind is when quoting a comment that was made on IRC:
+ linkify false
+
+code
+ <exampleDude> wow, like, where are the tree files?
+
+## Other Common Problems
+ linkify false
+
+- Do not include the channel name in the topic. It is implicitly included.
+ linkify false
+- Do not use ALL CAPS, colors, or bold. It's just annoying. Especially if you're Ash.
+ linkify false
+- By the same token, running into a wall is a tactic that should be used sparingly. Especially if you're redmonk.
+ linkify false
+- If you're in a wild off-topic discussion with just one other person, move it to another room and announce it in the channel. If you think it may be of interest to the majority of the channel, you may /invite the channel to the new room.
+ linkify false
+- The same goes if you're making out with the female members of the channel. Like, get a room! Especially if you're Morbus.
+ linkify false
+
+## FAQs
+ linkify false
+
+### Isn't this the most boring document in existence?
+ linkify false
+
+No, that's the N3 Style Guide.
+ linkify false
+ link http://infomesh.net/notes/n3styleguide/ N3 Style Guide
+
+### How come you violate these rules?
+ linkify false
+
+When I violate them it's for experimentation and research. When you violate them it's out of ignorance.
+ linkify false
+
+### Um, do you just wish that IRC was a MUD or MOO where you could be in multiple rooms at the same time?
+ linkify false
+
+Yeah, so? What's it to you, pal?
+ linkify false
+
+../sub-footer.scroll

@@ -1,0 +1,9 @@
+January 20, 2002
+Ken Rawlings drops a line
+=========================
+
+Ken Rawlings drops a line about his new XSLT script to convert OPML (especially mySubscriptions files) into HTML. His version includes links and orange XML buttons, but isn’t as pretty (IMHO) as Joshua Allen’s original so I made a few modifications to produce my own version.
+
+So if you’re still with me after all that (or even if you’re not) here’s the RSS feeds I’m subscribed to.
+
+Thanks to Joshua, Ken and Ted.

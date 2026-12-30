@@ -1,0 +1,5 @@
+July 24, 2002
+HelixCommunity.org
+==================
+
+At lunch RobG and TimO discussed the new helixcommunity announcements. A new thing announced today was that Helix would be fully adopting Ogg Vorbis and integrating it into all their clients. I wonder what they’ll do when Ogg Tarkin (the video project) is released. For the most part it was boring marketroid speech except for when Richard Stallman came in and shouted “IT’S NOT FREE SOFTWARE. DON’T USE IT!” and was quickly persuaded away by some people in Helix shirts.

@@ -1,0 +1,5 @@
+May 21, 2002
+New Hacks
+=========
+
+Two new hacks: HTML Diff (source) highlights the differences between two HTML pages (currently semi-broken, patches appreciated) and Aaron’s Text Converter (source) converts a form of structured ASCII into HTML.

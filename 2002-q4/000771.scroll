@@ -1,0 +1,20 @@
+title segway report
+date 2002-12-22
+canonicalUrl http://www.aaronsw.com/weblog/000771
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q4/
+
+../sub-header.scroll
+
+I am writing this on a Segway!
+ linkify false
+ link http://www.segway.com/ a Segway
+
+A friend of ours bought a Segway and entered the Early Delivery contest. He got the second one. He’s going away for the week so he’s letting us borrow it during that time.
+ linkify false
+
+It’s so awesome! We’ve been riding it all over — it’s so much fun. We have it for the week, so I’m happy to answer questions or take movies or whatever people want. Send me an email.
+ linkify false
+ link mailto:segway@aaronsw.com Send me an email.
+ italics so
+
+../sub-footer.scroll

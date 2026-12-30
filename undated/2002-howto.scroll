@@ -1,0 +1,25 @@
+title How to Do Stuff
+date 0000-01-01
+undated true
+canonicalUrl http://www.aaronsw.com/2002/howto/
+editBaseUrl https://github.com/breck7/buaaron/blob/main/undated/
+
+../sub-header.scroll
+
+“How to Do Stuff” is my series of tutorials on how to do different things with Unix. Here’s what I’ve got so far:
+ linkify false
+
+- How to Do Version Control with CVS
+ linkify false
+ link http://www.aaronsw.com/2002/howto/cvs How to Do Version Control with CVS
+- How to Do Live Streaming
+ linkify false
+ link http://www.aaronsw.com/2002/howto/stream How to Do Live Streaming
+- How to Do Password Protection with Apache
+ linkify false
+ link http://www.aaronsw.com/2002/howto/passwords How to Do Password Protection with Apache
+
+Enjoy!
+ linkify false
+
+../sub-footer.scroll

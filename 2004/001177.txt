@@ -1,0 +1,39 @@
+February 24, 2004
+San Francisco Protects the Freedom to Marry
+===========================================
+
+Most news reports tell the San Francisco freedom-to-marry story this way:
+
+> City officials in San Francisco have begun marrying same-sex couples. Conservative groups immediately responded with lawsuits attempting to stop the practice. California voters overwhelmingly approved a voter initiative that defined marriage as between a man and a woman. But on Friday the judge ruled that gay marriages could continue, because they weren’t causing any harm.
+
+Now I don’t think reporters are doing this on purpose, but this portrayal (the last half, at least) is incredibly misleading.
+
+First, as San Francisco argues in its brief, it seems pretty clear that the voter intiiative was not banning California from permitting gay marriages, but instead keeping California from recognizing the gay marriages of other states.
+
+1. The voters intented to only prevent the recognition of out-of-state marriages.
+ 1. The voter ballot initiative (proposition 22) was passed three months after the Vermont Supreme Court held same-sex couples deserved equal rights. Canada and the Netherlands had made similar rulings the same year.
+ 2. The official ballot materials said the initiative was designed to close a “legal loophole” allowing out-of-state judges to create new California marriages.
+ 3. Numerous other guides by the authors of the proposition said similar things.
+2. Even if the voters intended to prevent domestic marriages, the proposition only prevented out-of-state ones.
+ 1. The proposition modified section 308 (Marriages From Foreign Jurisdictions), not section 300 (Domestic Marriages).
+3. Even the author of the proposition intended it to do only that.
+ 1. The author of the proposition has twice sought to introduce a similar proposition for domestic marriages.
+ 2. When the author was in the legislature he tried to pass two bills creating a similar section for domestic marriagees.
+4. Even if it did outlaw domestic same-sex marriages, it wouldn’t preempt action by the city of San Francisco, because there are no San Francisco laws in conflict to be preempted.
+5. Even if it did preempt San Francisco laws, the County Clerk could independently assess the validity of these laws.
+6. Even if it did stop the County Clerk, the Mayor could independently order the County Clerk to do it.
+7. Even if it did stop the Mayor, prohibiting same-sex marriage violates the California Constitution.
+8. Even if the California Constitution permitted it, the prohibition violates the Federal Constitution.
+9. Dayenu!
+
+(OK, I scrambled their argument a little bit there to get the Dayenu thing going, so read their brief for all the gory details.)
+
+Second, the Judge was ruling on a preliminary motion for a stay. When you sue someone, you first ask the judge for a stay — a court order asking the guy you’re suing to stop what he’s doing while the court case is going on. Whether to give you your stay or not depends on how likely you are to win, and what harm the potentially-illegal action would cause if it wasn’t stopped.
+
+When the judge ruled that marriages could continue because they weren’t harmful, he wasn’t saying they could continue forever! He was saying that there was no immediate irreparable harm, so an emergency stay was not needed and the marriages could continue until the case was decided. This seems right — any harm is reparable by declaring the marriages invalid later. A stay is more appropriate for cases where the guy you’re suing is costing you millions of dollars in sales by his possibly-illegal acts, or something.
+
+The final ruling will of course turn on whether such marriages are illegal or not, not the harm that they cause. But the marriages may continue until that ruling is issued.
+
+Personally, I applaud the mayor’s actions. He follows in the tradition of Rosa Parks. Parks forced segregators to deal with the reality of their actions: they wanted to jail an old lady for not giving up her seat. In the same way, Mayor Newsom has forced those who want to outlaw gay marriage to realize that they desire to take rights and happiness away from thousands of loving couples.
+
+And, also similarly, he did not wait for the judges or the legislators to provide equality, he insisted on equality now, and he did it himself. No matter what the outcome, I support his brave acts.

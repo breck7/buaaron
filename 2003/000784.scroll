@@ -1,0 +1,14 @@
+title install in cron.yearly
+date 2003-01-01
+canonicalUrl http://www.aaronsw.com/weblog/000784
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+* #!/bin/sh
+ linkify false
+
+echo `cat year` + 1 | bc &gt; year; make happy # Happy year-counter increment!
+ linkify false
+
+../sub-footer.scroll

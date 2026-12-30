@@ -1,0 +1,100 @@
+title Emerging Technologies - Day 2
+date 2002-05-15
+canonicalUrl http://www.aaronsw.com/weblog/000254
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q2/
+
+../sub-header.scroll
+
+I was woken up at 4AM to help my little brother Ben with his paper on Guttenberg. I went back to sleep and woke up at 10AM with a neckcramp, a nosebleed and a stomach-ache. I grabbed some breakfast and checked my email and found I was in the newspaper: Dan Gillmor: The technology behind Napster is far from dead. Heh: “ad-hoc-amai”. Maybe today won’t be too bad at all.
+ linkify false
+ link http://www.siliconvalley.com/mld/siliconvalley/3264655.htm Dan Gillmor: The technology behind Napster is far from dead
+
+Cory Doctorow on why the messy solution is best.
+ linkify false
+ link http://www.aaronsw.com/weblog/000254#coryD Cory Doctorow on why the messy solution is best.
+
+Bruce Schneier on Hacking Businesses.
+ linkify false
+ link http://www.aaronsw.com/weblog/000254#bruceS Bruce Schneier on Hacking Businesses.
+
+Talking with MarcS afterwards, he thinks that Bruce wants True Names on everything and is eager to show him their capability demos. I talked with Kevin Burton and failed to convince him that both consensual time and the Distributed Patron Protocol didn’t work.
+ linkify false
+
+I had dinner at the hotel and went to Danny O’Brien, Quinn and Gilbert’s housewarming party for the “NTK Fortress of Bitterness”. We chatted for a bit and at 11PM Quinn shouted, “‘The time has come’, the Walrus said” and we jumped in the car and drove to the movie theater. We got in line for the midnight showing of Episode 2, which stretched down three blocks. But we finally got into the theater and it rocked!
+ linkify false
+ link http://www.spesh.com/danny/ Danny O’Brien
+ link http://www.ambiguous.org/quinn/me.php3 Quinn
+ italics it rocked!
+
+### Cory Doctorow: Fault-tolerant Realpolitik Online #
+ linkify false
+ id coryD
+ link http://www.aaronsw.com/weblog/000254#coryD #
+
+Cory wants to expunge the words “high-quality content” from everyone’s vocabulary. Movie theaters thought TV would napsterize them so they kept the content off of TV and thought that would cause it to wither and die. Walt wanted money to build a theme park and Roy wouldn’t give it to him so he sold a license to the Disney vaults to NBC. It was an accident of history. With the Internet, we got 10 years of innovation because there were no movies on line. The high-quality content were from individual people. With digital TV, the movie makers said we get no high-quality content until there’s copy-protection. [BDPG plug.]
+ linkify false
+
+He wants to expunge the words “mission-critical”. People said the Internet was no tmission-critical because they couldn’t control QoS — it’s unreliable! So they built an ATM network. People thought mail was too mision-critical to be left with problematic SMTP. They formed X.400 which sat in a room for a really long time while SMTP was worked out. “Mission-critical” would have kept us from having mail for a while. Napster died yesterday. Napster wasn’t mission-critical or reliable. Labels would tell you why napster wouldn’t work — civillians couldn’t be trusted to rip MP3s, add metadata, host bandwidth, etc. Napster was the fastest growing tech in the world until they were forced at litigation-point to become reliable.
+ linkify false
+
+Raph whispers that this is worse-is-better for networks.
+ linkify false
+ link http://www.jwz.org/doc/worse-is-better.html worse-is-better
+
+Yahoo died since at current rate every human would have to index for 18 hours a day. Google went and looked at dumb, untrained users. CNN is 96% reliable. The Distributed Republic of Blogistan, filled with people who aren’t getting paid (except for Andrew Sullivan) who are more reliable than CNN during crises. Irresponsible, unreliable, successful. We hear no one wants to read books on screen. [book plug] licensed under Creative Commons. We’ve gone from lambskin to Gutenberg Bibles to Gutenberg Project Bibles. People will read off screens. We heard the same about MP3s.
+ linkify false
+
+Cory wants to expunge “optimal”. Optimal is optimized for something. Like delivering audio, books or music. “Consume But Don’t Try Programming Anything” (Hollings’ Bill). We need to look at the innovative uses, not the designed uses. Unoptimized systems: Universal Turing Machine whose flexibility has made it pervasive (DRM outlaws Turing machines), HTML which has allowed really out-there uses (like an app that pings news sites to predict catastrophes), broadcast which has allowed the PVR. All P2P hackers come from the 12 lost tribes of Israel (Populat Power, OpenCola, etc.).
+ linkify false
+ italics something
+
+Hollywood Agenda, as articulated by Jack Valenti, who called the VCR the “Boston Strangler” of the movie world: 1) Digital everywhere. 2) Plug the analog hole. 3) Eliminate the avalanche of peer-to-peer and redesign the Internet to be a great movie-distribution.
+ linkify false
+
+If you care, join the EFF so we can stop this.
+ linkify false
+
+Q: Is there an optimal amount of non-omptimalness? If you get really non-optimal it doesn’t work.
+ linkify false
+ bold Q:
+
+A: Attend to design choices so you don’t close avenues you don’t have to. HTML left more choices than hypercard.
+ linkify false
+ bold A:
+
+Raph: HTML is an example of a tool that is optimally worse.
+ linkify false
+ bold Raph:
+
+Why Nerds have no effect in washington: 1) Bad Hair 2) Arguing about who gets the tab instead of paying it 3) Can’t get into parties with Hollywood people. And that’s a serious problem.
+ linkify false
+
+The role of the technologists is to provide money-making opportunities for the entertainment industry. The role of the entertainment industry is to seek conjunctive relief from these opportunities.
+ linkify false
+
+There’s far less risk to bloggers than journalists since they’re just running their mouths.
+ linkify false
+
+### Bruce Schneier: Fixing Network Security by Hacking the Business Climate #
+ linkify false
+ id bruceS
+ link http://www.aaronsw.com/weblog/000254#bruceS #
+
+Slides (PDF)
+ linkify false
+ link http://www.counterpane.com/presentation4.pdf Slides (PDF)
+
+We’ve got problems to fix that we can’t fix technically. Have to look at it from the point of view of those who have to deal with the problems. In the future, if we can’t do it securely we won’t do it. His mom simply can’t refrain from opening email attachments. Hackers are just an annoyance but good crime is on the inside. We have no solution to insiders. Security is the only thing in technology that’s not improving. And it’s because of complexity.
+ linkify false
+
+Each new version of Windows has had more lines of code and exponentially more security problems. We’re losing the separation between data and code. SOAP is billed as a firewall-friendly protocol, sorta like a skull-friendly bullet. Recommends Normal Accidents — security holes come from being nonlinear and tightly-coupled.
+ linkify false
+ link http://www.amazon.com/exec/obidos/ASIN/0691004129/coolbooks02 Normal Accidents
+
+Security is not a technology problem. Technologists think of things in black and white: you avoid the threat or you don’t. Business look at things as risk. You try and mitigate it but sometimes you lose in which case you pay the cost and move on. Or you can pay someone to take your risk (insurance). Rational companies talk a lot about security, but only do as little as you can get away with. To fix this we have to make security affect the bottom line in an obvious way.
+ linkify false
+
+We outsource anything that is essential and distasteful: tax preparation, weddings, child education. We can outsource computer security too. Counterpane is the combination of the processing power of machines and the creativity of humans. The entertainment industry is a way, way scarier adversary than the NSA ever was. (Audience: and they own your children!)
+ linkify false
+
+../sub-footer.scroll

@@ -1,0 +1,46 @@
+Small pieces loosely joined, which don’t deserve their own weblog entries.
+ linkify false
+ italics Small pieces loosely joined, which don’t deserve their own weblog entries.
+
+Hack of the Day: Aaron’s Do The Right Thing.
+ linkify false
+ link http://www.aaronsw.com/2002/dtrt Aaron’s Do The Right Thing
+
+Garrison Keillor: “It is crucial to put the work in typescript, read it word for word and patch it with a pencil: computer writing tends to be flabby and tone-deaf otherwise.”
+ linkify false
+ link http://phc.mpr.org/content/how_i_write.shtml “It is crucial to put the work in typescript, read it word for word and patch it with a pencil: computer writing tends to be flabby and tone-deaf otherwise.”
+
+John McCarthy: “Paper will be needed until screens are better. […] Print the document for reading and then throw it away. I’ll do that even at the cost of losing the pretty red ink I’ve put on my printout of the Manifesto.”
+ linkify false
+ link http://www.edge.org/discourse/gelernter_manifesto.html#mccarthy “Paper will be needed until screens are better. […] Print the document for reading and then throw it away. I’ll do that even at the cost of losing the pretty red ink I’ve put on my printout of the Manifesto.”
+
+Rat Poison: “Pot and lame type systems like in C/C++ do not mix.” [via mbp, wmf]
+ linkify false
+ link http://ratpoison.sourceforge.net/ Rat Poison
+ link http://ratpoison.sourceforge.net/inspiration.html “Pot and lame type systems like in C/C++ do not mix.”
+ link http://www.advogato.org/person/mbp/diary.html?start=190 mbp
+ link http://wmf.editthispage.com/2002/03/16 wmf
+
+Dave Winer: “This API views a post as a package of metadata with some well-known names and room to grow on an organized or an ad hoc basis. In my experience those are the kinds of APIs that have legs.”
+ linkify false
+ link http://www.xmlrpc.com/metaWeblogApi “This API views a post as a package of metadata with some well-known names and room to grow on an organized or an ad hoc basis. In my experience those are the kinds of APIs that have legs.”
+
+RSS 1.0 Spec: “RSS continues to be re-purposed, aggregated, and categorized, the need for an enhanced metadata framework grows. […] Namespace-based modules allow compartmentalized extensibility.”
+ linkify false
+ link http://purl.org/rss/1.0/ “RSS continues to be re-purposed, aggregated, and categorized, the need for an enhanced metadata framework grows. […] Namespace-based modules allow compartmentalized extensibility.”
+
+The Apple Pro Keyboard has a particularly useless feature: If you hold the “num lock” key down, instead of just pressing it, it will blink and turn off when you let go of it.
+ linkify false
+ link http://www.apple.com/keyboard/ Apple Pro Keyboard
+
+Fresh Googlewhacks: agoraphobic tarsier, subaltern tarsier, agoraphobic meerkat.
+ linkify false
+ link http://www.google.com/search?q=agoraphobic+tarsier agoraphobic tarsier
+ link http://www.google.com/search?q=subaltern+tarsier subaltern tarsier
+ link http://www.aaronsw.com/weblog/agoraphobicmeerkat agoraphobic meerkat
+
+Sponsored by: lethonomia. [via Hecht’s Rare Words, Sean’s Geirlyfr, Swhack’s Weblog]
+ linkify false
+ link http://web.archive.org/web/20010825155306/www.serve.com/hecht/words/rare.htm Hecht’s Rare Words
+ link http://infomesh.net/geirlyfr/ Sean’s Geirlyfr
+ link http://blogspace.com/swhack/weblog/2002/03/17/#i1016326549.428674 Swhack’s Weblog

@@ -1,0 +1,15 @@
+September 4, 2002
+What’s the Berman Bill for?
+===========================
+
+In Politech, Rep. Berman’s office notes that their bill is rather restrictive and that it does not allow copyright holders to hack, stop file-trading, damage computers, bring down P2P networks, violate privacy, or alter files. But no one has ever explained what copyright holders can do. The bill requires copyright holders do not alter any computer file or data. Thus:
+
+- They can’t crack into your computer, because this will alter the data in memory and possibly the virtual memory file.
+- They can’t spread a virus, because that will alter files on the disk.
+
+Nor can they cause “economic loss to any person other than affected file traders” or “economic loss of more than $50.00 [to] the affected file trader”. They can’t attempt a denial of service attack because:
+
+- It would cause economic loss to other users of the network or machine.
+- I would lose over $50. (I was going to sell something on eBay.)
+
+I can’t think of anything the copyright holder can do with these tight restrictions. What do Berman and Coble have in mind?

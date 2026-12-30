@@ -1,0 +1,27 @@
+title today’s featured superhero: Brad Templeton
+date 2002-07-05
+canonicalUrl http://www.aaronsw.com/weblog/000394
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+It seems fitting that for the day we celebrate our freedom, the superhero is Brad Templeton, Chairman of the EFF (donate now!) and all-around net.hero and a very smart guy.
+ linkify false
+ link http://www.templetons.com/brad/ Brad Templeton
+ link http://www.eff.org/ EFF
+
+He’s got some really great and clearly presented ideas on how to solve difficult problems (all must reads): How to Fix DNS (and get rid of ICANN) (summary) (basically, give out registry domains like .wipo, .yahoo and .w3c, each of which with its own policy for how to assign names but none of them are generic terms like .museum or washington.apples. then create new root servers with this policy but which also support the legacy domains and get people to switch), Returning privacy to email (give it zero user-interface), Anti-micropayments: the don’t buy button (instead of having to click buy for every doc, simply click don’t buy when its too expensive or low quality).
+ linkify false
+ link http://www.templetons.com/brad/dns/fix.html How to Fix DNS (and get rid of ICANN)
+ link http://www.templetons.com/brad/dns/summ.html summary
+ link http://www.templetons.com/brad/crypt.html Returning privacy to email
+ link http://www.templetons.com/brad/dontpay.html Anti-micropayments: the don’t buy button
+ italics really great
+ bold all must reads
+
+He also has some thought-provoking writing on privacy: A Watched Populace Never Boils, Larry Ellison’s new national ID card.
+ linkify false
+ link http://www.templetons.com/brad/watched.html A Watched Populace Never Boils
+ link http://www.templetons.com/brad/oracard.html Larry Ellison’s new national ID card
+
+../sub-footer.scroll

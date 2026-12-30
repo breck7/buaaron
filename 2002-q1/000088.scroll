@@ -1,0 +1,11 @@
+title It doesn’t seem like there’s
+date 2002-01-13
+canonicalUrl http://www.aaronsw.com/weblog/000088
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+It doesn’t seem like there’s any way to get weblogs that don’t have RSS into Radio’s system/pages/news section. I’ve got an idea for a little script that does this. It’ll be an RSS feed that returns a link to the webpage with a checksum as its description. When the page changes, the checksum will change, and Radio will think it’s a new item and add a link to its News page.
+ linkify false
+
+../sub-footer.scroll

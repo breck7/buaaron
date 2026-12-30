@@ -1,0 +1,18 @@
+title CodeCon 2003
+date 2002-09-11
+canonicalUrl http://www.aaronsw.com/weblog/000587
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+CodeCon: “CodeCon is the premier showcase of active hacker projects. It is an excellent opportunity for developers to demonstrate their work, and for coding hackers to find out about what’s going on in their community.”
+ linkify false
+ link http://codecon.info/ CodeCon
+
+&lt;wmf&gt; codecon and wtfcon aren’t really related
+ linkify false
+
+&lt;kherr&gt; wtfcon is about beer and warchalking in Toronto.
+ linkify false
+
+../sub-footer.scroll

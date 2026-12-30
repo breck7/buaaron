@@ -1,0 +1,15 @@
+I’ve always wondered how the Internet works. An incredible example of an emergent system, the (relatively) simple rules of how devices play create incredibly large results. Unfortunately, it seems there are few good resources for intelligent people to learn how this system works. There are simplistic explanations (“the packets go through the wires”), guides for doing specific things (“configure your network”, “cram for the Cisco Engineer test”) and of course the specs (“learn Ethernet in 5 years of intense study!”). So, taking the old advice that the best way to learn about something is to write about it, I decided to remedy this problem myself.
+ linkify false
+
+This is intended to be a guide covering the essentials of how the Internet works as part of a bottom-up approach (that is, starting from individual computers) covering enough details to be able to figure out the important features (“you can see where packets come from”) but not enough to create implementations (“the from header is a 36-bit long integer”). I hope you find it helpful. I’m sure many of you out there are much more knowledgeable about this than I so I’d appreciate your feedback, corrections and answers to where I’ve marked questions. Thanks, and enjoy!
+ linkify false
+
+The Internet, mostly waiting to be filled in. The two pieces I’ve written are Ethernet and Internet Protocol (IP).
+ linkify false
+ link http://logicerror.com/internet The Internet
+ link http://logicerror.com/ethernet Ethernet
+ link http://logicerror.com/ip Internet Protocol (IP)
+
+Send your comments to me@aaronsw.com.
+ linkify false
+ link mailto:me@aaronsw.com me@aaronsw.com

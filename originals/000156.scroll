@@ -1,0 +1,4 @@
+Plucky Headline Viewer for Mac. A very nice GUI aggregator, which supports RSS and Perl regexps. They even link to RSS info: “Simple layout, but contains a number of great sites.”
+ linkify false
+ link http://geoffreygrosenbach.com/plucky.html Plucky Headline Viewer
+ link http://blogspace.com/rss/writers RSS info

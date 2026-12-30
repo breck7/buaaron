@@ -1,0 +1,16 @@
+title Boston Trip
+date 2002-04-22
+canonicalUrl http://www.aaronsw.com/weblog/000228
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q2/
+
+../sub-header.scroll
+
+Well, early tomorrow morning I head off to Boston. It’s a short trip and my schedule is tight, but if you’re interested in finding about REST and the Semantic Web or just meeting me, you’re welcome to come. That night is an OpenACS social in the area so you can also stay for that.
+ linkify false
+
+I’m giving my talk at MIT at 1PM, then heading to the W3C for a bit. I’ll be hanging out at the Student Center and grabbing some ice cream around 4PM and the OpenACS social starts at 6PM. I’ve got all my schedule details up and email me if you want to hang out. See you there!
+ linkify false
+ link http://www.aaronsw.com/2002/bostonTrip all my schedule details up
+ italics See you there!
+
+../sub-footer.scroll

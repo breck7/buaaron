@@ -1,0 +1,5 @@
+August 29, 2002
+Transform Your Mac with CandyBar
+================================
+
+Panic, one of my favorite Mac developers, and the iconfactory have teamed up to create CandyBar, an OS X app that lets you customize your OS X icons.

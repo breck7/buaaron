@@ -1,0 +1,12 @@
+title I just completed a major
+date 2002-01-14
+canonicalUrl http://www.aaronsw.com/weblog/000102
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+I just completed a major switchover on the RSS feeds I provide. I hope I didn’t break anything, but if you experience problems, please let me know. The move was necessary to alleviate some scaling issues I was having.
+ linkify false
+ link http://rss.blogspace.com/ the RSS feeds
+
+../sub-footer.scroll

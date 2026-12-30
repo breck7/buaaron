@@ -1,0 +1,5 @@
+September 9, 2002
+Pepper Author Speaks Out
+========================
+
+Daring Fireball: Pepper Author Maarten Hekkelman. “But Pepper 4.0 was not well received. The first releases had some performance issues and people blamed it on going cross platform. However, most of the performance problems were related to fixing bugs internally and were not at all related to the platform switch. The negative feedback spread around; on VersionTracker there were many complaints, and this influenced sales. And then Pepper’s serial number was cracked, I got my first fraud cases, had a quarrel with Tucows, and Pepper didn’t run on Jaguar and then I gave up.”

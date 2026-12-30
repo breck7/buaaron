@@ -1,0 +1,27 @@
+July 25, 2002
+Carl Malamud: NetTopBox
+=======================
+
+Carl Malamud’s giving a status report on the NetTopBox project. (Slides, O’Reilly Page)
+
+Does an overview of IMS. “We look for an artificially constrained marketplace that stops us as engineers.” Domain names: “We’d like to see the value of that industry decrease significantly.” Core technologies: “Lot of work on annotation, etc.”
+
+SetTopBox industry: “totally closed environment”. “smack of the 1970s […] mainframe-style of programming” They were frustrated that the computers in their house weren’t controllable. Why? Consumers are dumb so the things need to be dumbed-down and totally closed. Managers are convinced PCs will go away and people will start using these set top boxes.
+
+He rails against Gemstar. He’s really passionate about this.
+
+How do I find the best media out there? Who are the mavens? What’s the best Sinatra movie?
+
+So what can they do about it? Scrape schedules and put them into some standard format. They’ve got a SpaceMapper tool which turns semi-structured HTML and email into more structured data. Hired NoLimits technology through SourceXChange, some good guys in Romainia.
+
+Next is set of Universal Remotes. Got an EZZapper which you program from your PC but then you have to take it off. He wants it to be online. Can surf websites, send it email, etc. If we build the devices for techies now then the dumbed-down ones will come later.
+
+Trying to sue the government for granting the patents. May be illegal because they’re taking public property and giving it to private orgs w/o due process. Law people said they hadn’t heard that one before. Alternately, claim that EPGs give you news and events and patents take away your free speech. Talked to “the lessigs of the world”. Getting advice from people who think it’s quite important.
+
+Not currently on funding trail but not-for-profit status helps get free law advice. Can’t say “i’ll do this if you fund me” but “i’m doing this, please fund me”.
+
+Don’t want giant list of channels, want list of interesting collections. Sort of like a search engine, also finds DVDs.
+
+Sign up to the mailing lists.
+
+Has some weird obsession with XML database. He should get a TiVo.

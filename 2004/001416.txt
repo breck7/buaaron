@@ -1,0 +1,26 @@
+September 15, 2004
+Published Author
+================
+
+I am greatly honored to announce that my RFC has been published:
+
+> A new Request for Comments is now available in online RFC libraries.
+
+```
+    RFC 3870
+
+    Title:      application/rdf+xml Media Type Registration
+    Author(s):  A. Swartz
+    Status:     Informational
+    Date:       September 2004
+    Mailbox:    me@aaronsw.com
+    Pages:      8
+    Characters: 14195
+    Updates/Obsoletes/SeeAlso:    None
+
+    I-D Tag:    draft-swartz-rdfcore-rdfxml-mediatype-05.txt
+
+    URL:        <ftp://ftp.rfc-editor.org/in-notes/rfc3870.txt>
+```
+
+Read it.

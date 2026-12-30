@@ -1,0 +1,27 @@
+Browsers that Parse, Jorn Barger: “generalise the repeated formatting-patterns and build regexps that can dissect them”
+ linkify false
+ link http://www.robotwisdom.com/web/parsing.html Browsers that Parse
+
+xpath2rss, Mark Nottingham: “XPath is because it’s aware of HTML’s syntax”
+ linkify false
+ link http://mnot.net/xpath2rss/ xpath2rss
+
+Site Summaries in XHTML, Dan Connolly: “If you refer to this profile in your document, you claim that your page is intended to serve as a channel in the RSS sense”
+ linkify false
+ link http://www.w3.org/2000/08/w3c-synd/ Site Summaries in XHTML
+
+syndication formats?, Anil Dash: “aggregators should be able to read an HTML file […] All that would be needed is standardization of names and classes for page elements like DIVs and headers.”
+ linkify false
+ link http://www.dashes.com/anil/index.php?archives/004158.php syndication formats?
+
+—, Brent Simmons: “I like the idea.”
+ linkify false
+ link http://www.dashes.com/anil/index.php?archives/004158.php —
+
+—, Matt Haughey: “I’d prefer to do this over RSS.”
+ linkify false
+ link http://www.dashes.com/anil/index.php?archives/004158.php —
+
+Sounds good to me: RSS: XHTML Profile (RSS XP), spec and XSLT implementation.
+ linkify false
+ link http://www.aaronsw.com/2002/rssXP RSS: XHTML Profile

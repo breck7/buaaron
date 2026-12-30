@@ -1,0 +1,31 @@
+Previously on the Browser Wars: Tim Berners-Lee invented the Web. Mosaic copied the browser, but never got around to implementing the key second half which allows people to edit web pages. Mosaic became Netscape, and kept adding new features to the Web. Microsoft spun around and wrote a Web browser to catch up. The competition worked for a while, but the two browsers ended up implementing similar things in different ways.
+ linkify false
+ italics Previously on the Browser Wars:
+
+Tim Berners-Lee came back onto the scene, in the form of the W3C, bringing both parties to the table to agree on future changes. But the W3C was also filled with idealists who wanted to force everyone to use their ideal web format, instead of documenting what worked. While they had some qualified good ideas (CSS) they introduced a whole new world of complexity. Now browsers had to straddle two worlds: the de facto Web standards and the de jure ones. Both were insanely complex.
+ linkify false
+
+Eventually things got “good enough”. Microsoft wised up and killed IE development. Netscape went open source and rewrote their browser several times before going bankrupt. The W3C ground to a halt.
+ linkify false
+
+But things have been starting up again. Mozilla finally released a decent product. Apple shook things up with the introduction of Safari/WebKit/KHTML, a new and excellent contender. Could things be looking up?
+ linkify false
+
+And now, your featured article: Beating Paul Graham to the punch, Google reminded people about the value of Web apps with their well-designed and cleverly-implemented Gmail. Wow, you could make Web applications that were almost as good as real ones, but even easier to use!
+ linkify false
+ italics And now, your featured article:
+
+Then Apple moved Web apps to the desktop with their elegant and featureful Dashboard. Wow, you could make Web applications that were, essentially, real ones! David Hyatt (of the Safari team) told us about all the nifty things they were adding to the WebKit to make Dashboard better. Nifty! Now the browser would get some quality time, making it better for real apps.
+ linkify false
+ link http://www.apple.com/macosx/tiger/dashboard.html Dashboard
+ link http://weblogs.mozillazine.org/hyatt/archives/2004_07.html#005928 David Hyatt (of the Safari team) told us
+
+But here’s the real kicker. Representatives of Safari, Firefox/Mozilla, and Opera have teamed up to form the WHAT WG. Clearly understanding the screw-ups of the W3C, WHAT is will simply agree upon, write up, and implement changes to HTML. And they plan to do whatever it takes to make HTML a great application language.
+ linkify false
+ link http://whatwg.org/ teamed up to form the WHAT WG
+
+Considering HTML’s stagnation and pain, this may be hard to believe fully, but I’m serious. They talk about things like Digital Signatures, tabbed/wizard interfaces, rich text editing, spreadsheets, and drag and drop, not to mention simpler stuff like date inputs, sliders, and repeatable rows.
+ linkify false
+
+All of this means we’re likely to see a web application renaissance, and thus a software application renaissance. The train to the future is starting up again!
+ linkify false

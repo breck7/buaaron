@@ -1,0 +1,18 @@
+Karl “Be Strict To Be Cool!” Dubost decided to try out Radio. Naturally, he’s as upset as everyone else I know at the awful HTML: “It doesn’t validate!!!” [via Kishore]
+ linkify false
+ link http://www.google.com/search?hl=en&amp;q=%22Be+Strict+to+Be+Cool%21%22 “Be Strict To Be Cool!”
+ link http://radio.weblogs.com/0101733/ try out
+ link http://www.la-grange.net/2002/01/17.html#Radio as upset as everyone else I know
+ link http://www.carnatic.com/kishore/ru/2002/01/20.html#a114 Kishore
+
+To Bryan, whose designs I adore: getting your HTML to validate is not that hard! I wanted to use your Transmitter theme for another site so I ran it thru HTML Tidy a few times and it only needed a little more hand-tweaking before it validated. I’d be happy to help show you how. Just drop me a line.
+ linkify false
+ link http://design.weblogger.com/ Bryan
+ link http://web.archive.org/web/20020120135721/http://www.plexdev.org/faq another site
+ link http://check.theinfo.org/html/tidy HTML Tidy
+ link mailto:me@aaronsw.com drop me a line
+
+Of course you’re still left with the tabel gunk. However, Zeldman points to Eric Meyer’s great CSS/Edge, a great resource for cool uses of CSS. Bryan, I’d love to see some tableless designs.
+ linkify false
+ link http://www.zeldman.com/daily/0102d.html#ala134 points to
+ link http://www.meyerweb.com/eric/css/edge/ CSS/Edge

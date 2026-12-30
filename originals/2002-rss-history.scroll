@@ -1,0 +1,21 @@
+19970309: Microsoft submits the CDF format to the W3C. (example)
+ linkify false
+ link http://www.w3.org/TR/NOTE-CDFsubmit.html submits the CDF format to the W3C
+ link http://www.aaronsw.com/2002/cdfExample example
+
+19970425: Dave Winer: "I've identified three dynamic pages on the DaveNet site, described in a CDF file. Can any software read this file and do something interesting with it?"
+ linkify false
+ link http://davenet.userland.com/1997/04/25/NoTheoriesNeeded Dave Winer
+
+19971215: Dave Winer announces scriptingNews format. (example)
+ linkify false
+ link http://davenet.userland.com/1997/12/15/scriptingNewsInXML announces scriptingNews format
+ link http://www.aaronsw.com/2002/scriptingNewsExample example
+
+19990615: Dave Winer (referring to scriptingNews): "For many people format will be new, but it's actually the oldest syndication format on the web."
+ linkify false
+ link http://my.userland.com/stories/storyReader$11 Dave Winer
+
+RSS introduced (example).
+ linkify false
+ link http://www.aaronsw.com/2002/rssExample example

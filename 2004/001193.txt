@@ -1,0 +1,7 @@
+March 29, 2004
+How iTMS Works
+==============
+
+I just finished writing Behind the iTunes Music Store: A Technical Description of iTMS and FairPlay. As you might guess, it explains how the iTunes Music Store works, including the only human-readable description of how FairPlay, Apple’s DRM system, works. Get it before the government does!
+
+Comments, corrections, and additions are appreciated. Also, I’m looking for a way to intercept and decrypt SSL traffic.

@@ -1,0 +1,9 @@
+June 4, 2002
+AaronSw TV!
+===========
+
+If you’re on Windows or Mac, grab QuickTime 6 and check out my live video feed! Watch me blog and surf the Web from the comfort of your very own home.
+
+rtsp://felter.org/aaronsw
+
+Thanks to Wes for setting up the Darwin Streaming Server and hosting this. Send me an email if you can see me.

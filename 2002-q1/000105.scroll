@@ -1,0 +1,12 @@
+title Does someone have an OPML
+date 2002-01-14
+canonicalUrl http://www.aaronsw.com/weblog/000105
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Does someone have an OPML renderer online? I want to show people what I’m reading.
+ linkify false
+ link http://radio.weblogs.com/0100663/gems/mySubscriptions.opml what I’m reading
+
+../sub-footer.scroll

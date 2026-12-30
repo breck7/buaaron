@@ -1,0 +1,9 @@
+January 5, 2003
+Classic PowerPoint Presentations
+================================
+
+Today’s Chicago Tribune Magazine had a feature story on PowerPoint, which included PowerPoint renditions of two classic works: Robert Frost’s poem, “Stopping by Woods on a Snowy Evening”, and Martin Luther King, Jr.’s “I Have a Dream” speech.
+
+I’ve HTMLized them and put them online.
+
+Power corrupts; PowerPoint corrupts absolutely.

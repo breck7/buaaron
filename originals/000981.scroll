@@ -1,0 +1,12 @@
+Let’s say you’re torn between two worlds. You know that one is a fevered delusion that your mind has created and the other one is reality, but which is which? (Also, you can do accurate multiplication by hand.) Apply this algorithm in both worlds:
+ linkify false
+
+1. Pick a reasonably large random number. (It has to be large enough that you can’t find the square root in your head.)
+ linkify false
+2. Ask someone else in the world to find the square root using a calculator.
+ linkify false
+3. On your own, square the number and see if it matches the number from step 1.
+ linkify false
+
+If the world is real, then the calculator will come up with the correct answer. If it’s in your head, you won’t be able to calculate the square root, and the number the imaginary-person-with-calculator you ask will be wrong.
+ linkify false

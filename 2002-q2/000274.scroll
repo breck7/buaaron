@@ -1,0 +1,15 @@
+title New Hacks
+date 2002-05-21
+canonicalUrl http://www.aaronsw.com/weblog/000274
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q2/
+
+../sub-header.scroll
+
+Two new hacks: HTML Diff (source) highlights the differences between two HTML pages (currently semi-broken, patches appreciated) and Aaron’s Text Converter (source) converts a form of structured ASCII into HTML.
+ linkify false
+ link http://www.aaronsw.com/2002/diff HTML Diff
+ link http://www.aaronsw.com/2002/diff.py source
+ link http://www.aaronsw.com/2002/atx Aaron’s Text Converter
+ link http://www.aaronsw.com/2002/atx.py source
+
+../sub-footer.scroll

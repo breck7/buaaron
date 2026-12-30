@@ -1,0 +1,40 @@
+title Super Searching
+date 2003-07-21
+canonicalUrl http://www.aaronsw.com/weblog/001011
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+(Updated 2002-07-29, see below.)
+ linkify false
+
+The New York Times reports that Amazon is considering a service to allow their users to do a full-text search on the text of all books, and then view the surrounding excerpt. When combined with Amazon’s tabs for Movie Showtimes and Restaurants (including scanned menus), the Times suggests, it almost looks like Amazon is trying to compete with Google.
+ linkify false
+ link http://www.nytimes.com/2003/07/21/technology/21AMAZ.html?ex=1374206400&amp;en=f3c6539cd1b29480&amp;ei=5007&amp;partner=USERLAND The New York Times reports
+ link http://www.amazon.com/exec/obidos/tg/browse/-/562436/ Movie Showtimes
+ link http://www.amazon.com/exec/obidos/tg/browse/-/913908/ Restaurants
+
+This reminds me of an idea I had the other day: TV searching. Google hooks up a bunch of their machines to video capture cards and begins recording all the TV channels. Then, they make a full-text available using the closed captioning information.
+ linkify false
+
+So, let’s say you’re curious about Howard Dean’s stance of smallpox vaccinations. You Google TV for “Howard Dean smallpox” and get back a bunch of animated GIFs showing key scenes (basically a still whenever the picture majorly changes) from the surrounding show, perhaps with a short textual excerpt from cleaned up closed captioning data. You can quickly scan and pick out the one you want — an interview with Dean on Meet the Press. Google then streams the TV excerpt to you live so you can see and hear first-hand what Dean said.
+ linkify false
+
+Google’s mission is to “organize the world’s information and make it universally accessible and useful.” Giving people access to the content they see on TV would go a long way towards this.
+ linkify false
+
+If Google isn’t up for this, maybe the Internet Archive is. They have a Television Archive of news around the world after September 11. What about the rest of time?
+ linkify false
+ link http://www.televisionarchive.org/ a Television Archive of news around the world after September 11
+
+Update: Rob Hague points out AT&amp;TV, an AT&amp;T Cambridge research project which did essentially what I describe. The screenshots look awesome.
+ linkify false
+ link http://www.uk.research.att.com/dart/attv/ AT&amp;TV
+ bold Update:
+
+Joel Abrams and Paul Bausch pointed to TVEyes, whose free consumer service will email you an excerpt whenever a selected word or phrase comes through in the closed captioning. Apparently they also have for-pay services that do more.
+ linkify false
+ link http://consumer.tveyes.com/ TVEyes
+ link http://www.tveyes.com/ for-pay services
+
+../sub-footer.scroll

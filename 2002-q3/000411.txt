@@ -1,0 +1,15 @@
+July 12, 2002
+Writing Useful Web Content
+==========================
+
+Jorn Barger remains one of the foremost authorities on writing useful web content and annotational pages. This is one of the subjects I’m interested in, because I often have crazy dreams of creating topic pages that combine differing points of view and a summary of the issues rather than having to put something like that together in an ad-hoc way each time I discuss the subject. Watching Jorn discuss these issues in a thoughtful way is always inspiring.
+
+Jorn hates reading lots of underlined text (in preference to text buttons (I like text buttons but prefer the look of links being contained inside the brackets)). Hm, maybe this is why people turn underlining off or resort to weird mouseOver box schemes and color schemes that make finding the actual link just about impossible. Again, because of Fitt’s law I usually try to make the link text as long as reasonable, but with long quotes it gets annoying fast.
+
+Aha: “We will distinguish ‘anchor text’ which is positioned between the opening and closing A-tag (ie, usually highlighted blue and underlined) from the longer stretch of ‘link text’ which refers to the link but may not be entirely within the actual anchor tags.”
+
+This reminds me of Sean B. Palmer’s work on integrating yolk/egg into HTML. (Hm, Google can’t find a link. I hope he didn’t take it down!) Sean calls the highlighted text the yolk and the surrounding text the egg. It’d be cool to whip up some CSS that made the egg look like plain text (but still go to the site if you clicked on it) and kept the yolk highlighted. I guess it would look like:
+
+> &lt;a href=”…”&gt;Fred Corp and Ned Labs have announced a joint venture &lt;span class=”yolk”&gt;create killer babies&lt;/span&gt; and deploy them in war-torn countries.&lt;/a&gt; I think this is a bad idea because war-torn countries don’t need any more trouble, least of all killer babies.
+
+in HTML. That’s not so hard to write. Of course it would annoy people without CSS support.

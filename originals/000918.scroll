@@ -1,0 +1,26 @@
+In trying to write some code to use the new Technorati API, I noticed that all the tools for accessing XML documents sucked. So I wrote my own: xmltramp. It makes handling XML documents in Python a piece of cake:
+ linkify false
+ link http://developers.technorati.com/ the new Technorati API
+ link http://www.aaronsw.com/2002/xmltramp/ xmltramp
+ italics sucked
+
+code
+ >>> d = load(URL)
+ >>> d
+ <document>
+ >>> d._dir
+ [<result>, <item>, <item>, ...]
+ >>> str(d.document.weblog.name)
+ "Internet Alchemy"
+
+This was really fun code to write. I thought of the ideal UI for using XML documents, wrote up an example interactive session, and then implemented it. First I wrote the XML objects and then I wrote a SAX parser to build them. The whole thing is under 80 lines (sans tests). The whole thing took an hour and a half.
+ linkify false
+
+Python geeks: Do you have any suggestions on a better way to get output from a SAX parser? Right now I’m having it raise an exception with the object I want as the payload. This seems pretty klugey. Is there a better way? Update: Version 1.1 now passes the result through an attribute in the ContentHandler.
+ linkify false
+ bold Python geeks:
+ bold Update:
+
+I’d love to hear your thoughts. There are some obvious features to be added (serialization, for example) but I think this does enough for now. Time to go use it!
+ linkify false
+ link mailto:xmltramp@aaronsw.com hear your thoughts

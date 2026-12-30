@@ -1,0 +1,32 @@
+title Last Chance to Comment
+date 2003-01-09
+canonicalUrl http://www.aaronsw.com/weblog/000797
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2003/
+
+../sub-header.scroll
+
+ICANN is soliciting comments on two important whois issues. (The whois database explains who owns and runs each domain name.) Today is the last day to comment.
+ linkify false
+
+Issue one: Does whois data need to be accurate? Currently, someone can anonymously report an inaccuracy in the whois database, causing an email to be sent to the registrar, causing an email to be sent to the person who registered the domain, giving them a week to correct the information and get it taken away. Bret Fausett thinks this is too short.
+ linkify false
+ link http://gnso.icann.org/dnso/dnsocomments/comments-whois/Arc02/msg00021.html thinks this is too short
+ bold Issue one:
+
+Issue two: Should whois data be available in bulk? Currently, ICANN requires registrars to make full dumps of whois data for all domain names available for no more $10,000. Of course, all registrars chose to charge $10,000. This basically guarantees that the whois information is only available to spammers and marketers with the money to pay for it, and not researchers or people like you and I. I think that registrars should be required to make the data available to researchers and archivists.
+ linkify false
+ link http://gnso.icann.org/dnso/dnsocomments/comments-whois/Arc02/msg00024.html think that registrars should be required to make the data available to researchers and archivists
+ bold Issue two:
+
+Finally, Karl Auerbach thinks that there’s little point in having a whois database available at all. All it does, he feels, is reduce privacy. Kathryn A. Keiman points out that the whois database has chilling effects for people like human rights activists and others who fear people hurting them.
+ linkify false
+ link http://gnso.icann.org/dnso/dnsocomments/comments-whois/Arc02/msg00025.html thinks that there’s little point in having a whois database available at all
+ link http://gnso.icann.org/dnso/dnsocomments/comments-whois/Arc02/msg00012.html points out that the whois database has chilling effects
+
+Take a few minutes to send your own comments. Email comments-whois@dnso.org. You should also read the current proposal and other submitted comments.
+ linkify false
+ link mailto:comments-whois@dnso.org comments-whois@dnso.org
+ link http://www.dnso.org/dnso/notes/20021130.NCTransferTF-gaining-and-losing-registrars.html read the current proposal
+ link http://www.dnso.org/dnso/dnsocomments/comments-transfer/Arc02/ other submitted comments
+
+../sub-footer.scroll

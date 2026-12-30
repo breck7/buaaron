@@ -1,0 +1,11 @@
+title Hmmph, I’m running into the
+date 2002-01-14
+canonicalUrl http://www.aaronsw.com/weblog/000106
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Hmmph, I’m running into the old “Canêt evaluate the expression because the name –template” hasnêt been defined.” that I got back with the very first versions of Radio. It goes away when I quit and relaunch Radio, tho. It appears to occur when I modify the site template.
+ linkify false
+
+../sub-footer.scroll

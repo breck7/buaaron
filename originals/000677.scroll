@@ -1,0 +1,23 @@
+In a press release, Bernstein reports that the government’s attorney told the court they would not enforce the law against cryptographers working together at conferences and they would treat “assembly language” as source code. Now it’s up to the judge to decide what to do.
+ linkify false
+ link http://www.aaronsw.com/2002/djb-press-20021018 a press release
+
+This case started a decade ago, when Bernstein applied for a license to export his cryptographic research. Then Bernstein was a graduate student at Berekely, now he is an associate professor at UIC, well known for writing the second most popular email and DNS software on the Internet. Then he was represented by the EFF, now he represents himself.
+ linkify false
+ link http://cr.yp.to/export/1992/0630-bernstein.txt applied for a license to export his cryptographic research
+
+(Also interesting to note: a 1984 letter on Bernstein’s site was written by Theodore B. Olson, who was then Assistant Attorney General. Now he is Solicitor General, and argued before the Supreme Court against Mr. Lessig.)
+ linkify false
+ link http://cr.yp.to/export/1984/0828-olson.txt a 1984 letter on Bernstein’s site
+
+I was thinking that were Bernstein to win, he might challenge software patents (which he is known to fight) on similar grounds. Software patents are a government content-specific restriction on speech, in the form of source code. Source code is the preferred means for professionals to discuss and learn about computer algorithms. If those algorithms are patented and one cannot distribute such speech, it crushes the discourse that the patent law was intended to protect! (The quid pro quo of patents is that the public finds out how things work and in return secure to the inventor the “exclusive right to their […] discoveries”.) Bernstein is probably tired of such legal fighting, but were he to take on such a case and win, it would be an impressive and important victory.
+ linkify false
+ link http://cr.yp.to/patents.html which he is known to fight
+ italics quid pro quo
+
+“Words are also actions, and actions are a kind of words.”
+ linkify false
+
+* - Ralph Waldo Emerson, “The Poet”
+ linkify false
+ link http://www.aaronsw.com/2002/thePoet “The Poet”

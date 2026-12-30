@@ -1,0 +1,5 @@
+January 16, 2002
+Locust 2.4 GHz DSSS Drive-Study
+===============================
+
+Locust 2.4 GHz DSSS Drive-Study Analyzer. “The instrument measures coverage of direct sequence CDMA networks which operate on the IEEE 802.11b standard allowing the user to determine the AP (Access Point), PER (Packet Error Rate), and RSSI signal levels aiding in locating the hub and access points of neighboring WLANs.” [via Boing Boing]

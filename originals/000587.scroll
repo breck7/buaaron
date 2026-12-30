@@ -1,0 +1,9 @@
+CodeCon: “CodeCon is the premier showcase of active hacker projects. It is an excellent opportunity for developers to demonstrate their work, and for coding hackers to find out about what’s going on in their community.”
+ linkify false
+ link http://codecon.info/ CodeCon
+
+&lt;wmf&gt; codecon and wtfcon aren’t really related
+ linkify false
+
+&lt;kherr&gt; wtfcon is about beer and warchalking in Toronto.
+ linkify false

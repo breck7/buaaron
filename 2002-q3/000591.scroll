@@ -1,0 +1,16 @@
+title The Last Straw
+date 2002-09-13
+canonicalUrl http://www.aaronsw.com/weblog/000591
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+Straw is “the GNOME 2 desktop news aggregator” and functions very much like NetNewsWire. It uses some of Mark Pilgrim’s great little RSS tools (rssparser, rssfinder, etc.) and BerkeleyDB for storage. Linux, Python, GPL. Nice!
+ linkify false
+ link http://www.freesoftware.fsf.org/straw/ Straw
+ link http://ranchero.com/software/netnewswire/ NetNewsWire
+
+I love apps like this that take all the pieces lying around and glue them together.
+ linkify false
+
+../sub-footer.scroll

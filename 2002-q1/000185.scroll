@@ -1,0 +1,25 @@
+title Other
+date 2002-03-17
+canonicalUrl http://www.aaronsw.com/weblog/000185
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Google: St. Patrick’s Day, Google News [via kottke]
+ linkify false
+ link http://www.google.com/logos/stpatricks_02.gif St. Patrick’s Day
+ link http://news.google.com/ Google News
+ link http://www.kottke.org/notes/0203.html#020314 kottke
+
+Question: Is there a Google Weblog? I want to know all the juicy new Google details, like new Google services, and searching tricks like allintitle. Perhaps I should start one… Update: I started one — let me know what you think.
+ linkify false
+ link http://google.blogspace.com/ started one
+ bold Question:
+ bold Update:
+
+How They Fixed the Millenium Bridge [via kottke]
+ linkify false
+ link http://www.arup.com/MillenniumBridge/challenge/ How They Fixed the Millenium Bridge
+ link http://www.kottke.org/notes/0203.html#020310 kottke
+
+../sub-footer.scroll

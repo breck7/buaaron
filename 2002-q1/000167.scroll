@@ -1,0 +1,34 @@
+title EarthWeb by Marc Stiegler
+date 2002-02-16
+canonicalUrl http://www.aaronsw.com/weblog/000167
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Marc Stiegler’s Earthweb (price check, Amazon) is an answer to his last final exam question in the form of a science fiction novel. It looks at a future where the token evil aliens attempt to destroy the people of Earth every five years, causing humans to unite using the next-generation Web, each person contributing their own unique talents in a last-ditch effort to save the planet.
+ linkify false
+ link http://www.skyhunter.com/marc.html Marc Stiegler
+ link http://www.the-earthweb.com/ Earthweb
+ link http://isbn.nu/067157809X price check
+ link http://www.amazon.com/exec/obidos/ASIN/067157809X/coolbooks02/ Amazon
+ link http://www.skyhunter.com/marcs/finalexam.html#q11 last final exam question
+
+As a story, Earthweb is relatively uninspired. It has a plot reminiscent of Ender’s Game, along with the usual mix of action/adventure, love and evil aliens in a giant spaceship attempting to colonize Earth. But this storyline is an entertaining backdrop against which Steigler describes the future of technology.
+ linkify false
+
+The major technology topics of the book are: smart contracts (capabilities and ecommerce), digital signatures (brands), reputation systems, idea futures (‘castpoints) and the Semantic Web (bidirectional links, typed links, filters, detectors). All of these are exciting stuff, and seeing them presented as such obvious things makes me even more angry that we don’t have them yet. (I’m working as fast as I can!)
+ linkify false
+ link http://www.erights.org/smart-contracts/ smart contracts
+ link http://www.skyhunter.com/marcs/capabilityIntro/ capabilities
+ link http://logicerror.com/digitalSignatures digital signatures
+ link http://logicerror.com/reputation reputation systems
+ link http://hanson.gmu.edu/ideafutures.html idea futures
+ link http://logicerror.com/semanticWeb-long Semantic Web
+
+These technology advances lead to political changes: governments, journalists and other exclusive groups are replaced with free-market systems filtered by reputation systems. Totalitarian regimes are overthrown after tiny talking computers, with Web connections are airdropped.
+ linkify false
+
+All in all, the book is a great explanation to technology that I and others are developing, and I highly recommend it to folks curious what the Web will look like five years from now.
+ linkify false
+
+../sub-footer.scroll

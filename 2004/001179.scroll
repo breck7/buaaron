@@ -1,0 +1,60 @@
+title Sue for Freedom: Saving Steamboat Roy
+date 2004-02-25
+canonicalUrl http://www.aaronsw.com/weblog/001179
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2004/
+
+../sub-header.scroll
+
+Are you an enterprising lawyer who wants to join the fight for freedom? Here are some lawsuits you might consider filing:
+ linkify false
+
+DMCA: It is settled law that code is speech, and its distribution protected by the First Amendment. But the DMCA makes sharing certain types of code (that which lets you view copyrighted works) illegal.
+ linkify false
+ bold DMCA:
+
+Test case: Sue to protect Seth Schoen’s right to distribute his DeCSS Haiku.
+ linkify false
+ link http://www.aaronsw.com/weblog/001142 Seth Schoen’s right to distribute his DeCSS Haiku
+
+Patents: Patent law similarly restricts speech, when it prevents people from sharing code that implements patented algorithms. Code is the language of algorithms, just as equations are the language of physics. The law cannot stop us from discussing certain algorithms just because someone else came up with them first.
+ linkify false
+ bold Patents:
+
+Test case: Sue to protect Don Marti’s right to describe how to compress pictures and play music or Daniel Bernstein’s right to publish encryption software.
+ linkify false
+ link http://burnallgifs.org/ Don Marti’s right to describe how to compress pictures and play music
+ link http://cr.yp.to/patents.html Daniel Bernstein’s right to publish encryption software
+
+Injunctions and Damages: As Ninth Circuit Judge Alex Kozinski has suggested (and his former clerk and now First Amendment law professor agrees with), preliminary injunctions for copyright infringements may well violate the First Amendment. I’ll let the witty Judge Kozinski explain:
+ linkify false
+ link http://notabug.com/kozinski/fairuse&quot; has suggested
+ link http://www1.law.ucla.edu/~volokh/copyinj.htm agrees with
+ bold Injunctions and Damages:
+
+> What’s that you say? Classified documents about our Vietnam war effort have been stolen from the Pentagon and given to the newspapers? You want an injunction to avoid risking the death of soldiers, the destruction of alliances, the prolongation of war? No way, Jose; this is the land of the brave and the home of the free. But wait a minute — did you say someone drew a picture of O.J. Simpson wearing a goofy stovepipe hat? Light the bonfires, it’s Nuremberg time!
+ linkify false
+
+> […] [Imagine] instead [the Courts] are to treat copyright injunctions in these cases the way equitable relief is usually treated, granting them only when there is strong reason to believe that damages will be inadequate. This is what we already do in patent law, where probability of success on the merits does not create a presumption of irreparable harm.
+ linkify false
+
+Volokh also suggests that statutory damages, essentially a form of punitive damages, may also be unconstitutional.
+ linkify false
+ link http://www1.law.ucla.edu/~volokh/speechip.pdf also suggests
+
+Test case: Create a short film called Steamboat Roy. Roy Disney captains a ship. Big brute Michael Eisner pushes him off the bridge. Roy grabs Steve Jobs and pulls him on board. Steve accidentally drops his laptop, which gets eaten by a goat. Steve tries to retrieve it, but the goat turns computer-animated. Eisner throws everyone including the goat overboard, and the ship sinks. Sue for the right to distribute this satire. (more: Steamboat Willie, Roy Disney)
+ linkify false
+ link http://en.wikipedia.org/wiki/Steamboat_Willie Steamboat Willie
+ link http://www.savedisney.com/ Roy Disney
+
+Fair Use: Artists routinely quote small snippets of a musical works, a process now fraught with absurd legalities. I am rarely sued for quoting Martin Luther King, quoting the great musicians should be little different.
+ linkify false
+ bold Fair Use:
+
+Test case: Create a clever song using only 2-3 second snippets from other works. Sue for the right to put it on your website.
+ linkify false
+
+What are your suggestions? And why isn’t anyone doing this?
+ linkify false
+ italics What are your suggestions? And why isn’t anyone doing this?
+
+../sub-footer.scroll

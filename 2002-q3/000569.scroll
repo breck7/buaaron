@@ -1,0 +1,12 @@
+title MAKE RSS FAST!!!
+date 2002-09-04
+canonicalUrl http://www.aaronsw.com/weblog/000569
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q3/
+
+../sub-header.scroll
+
+mnot: RSS Tutorial for Content Publishers and Webmasters. “This tutorial explains the features and benefits of a Web format called RSS, and gives a brief technical overview of it. The reader is assumed to have some familiarity with XML and other Web technologies. It is not meant to be exhaustive; for more information, see the ‘More Information about RSS’ section.”
+ linkify false
+ link http://www.mnot.net/rss/tutorial/ RSS Tutorial for Content Publishers and Webmasters
+
+../sub-footer.scroll

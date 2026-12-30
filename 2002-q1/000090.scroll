@@ -1,0 +1,13 @@
+title Kishore has a top-ranking blog.
+date 2002-01-13
+canonicalUrl http://www.aaronsw.com/weblog/000090
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q1/
+
+../sub-header.scroll
+
+Kishore has a top-ranking blog. Howdy!
+ linkify false
+ link http://www.carnatic.com/kishore/ru/ Kishore
+ italics Howdy!
+
+../sub-footer.scroll

@@ -1,0 +1,15 @@
+January 7, 2003
+Apple Goodies
+=============
+
+Source code to Safari’s HTML renderer: WebCore (announcement and list of changes). Hopefully 3rd-party apps (NNWL, WebDesktop) will use this.
+
+The Apple X Server: X11 for Mac OS X. Awesome!
+
+Funny AlBook commercial: Big and Small.
+
+Safari made me realize that I really don’t like tabbed browsing; I was just using it because everyone else liked it so much. (Update: Or maybe it was because Chimera is so slow otherwise. Either way, another point to mpt.)
+
+On the other hand, I do like spell checking in text-edit forms like this one! :-)
+
+Do you have a copy of Keynote? Email me, I have a few questions. Also, if you’re at Macworld, be sure to pick up a Panic CD.

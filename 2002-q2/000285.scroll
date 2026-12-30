@@ -1,0 +1,12 @@
+title Microsoft Software So Insecure It Could Cost Lives
+date 2002-05-23
+canonicalUrl http://www.aaronsw.com/weblog/000285
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2002-q2/
+
+../sub-header.scroll
+
+Microsoft VP Jim Allchinhas testified that Microsoft code is so insecure it cannot be disclosed. As ESR points out, either a) Microsoft is lying or b) Microsoft has decided that the loss of American lives isn’t worth enough to fix the code.
+ linkify false
+ link http://www.eweek.com/print_article/0,3668,a=26875,00.asp has testified that Microsoft code is so insecure it cannot be disclosed
+
+../sub-footer.scroll

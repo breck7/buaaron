@@ -1,0 +1,39 @@
+title A Backup Solution?
+date 2010-01-03
+canonicalUrl http://www.aaronsw.com/weblog/backup2009
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2010/
+
+../sub-header.scroll
+
+For years I’ve wanted a backup solution that just works. (Here’s a blog post from 2006 asking for it.) The recent Coding Horror disaster got me thinking that this year I should take another look.
+ linkify false
+ link http://www.aaronsw.com/weblog/lazybackup Here’s a blog post from 2006 asking for it.
+
+There have been some great strides in backup software in recent years. For Unix, there’s rdiff-backup , duplicity, brackup, and tarsnap. For Macs, there’s Time Machine (which doesn’t support remote backups), BackBlaze, Mozy, and Carbonite (which don’t do full-disk backups). None of them seem to just work.
+ linkify false
+
+It seems amazing to me how bandwidth and disk drives have gotten huge in recent years, while backup software has gotten more conservative and efficiency-obsessed. If you want to make regular copies of your entire disk, the best program is still old-fashioned dump, a program written in the era of tape drives. All the state-of-the-art stuff is designed to run on particular folders.
+ linkify false
+
+But then I found CrashPlan. For $100, you can back up all your machines to it as often as you like. The installation process is super-simple, it runs in the background without killing your net connection (BackBlaze would always slow my machine and my network down), and it works on Macs as well as Unix. It even makes it easy to control remote headless servers — just open an SSH tunnel to the machine you want to configure and you can use your local client to configure the remote machine.
+ linkify false
+ link http://b9.crashplan.com/consumer/index.html CrashPlan
+
+The only trouble is that it doesn’t support bare-metal restores or xattr. I don’t understand why and hope that’ll be fixed.
+ linkify false
+ link https://crashplan.zendesk.com/forums/30387/entries/29297 doesn’t support bare-metal restores
+ link http://support.crashplan.com/doku.php/articles/supported_metadata xattr
+
+Does anyone know of a better solution?
+ linkify false
+
+Update: Everyone hates Mozy. SpiderOak seems interesting, but is even less designed for full-disk backup.
+ linkify false
+ link https://spideroak.com/ SpiderOak
+ bold Update:
+
+You should follow me on twitter here.
+ linkify false
+ link http://twitter.com/aaronsw here
+
+../sub-footer.scroll

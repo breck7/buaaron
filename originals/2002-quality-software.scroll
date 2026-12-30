@@ -1,0 +1,88 @@
+Quality software is made by artists, not engineers or programmers. But software is unlike other fields of art, because it needs to be superbly functional in addition to aesthetically pleasing.
+ linkify false
+
+I have found that there are two types of quality software: GUI software and UNIX software. Quality GUI software is beautiful to look at, as well as a joy to use. Quality UNIX is beautiful to comprehend, as well as a joy to work with.
+ linkify false
+
+## GUI Software Artists
+ linkify false
+
+- Apple (Applications Team)
+ linkify false
+ link http://www.apple.com/software/ Apple (Applications Team)
+- OmniGroup
+ linkify false
+ link http://www.omnigroup.com/applications/ OmniGroup
+- Panic
+ linkify false
+ link http://www.panic.com/ Panic
+- Ranchero
+ linkify false
+ link http://ranchero.com/software/ Ranchero
+
+While all of their products have some faults, these designers do some of the best work I've seen.
+ linkify false
+
+## UNIX Software Artists
+ linkify false
+
+- D. J. Bernstein
+ linkify false
+ link http://cr.yp.to/software.html D. J. Bernstein
+
+Unquestionably the best UNIX software artist ever, his work repays careful study. Not only is it secure and amazingly functional, but it is also well-designed so that it feels like a masterpiece of art in addition to a piece of software.
+ linkify false
+
+I have noticed that those who like Professor Bernstein's software are quite often very intelligent. The inverse is not always true: while many people who don't like Bernstein's software are not particularly intelligent, some are merely misguided.
+ linkify false
+
+It is a continuing frustration to me that Professor Bernstein has no peer in software design. It would be great to have a culture of innovative quality UNIX software. Currently, it seems all quality UNIX software is, to some degree, emulation:
+ linkify false
+
+- G. Pape
+ linkify false
+ link http://smarden.org/pape/ G. Pape
+- SuperScript
+ linkify false
+ link http://www.superscript.com/software.html SuperScript
+- Bruce Guenter
+ linkify false
+ link http://untroubled.org/ Bruce Guenter
+- Jeff King
+ linkify false
+ link http://www.cs.virginia.edu/~jrk3g/ Jeff King
+- Fefe
+ linkify false
+ link http://www.fefe.de/ Fefe
+- Fabrice Bellard
+ linkify false
+ link http://bellard.org Fabrice Bellard
+- Jens Låås
+ linkify false
+ link http://robur.slu.se/jensl/ Jens Låås
+- Paul Jarc
+ linkify false
+ link http://multivac.cwru.edu/ Paul Jarc
+- Uwe Ohse
+ linkify false
+ link http://www.ohse.de/uwe/software.html Uwe Ohse
+- Chris Johnson
+ linkify false
+ link http://www.palomine.net/qdated/ Chris Johnson
+- Balazs Nagy / Julian Severn
+ linkify false
+ link http://js.hu/package/ Balazs Nagy / Julian Severn
+
+@@Other candidates: David McCusker, Rael Dornfest.
+ linkify false
+
+@@Scholars: me, Matt Webb, Mike Gancarz(?), guy who wrote bstj article, who else?
+ linkify false
+
+Eric S. Raymond is writing a book on the Unix philosophy but it looks like he's getting everything wrong.
+ linkify false
+ link http://www.tuxedo.org/~esr/writings/taoup/ a book on the Unix philosophy
+
+I am interested in hearing about other quality software artists. Please send your suggestions.
+ linkify false
+ link mailto:qualitysoftware@aaronsw.com Please send your suggestions

@@ -1,0 +1,35 @@
+November 14, 2004
+Stephen Pinker on Uniting Techies and Fuzzies
+=============================================
+
+There is nothing to eat for dinner in our cafeteria, so I head off to the small restaurant on campus. On the way there, a man with a British accent stops me to ask for directions to Kresge auditorium. I point in its direction and say “it’s a few buildings that way” and he walks off before I can elaborate.
+
+I wonder what’s at Kresge tonight. I look around and see I’m standing outside the Stanford Humanities Center (SHC) and there’s a poster on the wall. The SHC is holding a conference and oh, look, the keynote is Stephen Pinker at Kresge tonight. I still have half an hour, so I go get dinner first.
+
+As I think about what just happened, I begin to think the man who asked me for directions was Stephen Pinker — imagine, Pinker asking me for directions! — and I put together the pieces in my mind. Who else would be half an hour early yet in a hurry to get moving while also unaware of the campus.
+
+Alas, I find, it is not Stephen Pinker. Pinker has big curly, poofy hair and no British accent. He gives his lecture with a purple-and-green strip-tease PowerPoint on a PC (Tufte be damned!). (By contrast, Zimbardo used a Gill Sans with Keynote on a Mac.) The building is slightly less crowded than when Amy Goodman came.
+
+Pinker starts off with a joke. Noting that he used to be a assistant professor at Stanford, he jokes that when he comes back here “I always feel like I’m being evaluated for tenure”. His argument is thus:
+
+1. The humanities are in trouble. Headlines abound about a malaise, there is a drop in student interest, they haven’t caught the public eye.
+2. The humanities are indispensable. Despite the division of CP Snow’s “Two Cultures” (ubiquitously referred to at Stanford as the techie-fuzzy divide, except by Lessig who thought it was techie-mushy), we need the humanities.
+3. Science is vibrant. It’s contributed ideas, powerful writing, and new facts about the world.
+
+If you look at the history of science, it’s been about “consilience”, a sort of “hierarchical reductionism” where each level’s constituent elements are explained by a lower level.
+
+He follows it up with three case studies.
+
+1. Irregular verb forms. He and his students conducted a series of magnetic brain scans to see how people remember irregular verb forms of past tenses. They notice that when you show them words like “killed” the part of the brain that processes grammar lights up, presumably processing the rule kill+ed. But when you show them an irregular form like “brought” (not “bringed”) then the part of the brain that memorizes definitions of ordinary words (like “duck” or something) lights up. How does this tie into the humanities? Well, you can do some literary history. If you look at older textual works you’ll find that they have far more irregular verb forms, which were lost at some point. The science experiment explains why — people either didn’t memorize that form of the word or they forgot it and they just followed the grammar rule. Their children thus also didn’t learn the irregular form and it got lost. Thus, science explains the reasons for these literary changes.
+2. Percept merging. Acoustic scientists have found that under certain conditions two separate sounds will sound as if they are one simple sound, since the ears break down complex signals into discrete objects, much as the eyes break down patterns of light into physical objects. Of course, when the sounds get close the perception system breaks down and merges them. He plays a sample sound that demonstrates the phenomena for us. Then he shows a letter he got from a student who made a techno remix of the sample, which he also plays for us (it’s genius and the audience loves it). Of course, the real humanistic application of this is in studying songs that use this technique. He shows us two: one by Pachbel and one by an African tribe. Again, science can explain the reasons for certain humanistic results.
+3. Fiction. Why do people spend so much time reading about things that never happened? It doesn’t make much sense. However, if you look at the standard fictional topics, they often involve things which are very deeply rooted in evolution — conflicts between status and roles, conflicts of interest.
+
+In summary, the connections between the humanities and the sciences have the potential to invigorate the humanities.
+
+(In his talk, Pinker uses some great words: “sketchier”, “euphious”, “sensoria”, “polphonous”, and “interdigitated” were the ones I wrote down.)
+
+During the questions, someone asks whether scientists could move over to the humanities after 35, when it’s been shown they’ve typically done their best work. Pinker doesn’t think the skills are precisely transferable like that and he tells a joke about a neurosurgeon having lunch with a historian. The neurosurgeon explains that he intends to build a good practice and make a name for himself before retiring and writing a history of the field. The historian responds that he plans to retire and take up neurosurgery.
+
+But I think the joke puts the lie to Pinker’s point — the humanities really aren’t that difficult to pick up and learn; much of the complication in the subjects is sort of pointless and fake. It seems problematic that his discussion of consilience between the fields doesn’t take this into account.
+
+On the other hand, he also helps me see a vision of art as a sort of grand scientific experiment in seeing what exactly pushes people’s aesthetic buttons through modification and trial and error.

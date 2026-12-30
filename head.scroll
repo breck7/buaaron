@@ -1,0 +1,29 @@
+importOnly
+baseUrl https://buaaron.breck.lol/
+openGraphImage og.png
+blog.parsers
+editBaseUrl https://github.com/breck7/buaaron/blob/main/
+bu.scroll
+replace BU_SITE_NAME buaaron
+replace BU_SITE_DESCRIPTION boo Aaron Swartz. made by @breckyunits
+originalBlogUrl http://www.aaronsw.com/
+replace BU_ORIGINAL_LABEL Original blog ↗
+replace BU_POST_DATE postDate
+
+replace BU_AARON_FOOTER
+ viewSource
+ footer
+  addClass site-footer
+  span BU_SITE_NAME
+  BU_SITE_DESCRIPTION
+   https://twitter.com/breckyunits @breckyunits
+  Writing by Aaron Swartz, from aaronsw.com, licensed CC BY-NC-SA
+   link http://www.aaronsw.com/ aaronsw.com
+   link https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode CC BY-NC-SA
+  BU_ORIGINAL_LABEL
+   originalLink
+  git clone https://github.com/breck7/BU_SITE_NAME
+   linkify false
+   addClass clone-command
+
+BU_HEAD

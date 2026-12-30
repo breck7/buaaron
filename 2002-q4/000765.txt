@@ -1,0 +1,41 @@
+December 17, 2002
+Solution Child
+==============
+
+I’m in the house of Lisa Rein. I never got a chance to ride the Segway. My aches are mostly gone. My computer finished backing up, but then I deleted the backup as part of my crazy travel scheme (see below).
+
+I am in California!
+
+Crazy travel schemes: My main machine, a PowerBook, doesn’t have a working screen which makes it hard to use on trips.
+
+First I just borrowed an iBook and used it, but it didn’t have my files.
+
+Then I brought the PowerBook and the iBook and set them up as a VNC server and client (respectively) over a local-area wireless network, but that was heavy and a real pain.
+
+Then I backed up onto a FireWire drive and brought the drive along to boot off of, but the drive was clunky and required I plug it into the wall, which was inconvenient.
+
+So this time I got clever and copied the hard drive of the iBook onto the FireWire drive I use to back up, and copied he PowerBook’s hard drive onto the iBook’s. Then I had the PowerBook boot off the FireWire drive. Amazingly, it all works. And I don’t see any downsides yet.
+
+It feels like something out of Cory’s novel Down and Out in the Magic Kingdom, where they make backups of brains and grow clones to stick them into.
+
+Party results: The partt was today. Lots of people came and said nice things about Creative Commons. Even Jack Valenti sent in a videotaped testimonial! (This was especially funny because I told people there would be a secret but Very Special Guest, and they would always guess Jack Valenti (presumably joking) and I had to keep a straight face.)
+
+I spent a long time doing nothing early in the day (altho I did press my laptop into service as a software base station), but closer to the start of the party I got so busy that I didn’t get a chance to attend the party! I feel really bad because there were probably a lot of people I would like to meet there, that I couldn’t.
+
+I presented a talk on our metadata (you can get the text I read), but my projector projected a weirdly distorted version of what it was supposed to show without me noticing for a while. I don’t recall, but I bet I was really nervous and did a bad job of reading what I was supposed to. Also, the podium was just the right height that the laptop’s screen totally blocked my face from the audience. But I survived and now there are lots of people who will probably recognize me and think I am doing worthwhile things.
+
+This was certainly my experience at the party. People who deserve far more thanks than me (John Gilmore, Wendy Seltzer, etc.) came up to me and thanked me. I suspect this will be helpful in the future.
+
+Luckily, I got to meet with lots of people after the talking part, but many also left then. I had many conversations with great people (Kragen, Ka-Ping, Seth Schoen, etc.) which I found incredibly enjoyable (Aaron craves the conversation of the intelligent). They also gave me lots of good ideas for Creative Commons. I wish I could have talked forever.
+
+[Anecdote: When Kragen first introduced himself, I thought he was saying CraigN (Craig Newmark, who was also there) since that’s how he pronounced it (I thought it was cray-gen not creg-enn). I was soon able to disambiguate though, because he talked about things that Kragen was more likely to talk about than CraigN was. Also, CraigN spoke on stage which Kragen did not, which helped.]
+
+They also had a band with a Theremin player! I discovered that the Theremin was a real geeky thing, with everyone coming over to watch the amazingly good Theremin player. After the band was done, Larry asked if he could try playing, and a reasonably long line formed. I felt sort of bad because I have a Theremin which I don’t use; it seems like it would be much better in San Francisco. Perhaps we could start a Theremin club.
+
+I also talked to Seth about having the EFF take over the DNS root. He brought me over to John Gilmore who reminded me that he had already taken over the root once. (There are lots of things I want to say to John Gilmore, but I was too timid to say anything. I was also going to offer to host his downed website, but it’s back up! Yay! He gave me a great freedomofthought.org light though (he offered it by asking “Do you seek enlightenment?” “I do,” I responded) . He was also giving out buttons that said “Suspected Terrorist”.)
+
+I’m going with the EFF to a movie on Wednesday. I pointed out to Seth that when I go to a movie, I donate money in the amount I spent to the EFF. What should the EFF do when they go to the movie? Seth found this very funny. We asked Lessig and he suggested that the EFF donate 10 times the amount they spent to themselves.
+
+I think that’s all the stuff I should say on my weblog. Oh, I should also note that there were two people who told me they had come just because of my weblog. I was very touched by that, especially since I have trouble wrapping my head around the fact that there are people I don’t know who read my weblog. If the two of you are reading, hi! If there are others who never introduced themselves, please email me!
+
+OK, I think that’s really it now. I’m off to read Gilmore’s web page.

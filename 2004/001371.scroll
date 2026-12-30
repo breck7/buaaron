@@ -1,0 +1,49 @@
+title When can I keep an enemy combatant?
+date 2004-06-28
+canonicalUrl http://www.aaronsw.com/weblog/001371
+editBaseUrl https://github.com/breck7/buaaron/blob/main/2004/
+
+../sub-header.scroll
+
+A while ago I did some work on a project where I would chart the votes of presidential candidates, Supreme Court Justices, and congressmen. While I never finished it, I thought I’d use my advanced ColorVote™ technology to help people understand today’s Supreme Court rulings on prisoners in Guantanamo. The first column shows the judgment is done. (Some prediction is done for the third row, since the Court didn’t rule directly because of jurisdiction.)
+ linkify false
+ link http://www.aaronsw.com/weblog/001370 didn’t rule directly because of jurisdiction
+
+Citizen of/Captured in | Court | Stevens | Ginsburg | Souter | Breyer | O’Connor | Kennedy | Rehnquist | Thomas | Scalia
+ linkify false
+
+Foreigner / foreign land | Hear | Hear | Hear | Hear | Hear | Hear | Hear* | Keep | Keep | Keep
+ linkify false
+ link http://supct.law.cornell.edu/supct/html/03-334.ZS.html Foreigner / foreign land
+ bold Hear
+
+US citizen / foreign land | Hear | Free | Free | Free | Hear | Hear | Hear | Hear | Keep | Free
+ linkify false
+ link http://supct.law.cornell.edu/supct/html/03-6696.ZS.html US citizen / foreign land
+ bold Hear
+
+US citizen / United States | Free† | Free | Free | Free | Free | Hear† | Hear† | Hear† | Keep† | Free†
+ linkify false
+ link http://supct.law.cornell.edu/supct/html/03-1027.ZS.html US citizen / United States
+ bold Free†
+
+* * Only in Guantanamo Bay.
+ linkify false
+
+† Did not reach the question so I’ve predicted the position. For Justices, I took the most liberal view from another case.
+ linkify false
+
+Key:
+ linkify false
+ bold Key:
+
+Free means the President has no right to keep him.
+ linkify false
+
+Hear means he has the right to a trial about whether he should be kept.
+ linkify false
+
+Keep means the President can arrest him without trial.
+ linkify false
+
+../sub-footer.scroll
