@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Lazy Backup</title>
+ <script>/* This HTML was generated from lazybackup.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/lazybackup">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="If there’s one thing good UI designers know, it’s that the best UI is not to have one at all. Applic">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="Lazy Backup">
+ <meta property="og:description" content="If there’s one thing good UI designers know, it’s that the best UI is not to have one at all. Applic">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/lazybackup">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">November 29, 2006</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="lazybackup.html">Lazy Backup</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph">If there’s one thing good UI designers know, it’s that the best UI is not to have one at all. Applications should just save, security should just work, and computers should just backup.</p>
+<p id="particle74" class="scrollParagraph">Apparently that last task is a harder than it appears, since I still haven’t found decent backup software for Unix (OS X and GNU/Linux).</p>
+<p id="particle76" class="scrollParagraph">Here is how the software should work:</p>
+<ol  start="1."><li id="particle78" >I install it.</li>
+<li id="particle79" >I point it at some storage server (ideally Amazon EC2 and S3, but if that’s too hard then a GNU/Linux server with a large drive).</li>
+<li id="particle80" >I give it a maximum space limit (e.g. store no more than 200GB).</li>
+<li id="particle81" >I give it a maximum up-bandwidth limit (e.g. use no more than 5K/s).</li>
+<li id="particle82" >I tell it to run.</li></ol>
+<p id="particle84" class="scrollParagraph">From then on, it should just work. In the background, it will upload my files to the server using only 5K/s of bandwidth. If I get disconnected from the Internet or reboot my computer, when I get back on it will pick up where it left off. If a file changes it will only send the diff and store that as well. When I run out of disk space it will delete the old diffs.</p>
+<p id="particle86" class="scrollParagraph">It will preserve all the Unix ACLs and permissions and weird Mac OS X resource forks and stuff so that if my drive ever dies I can make a full bootable restore from the backup.</p>
+<p id="particle88" class="scrollParagraph">Does this software exist?</p>
+<p id="particle90" class="scrollParagraph">The closest I’ve seen is <a href="http://www.nongnu.org/rdiff-backup/">rdiff-backup</a>, which is very nice but fails to automate some key steps.</p>
+<p id="particle92" class="scrollParagraph">If it doesn’t exist, let me know if you’re interested in writing it (a wrapper around rdiff-backup to do it shouldn’t be too hard, I would think). I’d be willing to offer a bounty.</p>
+<p id="particle94" class="scrollParagraph">You should follow me on twitter <a href="http://twitter.com/aaronsw">here</a>.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="kahlereport2.html">kahlereport2.html</a> · lazybackup.html · <a href="2taste.html">2taste.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle104" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="lazybackup.html">HTML</a> | <a href="lazybackup.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="lazybackup.scroll">View source</a></div>
+<footer id="particle106" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/lazybackup">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

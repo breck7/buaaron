@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Why I Won’t Use Rimuhosting</title>
+ <script>/* This HTML was generated from rimuhosting.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/rimuhosting">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="I originally got a VPS at Rimuhosting because their website lauded their “fanatical service” and a f">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="Why I Won’t Use Rimuhosting">
+ <meta property="og:description" content="I originally got a VPS at Rimuhosting because their website lauded their “fanatical service” and a f">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/rimuhosting">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">August 27, 2009</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="rimuhosting.html">Why I Won’t Use Rimuhosting</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph">I originally got a VPS at Rimuhosting because their website lauded their “fanatical service” and a friend had concurred. In September 2006, I ordered my first server.</p>
+<p id="particle74" class="scrollParagraph">In December, a friend asked if I knew any good VPS hosts. I said I used Rimuhosting and hadn’t had any problems. “That’s funny,” he replied. “rimuhosting is the company that’s just given me horrible support over the last 2 weeks. No answers to email for 2+ days, then a claim that they didn’t receive it, then I send them the mail server log that says they should have received it, then they say ‘oh, that’s interesting. oh well.’”</p>
+<p id="particle76" class="scrollParagraph">I guess that should have been a sign for me. But instead, he changed his tune: “Well, if everyone thinks they’re so great, maybe I’ll give them another chance.”</p>
+<p id="particle78" class="scrollParagraph">The server went down for maintenance three times and was moved to a new IP once. In April 2008, the real trouble started. I was dinged for bandwidth overruns, apparently because Yahoo! was crawling the same files on my server hundreds of times a day. In June, they complained I was monopolizing the CPU, even though when I logged in the machine was 100% idle. They complained again in October and November and December and offered to take a look at the problem if I gave them root on the box. “Over my dead body,” I thought.</p>
+<p id="particle80" class="scrollParagraph">In December they set a CPU cap on my VPS. Then came the amazing bit. Despite already having sold me a VPS and put a CPU cap on my usage of it, they manually edited my partition to add their SSH key to my authorized_keys, used that to <b>gain root on my box</b>, noticed that a CGI script was using up CPU, and responded by <b>turning off Apache</b>. They didn’t even try to call me to talk about it in advance. They didn’t even call me at all. They just sent a little email. After the fact. The subject? “index.cgi is causing high CPU usage”</p>
+<p id="particle82" class="scrollParagraph">I asked them what was going on. Here was their reply:</p>
+<blockquote id="particle84" class="scrollQuote">In our welcome email we do mention that we have installed our key on your server.</blockquote>
+<blockquote id="particle86" class="scrollQuote">We use that to help our customers. You are able to remove that if you are not comfortable with that.</blockquote>
+<p id="particle88" class="scrollParagraph">Of course, I did remove it. They used their control of the hardware to add it back in.</p>
+<blockquote id="particle90" class="scrollQuote">We work to ensure that customer’s get a fair share of the CPU, and that their servers perform well.</blockquote>
+<blockquote id="particle92" class="scrollQuote">If everyone is trying to max out the CPU then everyone’s performance will be poor. We can set it so that you get a fixed amount of CPU (and then we don’t mind how much CPU want to use). Or we can let your CPU burst up to 100% of a host server CPU core, in which case your server will run fast, but in which case we’d need to make sure you do not monopolize the CPU.</blockquote>
+<p id="particle94" class="scrollParagraph">Or, they can break into my box and turn off my webserver. Oddly they don’t mention that last option.</p>
+<blockquote id="particle96" class="scrollQuote">If you think we can help in any other way, e.g. investigating that script or anything, just let us know.</blockquote>
+<p id="particle98" class="scrollParagraph">I suppose this is the service Rimuhosting is known for. I won’t be taking advantage of it again.</p>
+<p id="particle100" class="scrollParagraph">You should follow me on twitter <a href="http://twitter.com/aaronsw">here</a>.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="gvoiceflaw.html">gvoiceflaw.html</a> · rimuhosting.html · <a href="measurenonprofit.html">measurenonprofit.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle110" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="rimuhosting.html">HTML</a> | <a href="rimuhosting.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="rimuhosting.scroll">View source</a></div>
+<footer id="particle112" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/rimuhosting">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Secure Coin Flipping</title>
+ <script>/* This HTML was generated from 000218.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/000218">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Tomorrow (well, it’s past midnight so today, I guess), I’m supposed to give a talk on cryptography f">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="Secure Coin Flipping">
+ <meta property="og:description" content="Tomorrow (well, it’s past midnight so today, I guess), I’m supposed to give a talk on cryptography f">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000218">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">April 15, 2002</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="000218.html">Secure Coin Flipping</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph">Tomorrow (well, it’s past midnight so today, I guess), I’m supposed to give a talk on cryptography for my number theory course. While preparing it I realized there was one cool cryptographical protocol I hadn’t executed yet: secure coin flips.</p>
+<p id="particle74" class="scrollParagraph">Secure coin flips work like this:</p>
+<ol  start="1."><li id="particle76" >Alice picks a random number and hashes it (using a previously agreed-upon hash function — a hash function is a function that takes a message and scrambles it up) and reveals the hash.</li>
+<li id="particle77" >Bob tries to guess if the number Alice picked is even or odd. He doesn’t know the number, only the hash (which is designed to be practically impossible to reverse) so he’s making a shot in the dark. (To be particularly safe, Bob should probably try to flip a coin of his own.) He tells Alice his guess.</li>
+<li id="particle78" >Alice then reveals whether he was right or wrong, and the original number. Bob can verify Alice isn’t cheating by hashing the number and making sure it’s the same as the hash Alice revealed in step 1.</li></ol>
+<p id="particle80" class="scrollParagraph">Wanna flip with me? 256bcc724e035a29cac6e9b676b56210641f229f — even or odd?</p>
+<p id="particle82" class="scrollParagraph">The one way to cheat is to find both an odd and an even number that hash to the same thing. Using a regular hash function this should be pretty hard to do, but that hasn’t stopped me from looking for one. ;-)</p>
+<code class="scrollCodeBlock">import sha
+h, i = {}, 0
+while 1:
+     i += 1
+     c = sha.new(`i`).hexdigest()
+     if c in h: print "Whoa! it works for", i, "and", h[c]
+     else: h[c] = i</code>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="000217.html">000217.html</a> · 000218.html · <a href="000224.html">000224.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle94" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="000218.html">HTML</a> | <a href="000218.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="000218.scroll">View source</a></div>
+<footer id="particle96" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000218">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

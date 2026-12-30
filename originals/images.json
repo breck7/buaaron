@@ -1,0 +1,424 @@
+{
+  "http://eldred.cc/images/copy_attacks.gif": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://eldred.cc/images/mouse.gif": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://en.wikipedia.org/upload/5/53/Aclu-v-ashcroft-redacted.jpg": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://farm1.static.flickr.com/179/392021925_6abad29d98.jpg?v=0": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://farm3.static.flickr.com/2196/2342213374_b37bcd950c.jpg": {
+    "bytes": 27145,
+    "local": "assets/img-46796da100.jpg",
+    "status": 200
+  },
+  "http://farm3.static.flickr.com/2199/2342212674_3d7fe5beb3.jpg": {
+    "bytes": 49014,
+    "local": "assets/img-47c2165d72.jpg",
+    "status": 200
+  },
+  "http://farm3.static.flickr.com/2353/2342213092_8abf1cd358_m.jpg": {
+    "bytes": 10863,
+    "local": "assets/img-0efff25f99.jpg",
+    "status": 200
+  },
+  "http://farm4.static.flickr.com/3159/2341384145_649e6a6a4c_m.jpg": {
+    "bytes": 18240,
+    "local": "assets/img-f355e88f23.jpg",
+    "status": 200
+  },
+  "http://farm4.static.flickr.com/3268/2342215558_2d94e91f48_m.jpg": {
+    "bytes": 15979,
+    "local": "assets/img-a2326d6e29.jpg",
+    "status": 200
+  },
+  "http://ginger.hpl.hp.com/shl/papers/ranking/histo.jpg": {
+    "local": null,
+    "status": "error:RemoteDisconnected"
+  },
+  "http://graphics8.nytimes.com/images/2009/02/13/us/13records_span.jpg": {
+    "bytes": 28246,
+    "local": "assets/img-02edf77046.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/006073132X.01._SCMZZZZZZZ_.jpg": {
+    "bytes": 5838,
+    "local": "assets/img-f0ec53f576.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0151008779.01._SCMZZZZZZZ_.jpg": {
+    "bytes": 3899,
+    "local": "assets/img-a7ffade7fa.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0195179838.01.MZZZZZZZ.jpg": {
+    "bytes": 6387,
+    "local": "assets/img-72593c0d6f.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0375421890.01.MZZZZZZZ.jpg": {
+    "bytes": 4589,
+    "local": "assets/img-ef4ebe70f0.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0375508465.01._SCMZZZZZZZ_.jpg": {
+    "bytes": 4107,
+    "local": "assets/img-ce290c367f.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0385514352.01.MZZZZZZZ.jpg": {
+    "bytes": 5301,
+    "local": "assets/img-7cedec2789.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0393327604.01.MZZZZZZZ.jpg": {
+    "bytes": 4845,
+    "local": "assets/img-cace9a7a96.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0399153640.01.MZZZZZZZ.jpg": {
+    "bytes": 5070,
+    "local": "assets/img-ba88f423ce.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0465046754.01._SCMZZZZZZZ_.jpg": {
+    "bytes": 4097,
+    "local": "assets/img-c9cafddc4c.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0521777445.01.MZZZZZZZ.jpg": {
+    "bytes": 5347,
+    "local": "assets/img-f71b429d20.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0679751661.01._SCMZZZZZZZ_.jpg": {
+    "bytes": 4990,
+    "local": "assets/img-b5b9afd5fd.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0691125961.01.MZZZZZZZ.jpg": {
+    "bytes": 3294,
+    "local": "assets/img-2810b29302.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0743200233.01.MZZZZZZZ.jpg": {
+    "bytes": 6051,
+    "local": "assets/img-b3fdaeab28.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0743267265.01._SCMZZZZZZZ_.jpg": {
+    "bytes": 4622,
+    "local": "assets/img-b0853fbc6f.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0743540050.01._SCMZZZZZZZ_.jpg": {
+    "bytes": 8317,
+    "local": "assets/img-aacf627b0a.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/0976147505.01._SCMZZZZZZZ_.jpg": {
+    "bytes": 4118,
+    "local": "assets/img-f5f4d026bf.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/1586483862.01.MZZZZZZZ.jpg": {
+    "bytes": 7915,
+    "local": "assets/img-d59644d093.jpg",
+    "status": 200
+  },
+  "http://images.amazon.com/images/P/189707106X.01.MZZZZZZZ.jpg": {
+    "bytes": 5459,
+    "local": "assets/img-cf72c98d69.jpg",
+    "status": 200
+  },
+  "http://images.google.com/images?q=tbn:www.mstrauss.com/photos/MickyMouse.gif": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://img.timeinc.net/time/asia/magazine/2007/0430/a_rory_stewart_0430.jpg": {
+    "local": null,
+    "status": "error:RemoteDisconnected"
+  },
+  "http://jitcrunch.cafepress.com/jitcrunch.aspx?bG9hZD1ibGFuayxibGFuazoxMTJfRi5qcGd8bG9hZD1MMCxodHRwOi8vaW1hZ2VzLmNhZmVwcmVzcy5jb20vaW1hZ2UvMTczMzI1NDBfNDAweDQwMC5qcGd8fHNjYWxlPUwwLDExNyw1MixXaGl0ZXxjb21wb3NlPWJsYW5rLEwwLEFkZCwxODYsMTE3fGNwPXJlc3VsdCxibGFua3xzY2FsZT1yZXN1bHQsMCw0ODAsV2hpdGV8Y29tcHJlc3Npb249OTV8": {
+    "local": null,
+    "status": "error:RemoteDisconnected"
+  },
+  "http://radio.weblogs.com/0100663/images/80thumb.jpg": {
+    "local": null,
+    "status": "error:RemoteDisconnected"
+  },
+  "http://ranchero.com/images/netNewsWire.jpg": {
+    "bytes": 6605,
+    "local": "assets/img-ac25974a05.jpg",
+    "status": 200
+  },
+  "http://static.userland.com/images/grubbforcongressmanilasitescom/taragrubb4congress.gif": {
+    "bytes": 51819,
+    "local": "assets/img-eec0eca2a6.gif",
+    "status": 200
+  },
+  "http://static.userland.com/images/wmf/MarkMandAaronSw.jpg": {
+    "bytes": 94008,
+    "local": "assets/img-20d5cd8ed5.jpg",
+    "status": 200
+  },
+  "http://stuff.halibut.com/images/shirts/img_regex_sm.gif": {
+    "bytes": 4021,
+    "local": "assets/img-4509e106d5.gif",
+    "status": 200
+  },
+  "http://upload.wikimedia.org/wikipedia/commons/2/27/Bell-gray-smoking-gun.png": {
+    "bytes": 349118,
+    "local": "assets/img-c86b4085d9.png",
+    "status": 200
+  },
+  "http://upload.wikimedia.org/wikipedia/commons/3/33/Seigenthaler_effect.JPG": {
+    "bytes": 9559,
+    "local": "assets/img-56a7f267fa.jpg",
+    "status": 200
+  },
+  "http://webpy.org/static/redditino.png": {
+    "bytes": 1286,
+    "local": "assets/img-f90be46c51.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/aaronsw.obj/visual.gif": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/2002/copychart": {
+    "bytes": 3540,
+    "local": "assets/img-02207e4b50.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/eldredActGraph": {
+    "bytes": 7574,
+    "local": "assets/img-eff8bf69f8.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/fonts/electralh": {
+    "bytes": 3393,
+    "local": "assets/img-56b75537ad.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/fonts/goldencockerel.png": {
+    "bytes": 3368,
+    "local": "assets/img-2ee4b63f0e.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/fonts/mrseaves.png": {
+    "bytes": 3009,
+    "local": "assets/img-43d9b10a50.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/fonts/spira.png": {
+    "bytes": 3634,
+    "local": "assets/img-b0782246c7.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/freemickey": {
+    "bytes": 2060,
+    "local": "assets/img-80604953db.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/gelernterNov7-1": {
+    "bytes": 12785,
+    "local": "assets/img-9d81ea74aa.jpg",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/i-want-to-believe-small": {
+    "bytes": 4144,
+    "local": "assets/img-5277cb9a5f.jpg",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/larryandme": {
+    "bytes": 244963,
+    "local": "assets/img-63d6771906.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/rss30logo": {
+    "bytes": 416,
+    "local": "assets/img-fa7c18f53c.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/suspectedTerrorist/button-400.png": {
+    "bytes": 9153,
+    "local": "assets/img-331418cac5.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/tiaDiagram": {
+    "bytes": 49629,
+    "local": "assets/img-e64a578350.gif",
+    "status": 200
+  },
+  "http://www.aaronsw.com/2002/timblAndMe.jpg": {
+    "bytes": 24087,
+    "local": "assets/img-801f628ba1.jpg",
+    "status": 200
+  },
+  "http://www.aaronsw.com/photos/japan03/IMG_2269.JPG?display=thumbnail": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/misc/IMG_1368.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/misc/IMG_1393.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/misc/IMG_1406.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/misc/IMG_1407.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/misc/IMG_1427.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/misc/IMG_1435.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/misc/IMG_2821.JPG?display=small": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/sfp/IMG_2804m.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/sfp/IMG_2806m.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/photos/sfp/IMG_2807.JPG?display=medium": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/weblog/static/IMG_2468_1.jpg": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/weblog/static/ScheuerHeadshot.gif": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/weblog/static/adapitch": {
+    "bytes": 43614,
+    "local": "assets/img-eb30fa5814.jpg",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/alfie_kohn.jpg": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.aaronsw.com/weblog/static/blogspace": {
+    "bytes": 46222,
+    "local": "assets/img-b79739611e.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/cnscover": {
+    "bytes": 43178,
+    "local": "assets/img-bde51bc2f2.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/fired.jpg": {
+    "bytes": 70689,
+    "local": "assets/img-6eb8c29098.jpg",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/hitchens": {
+    "bytes": 32452,
+    "local": "assets/img-d5949fec34.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/mccarthy": {
+    "bytes": 6309,
+    "local": "assets/img-31b0e2f309.jpg",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/mmfa-book-large.png": {
+    "bytes": 12969,
+    "local": "assets/img-5a6ff73987.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/moodchart": {
+    "bytes": 40479,
+    "local": "assets/img-81a6aea98b.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/oreilly": {
+    "bytes": 36327,
+    "local": "assets/img-dfa1908ff4.png",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/static/serenity.jpg": {
+    "bytes": 11400,
+    "local": "assets/img-da00f79b93.jpg",
+    "status": 200
+  },
+  "http://www.aaronsw.com/weblog/tested.jpg": {
+    "bytes": 48335,
+    "local": "assets/img-0f96637e56.jpg",
+    "status": 200
+  },
+  "http://www.archive.org/images/P1010028-s.jpg": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.cloudmark.com/img/tutorial/cloudmark.gif": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.harrumph.com/casio/shoes-2.JPG": {
+    "local": null,
+    "status": "html-not-image"
+  },
+  "http://www.motherjones.com/news/hellraiser/2005/01/hellraiser_200x222.jpg": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.mozillazine.org/weblogs/hyatt/menu1.PNG": {
+    "local": null,
+    "status": "html-not-image"
+  },
+  "http://www.oreillynet.com/~rael/images/i_want_to_believe.jpg": {
+    "local": null,
+    "status": "html-not-image"
+  },
+  "http://www.rdwarf.com/~kioh/haxorec40.jpg": {
+    "bytes": 42629,
+    "local": "assets/img-08c1d12c1d.jpg",
+    "status": 200
+  },
+  "http://www.sccs.swarthmore.edu/org/phoenix/2002/2002-12-05/img/12526-1-f-auto.jpg": {
+    "local": null,
+    "status": "error:HTTPError"
+  },
+  "http://www.theshrubbery.com/udn/elephant.gif": {
+    "local": null,
+    "status": "html-not-image"
+  },
+  "http://www.tmbg.com/images/hippie.gif": {
+    "bytes": 3404,
+    "local": "assets/img-b211489cbd.gif",
+    "status": 200
+  },
+  "http://www.zooko.com/images/zooko.jpg": {
+    "local": null,
+    "status": "html-not-image"
+  }
+}

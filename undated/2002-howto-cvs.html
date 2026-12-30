@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<p id="particle2" class="scrollParagraph">undated true</p>
+<head>
+ <meta charset="utf-8">
+ <title>How to Do Version Control with CVS</title>
+ <script>/* This HTML was generated from 2002-howto-cvs.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/2002/howto/cvs">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="undated true">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="How to Do Version Control with CVS">
+ <meta property="og:description" content="undated true">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle60" href="#main" class="skip-link">Skip to content</a>
+<header id="particle62" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/howto/cvs">Original blog ↗</a></p></nav></header>
+<div id="particle64" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle65" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">Date not stated</div>
+<div class="scrollSection"><h1 id="particle67" class="printTitleParser"><a href="2002-howto-cvs.html">How to Do Version Control with CVS</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle73" class="scrollParagraph"><a href="http://www.aaronsw.com/">Aaron Swartz</a></p>
+<p id="particle75" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/howto/">How to Do Stuff</a></p>
+<p id="particle77" class="scrollParagraph">Pick a directory to put the CVS repository (where all the file history is stored). For concreteness, we’ll say /Users/joe/Documents/cvsroot/</p>
+<code class="scrollCodeBlock">$ cvs -d /Users/joe/Documents/cvsroot init</code>
+<p id="particle81" class="scrollParagraph">This initializes the repository. Now you’re ready to put stuff in it.</p>
+<p id="particle83" class="scrollParagraph">Enter the directory you want to be CVS controlled:</p>
+<code class="scrollCodeBlock">$ cd ~/Projects/MyProject</code>
+<p id="particle87" class="scrollParagraph">Now you can import the current directory (the one you’re in) into CVS:</p>
+<code class="scrollCodeBlock">$ cvs -d /Users/joe/Documents/cvsroot import -m "initial import" myproject me initial</code>
+<p id="particle91" class="scrollParagraph">Each CVS version of a file has a message, or comment attached to it. Most people use these to note what changes were made in that checkin. Here we use -m "initial import" to say that the message used for this the first version of all these files should be "initial import".</p>
+<p id="particle93" class="scrollParagraph">Each CVS repository holds several different modules (projects) which can be checked out individually. In this command line, ‘myproject’ is what you want the module containing the current directory to be named. (‘me’ and ‘initial’ are vendor and release tags, respectively, and nobody I know ever uses them so it doesn’t matter what they’re named.)</p>
+<p id="particle95" class="scrollParagraph">OK, so now you’ve got a CVS repository set up. The next thing to do is to "check out" an instance of it:</p>
+<code class="scrollCodeBlock">$ mkdir ~/VersionControlledProjects
+$ cd ~/VersionControlledProjects
+$ cvs -d /Users/joe/Documents/cvsroot checkout myproject
+(`myproject' is the module name we assigned above.)</code>
+<p id="particle99" class="scrollParagraph">Now CVS will make a lot of noise and create a directory named ‘myproject’ which contains all the files the directory you checked in did (hopefully). This directory is “controlled” by CVS.</p>
+<p id="particle101" class="scrollParagraph">Now you can edit these files using whatever program you want. When you’ve finished making a change and want it to be archived, you can checkin the current state of the code with cvs:</p>
+<code class="scrollCodeBlock">$ cd ~/VersionControlledProjects/myproject
+$ cvs checkin -m "added the fobnitz component"
+(assuming the change you made was adding the frobnitz component)</code>
+<p id="particle105" class="scrollParagraph">CVS will check the files you have against the version archived in the directory, and take all the differences and archive those as a new version. CVS will say something like:</p>
+<code class="scrollCodeBlock">new revision: 1.2; previous revision: 1.1</code>
+<p id="particle109" class="scrollParagraph">1.2 is the version number of this new modified file.</p>
+<p id="particle111" class="scrollParagraph">If you create a new file, CVS won’t automatically check it in. You have to do:</p>
+<code class="scrollCodeBlock">$ cvs add newfile</code>
+<p id="particle115" class="scrollParagraph">and then it will be checked in the next time you run cvs checkin (cvs commit, cvs ci, and cvs checkin are all the same thing).</p>
+<p id="particle117" class="scrollParagraph">If you or someone else checks in a change from another directory, it won’t automatically propagate to your directory. To get CVS to look for new updates and apply them to your files, run:</p>
+<code class="scrollCodeBlock">$ cvs update -Pd</code>
+<div class="scrollSection"><h2 id="particle121" class="scrollParagraph">Variant: Running CVS over a network</h2>
+</div>
+<p id="particle123" class="scrollParagraph">If you want to run CVS over a network, everything is the same as the instructions above except for a few changes. First, pick the computer (the server) you want to have the CVS repository. For concreteness, say this is cvsmac. Run an SSH server on cvsmac. (On Mac OS X, you can do this by going to System Preferences/Sharing/Services and checking the Remote Login box.) You also need an account on cvsmac. For concreteness, say it’s named joe.</p>
+<p id="particle125" class="scrollParagraph">Now in every session before you run CVS, run:</p>
+<code class="scrollCodeBlock">$ export CVS_RSH=ssh</code>
+<p id="particle129" class="scrollParagraph">(To automate this, add it to your .profile.)</p>
+<p id="particle131" class="scrollParagraph">Now, instead of running:</p>
+<code class="scrollCodeBlock">$ cvs -d /Users/joe/Documents/cvsroot  (some command)</code>
+<p id="particle135" class="scrollParagraph">in the commands above, run:</p>
+<code class="scrollCodeBlock">$ cvs -d:ext:joe@cvsmac: /Users/joe/Documents/cvsroot/  (some command)</code>
+<p id="particle139" class="scrollParagraph">CVS will ask you for your password and connect over the network to execute the command on the other machine. (But checkouts will create a directory on the machine you’re connecting from.)</p>
+<div class="scrollSection"><h2 id="particle141" class="scrollParagraph">Recovering files from CVS</h2>
+</div>
+<p id="particle143" class="scrollParagraph">To recover version 1.7 of criticalfile, just run:</p>
+<code class="scrollCodeBlock">$ cvs update -r 1.7 criticalfile</code>
+<p id="particle147" class="scrollParagraph">(You can also do -D date to specify a date instead of a version.)</p>
+<p id="particle149" class="scrollParagraph">Running:</p>
+<code class="scrollCodeBlock">$ cvs diff criticalfile</code>
+<p id="particle153" class="scrollParagraph">will show the changes you made since you last checkin critical file.</p>
+<code class="scrollCodeBlock">$ rm criticalfile
+$ cvs update criticalfile</code>
+<p id="particle157" class="scrollParagraph">will delete criticalfile and replace it with the last checked in version. (You’ll lose any changes you’ve made!)</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="2002-hourglass.html">2002-hourglass.html</a> · 2002-howto-cvs.html · <a href="2002-howto-passwords.html">2002-howto-passwords.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle167" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="2002-howto-cvs.html">HTML</a> | <a href="2002-howto-cvs.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="2002-howto-cvs.scroll">View source</a></div>
+<footer id="particle169" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/howto/cvs">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

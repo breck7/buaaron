@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>irby nation</title>
+ <script>/* This HTML was generated from 000452.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/000452">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Lots of new O’Reilly books. I bought IP Routing today. There’s also IPv6 Essentials (the snail book!">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="irby nation">
+ <meta property="og:description" content="Lots of new O’Reilly books. I bought IP Routing today. There’s also IPv6 Essentials (the snail book!">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000452">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">July 28, 2002</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="000452.html">irby nation</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph">Lots of new O’Reilly books. I bought <a href="http://www.oreilly.com/catalog/iprouting/">IP Routing</a> today. There’s also <a href="http://www.oreilly.com/catalog/ipv6ess/">IPv6 Essentials</a> (the <i>snail</i> book!), <a href="http://www.oreilly.com/catalog/openssl/">OpenSSL</a>, <a href="http://www.oreilly.com/catalog/mozilla/">Creating Applications with Mozilla</a>, HTTP: The Definitive Guide, <a href="http://www.oreilly.com/catalog/voip">VoIP</a>, <a href="http://www.oreilly.com/catalog/macosxunixdev/">Mac OS X for Unix Developers</a>, <a href="http://www.oreilly.com/catalog/lunixmacosx">Learning Unix for Mac OS X</a>. 10 OS X books.</p>
+<p id="particle74" class="scrollParagraph">seen on a .sig: “A day without sunshine is like a day in Seattle.” When I was at OSCON, a nice fellow from <a href="http://www.affero.com/">Aferro</a> gave me a t-shirt that says ‘.sigs for the commons’ on the back.</p>
+<p id="particle76" class="scrollParagraph">Every day makes me want to move to California more. It seems like everyone is there. Kragen sure seems to be the center of attention. He appears on several diaries I read, including that of <a href="http://vitanuova.loyalty.org/latest.html">Seth Schoen</a>. I wonder what it would like to live near cool and smart people like them. (Kragen <a href="http://lists.canonical.org/pipermail/kragen-journal/">has a dirary of his own</a>, BTW.) Ping emailed saying he’s also a friend of Kragen’s. <i>See!</i> I have little intelligent face-to-face discussion outside my family these days.</p>
+<p id="particle78" class="scrollParagraph">Heh, the PSF <a href="http://python.org/psf/records/board/minutes-2002-06-11.html">holds meetings on IRC</a>.</p>
+<p id="particle80" class="scrollParagraph">In the same spirit of my HTML hack (below) I put together <a href="http://www.aaronsw.com/2002/tramp.py">a module that makes RDF more palatable to Python programmers</a>. It uses <a href="http://rdflib.net/">RDFLib</a> for the parsing and such. Here’s a simple example that prints out an RSS 1.0 item:</p>
+<code class="scrollCodeBlock">for item in channel[rss.items]:
+    print item[rss.title], "(" + str(item[rss.link]) + ")"
+    print item[rss.description]
+    print</code>
+<p id="particle84" class="scrollParagraph">Mark Bernstein, who soaks up more media than anyone I know has <a href="http://markBernstein.org/Jul0201.html#note_18777">a list of hypertext movies</a>.</p>
+<p id="particle86" class="scrollParagraph">Neat, David McGuire of the Washington Post for <a href="http://www.washingtonpost.com/wp-dyn/articles/A12982-2002Jul28.html">has some key points on each of the dot-org proposals</a>. This is the first kind of summary of the proposals I’ve seen. I hope people do more, and more in-depth ones.</p>
+<p id="particle88" class="scrollParagraph">Based on some code of Ka-Ping’s I wrote <a href="http://www.aaronsw.com/2002/html.py">a little Python HTML module</a> that lets you create HTML files like this:</p>
+<code class="scrollCodeBlock">html(head(
+    title("This is a page.")), 
+    body(
+        h1("This is a page.", c="fool"), 
+        p("This ", em('is'), " a paragraph.")
+    )
+)</code>
+<p id="particle92" class="scrollParagraph">It needs some work still, but feel free to let me know what you think. <a href="http://diveintomark.org/">Mark Pilgrim</a> pointed me to <a href="http://starship.python.net/crew/friedrich/HTMLgen/html/main.html">HTMLgen</a>. He also sent me pointers to <a href="http://users.binary.net/thehaas/htmlex.py">a table example</a> and <a href="http://www.w3j.com/6/s3.vanrossum.html#MARKER-9-23">a funny example from an article by Guido</a>. It’s interesting but I think this is a little cleaner/simpler. Since the functions just return text you can add them together and create new functions for templates. Like:</p>
+<code class="scrollCodeBlock">def default(t, c): return html(
+    head(
+        title(t), 
+        link(rel="stylesheet", type="text/css", href="style.css")
+    ),
+    body(
+        div(h1(t), id="banner"), 
+        div(c, c="content"), 
+        div(address(a("Aaron Swartz", href="http://www.aaronsw.com/")
+    ))))</code>
+<p id="particle96" class="scrollParagraph">I didn’t know there was a <a href="http://groups.google.com/groups?group=gnu">gnu.* series of newsgroups</a>.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="000451.html">000451.html</a> · 000452.html · <a href="000453.html">000453.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle106" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="000452.html">HTML</a> | <a href="000452.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="000452.scroll">View source</a></div>
+<footer id="particle108" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000452">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

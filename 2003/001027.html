@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Secrets of Standards</title>
+ <script>/* This HTML was generated from 001027.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/001027">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="In mjd’s talk “Mailing List Judo” (removed from the Web due to its evil content), he gives several s">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="Secrets of Standards">
+ <meta property="og:description" content="In mjd’s talk “Mailing List Judo” (removed from the Web due to its evil content), he gives several s">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/001027">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">August 20, 2003</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="001027.html">Secrets of Standards</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph">In <a href="http://perl.plover.com/">mjd</a>’s talk “Mailing List Judo” (removed from the Web due to its evil content), he gives several strategies for getting your changes into Perl. The key point is that you only need to convince one person to accept your patch: the patch pumpkin. (The patch pumpkin is the one who folds patches into the official distribution of Perl.) Everyone else can be reasonably ignored.</p>
+<p id="particle74" class="scrollParagraph">With many standards projects, the process is reasonably similar. The group’s output takes the form of a set of documents, each of which is controlled by one or two people (the Editors) who fold in changes and maintain the official version. There’s sometimes also a dispute-resolution process (voting, consensus, etc.) if the editor doesn’t know what to put in or the group disagrees with the editor.</p>
+<p id="particle76" class="scrollParagraph">The genius of <a href="http://intertwingly.net/wiki/pie/">Sam’s wiki</a> was that there was no editor. Thought something was ugly? Change it. Think the text needed clarification? Clarify it. Sometimes disputes spilled out into separate pages but for the most part the process worked amazingly well.</p>
+<p id="particle78" class="scrollParagraph">But the process failed when it came to the big unresolved disputes. What should we name it? Should we encode HTML? There were polls but people didn’t trust them. There were discussions but they never came to consensus. And often the loudest or most persistent voice would win by pushing their opponent to exhaustion. Unfortunately the most persistent voice is often the least experienced.</p>
+<p id="particle80" class="scrollParagraph">As we’ve begun to write actual specs, things have gotten even worse. Joe Gregorio and Mark Nottingham have become traditional editors of the API and feed format respectively. Sam Ruby and Mark Pilgrim took control of the spec by declaring milestones and updating their validator accordingly. The Wiki was turned into a unavigable swamp of a discussion forum for the drafts edited by other people. It’s less than clear how to be a real part of the core group.</p>
+<p id="particle82" class="scrollParagraph">It’s not too late to turn things around. Specs could be moved back into the wiki until they’re nearly done. Editors, instead of being gatekeepers, could be helpful moderators. A clear process for making controvertial decisions could be decided on. And the validator could follow consensus instead of leading it. But do the people running the show want this?</p>
+<p id="particle84" class="scrollParagraph">Standards bodies tread a fine line between organizations for the public good and shelters for protecting collusion that would be otherwise illegal under antitrust law. For the dominent vendors involved, the goal is to give the illusion of openness while giving themselves full control to enforce their will behind the scenes.</p>
+<p id="particle86" class="scrollParagraph">The IETF is a good example of this. Often lauded by the public as a model of openness and and and freedom, the reality is that working group chairs, appointed by a self-elected ruling board, get away with declaring whatever they want (usually an inferior and difficult to implement alternative) as “rough consensus”, routinely ignoring comments from the public and objections from working group members. One working group (in charge of DNS extentsions) went so far as to <a href="http://cr.yp.to/djbdns/namedroppers.html">censor mail from working group members</a>. The dictators running the IETF, when informed, didn’t seem to mind.</p>
+<p id="particle88" class="scrollParagraph">Is the same sort of thing at work in the Pie/Echo/Atom Project? It appears so at first glance: Sam running the show from behind the scenes, putting friends in charge of the specs (although that isn’t what actually happened). The lack of a dispute-resolution process only makes things worse: when there’s no clear guide on how to make decisions or contributions, it’s far from obvious how to challenge a decision Sam has made.</p>
+<p id="particle90" class="scrollParagraph">There’s no question that the group takes contributions from outsiders but they need to make it clearer that you can be part of the development process. I think moving specs onto the wiki will reinvigorate work and setting up a dispute resolution process will help us start moving forward, instead of stuck here where no decisions have been “final”. The group seems to have fallen into a rut. I want to help them get out of it.</p>
+<p id="particle92" class="scrollParagraph">[<a href="http://www.aaronsw.com/2002/diff?old=http%3A%2F%2Fwww.aaronsw.com%2Fweblog%2F001027-original&amp;new=http%3A%2F%2Fwww.aaronsw.com%2Fweblog%2F001027">Changes from the original</a>]</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="001026.html">001026.html</a> · 001027.html · <a href="001028.html">001028.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle102" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="001027.html">HTML</a> | <a href="001027.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="001027.scroll">View source</a></div>
+<footer id="particle104" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/001027">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Rewriting Reddit</title>
+ <script>/* This HTML was generated from rewritingreddit.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/rewritingreddit">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Translations: Srpsko-Hrvatski">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="Rewriting Reddit">
+ <meta property="og:description" content="Translations: Srpsko-Hrvatski">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/rewritingreddit">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">December 6, 2005</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="rewritingreddit.html">Rewriting Reddit</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph"><b>Translations:</b> <a href="http://science.webhostinggeeks.com/ponovno-pisanje-reddit">Srpsko-Hrvatski</a></p>
+<p id="particle74" class="scrollParagraph">2012 note: This article was first published in 2005. After it was published, Django launched a RemovingTheMagic project to address some of my criticisms (though personally I still find it unusable), <a href="http://webpy.org/">web.py</a> inspired FriendFeed’s <a href="http://www.tornadoweb.org/">tornado.web</a> and Google’s <a href="https://developers.google.com/appengine/docs/python/gettingstarted/usingwebapp">gae.webapp</a> and others (though I still prefer web.py), and this article led to a permanent surge in Reddit traffic that still hasn’t really stopped growing.</p>
+<figure class="scrollCaptionedFigure" style="width:36px; margin: auto;"><a href="../assets/img-f90be46c51.png" target="_blank"  ><img src="../assets/img-f90be46c51.png" width="36" height="40" loading="lazy"></a><figcaption><p id="particle0" class="scrollParagraph">reddit mascot</p></figcaption></figure>
+<p id="particle78" class="scrollParagraph">Over at <a href="http://reddit.com/">reddit.com</a>, we rewrote the site from Lisp to Python in the past week. It was pretty much done in one weekend. (Disclosure: We used my <a href="http://webpy.org/">web.py</a> library.) The others knew Lisp (they wrote their whole site in it) and they knew Python (they rewrote their whole site in it) and yet they decided liked Python better for this project. The Python version had less code that ran faster and was far easier to read and maintain.</p>
+<p id="particle80" class="scrollParagraph">The idea that there is something better than Lisp is apparently inconceivable to some, judging from comments <a href="http://reddit.com/blog/2005/12/night-of-living-python.html">on the reddit blog</a>. The Lispers instead quickly set about trying to find the <i>real</i> reason behind the switch.</p>
+<p id="particle82" class="scrollParagraph">One assumed it must have been divine intervention, since “there seems to be no other reason for switching to an inferior language.” Another figured something else must be going on: “Could this be…a lie? To throw off competition? It’s not as though Paul Graham hasn’t hinted at this tactic in his essays…” Another chimed in: “I decided it was a prank.” Another suggested the authors simply wanted more “cut corners, hacks, and faked artisanship.”</p>
+<p id="particle84" class="scrollParagraph">These were, of course, extreme cases. Others assumed there must have been outside pressure. “Either libraries or hiring new programmers I guess.” Another concluded: “some vc suit wants a maintainable-by-joe-programmer product. I hope he pays you millions.”</p>
+<p id="particle86" class="scrollParagraph">The Lisp newsgroup, comp.lang.lisp, was upset about the switch that they’re currently <a href="http://groups.google.com/group/comp.lang.lisp/browse_frm/thread/f560fdfb211aa8cb/c0159fbbc6496def">planning to write a competitor to reddit in Lisp</a>, to show how right they are or something.</p>
+<p id="particle88" class="scrollParagraph">The more sane argued along the lines of saying Lisp’s value lies in being able to create <a href="http://reddit.com/blog/2005/12/night-of-living-python.html#113382802678872391">new linguistic constructs</a> and that for something like a simple web app, this isn’t necessary, since the constructs have been already built. But even this isn’t true. <a href="http://webpy.org/">web.py</a> was built pretty much from scratch and uses all sorts of “new linguistic constructs” and — even better — these constructs have syntax that goes along with them and makes them reasonably readable. Sure, Python isn’t Perl 6, so you can’t add arbitrary syntax, but you can often find a clever way to get the job done.</p>
+<hr>
+<p id="particle92" class="scrollParagraph">Python, on the other hand, has problems of its own. The biggest is that it has dozens of web application frameworks, but none of them are any good. Pythonists are well aware of the first part but apparently not of the second, since when I tell them that I’m using my own library, the universal response is “I don’t think Python needs another web application framework”. Yes, Python needs fewer web application frameworks. But it also needs one that doesn’t suck.</p>
+<p id="particle94" class="scrollParagraph">The framework that seems most promising is <a href="http://djangoproject.com/">Django</a> and indeed we initially attempted to rewrite Reddit in it. As the most experienced Python programmer, I tried my best to help the others out.</p>
+<p id="particle96" class="scrollParagraph">Django seemed great from the outside: a nice-looking website, intelligent and talented developers, and a seeming surplus of nice features. The developers and community are extremely helpful and responsive to patches and suggestions. And all the right goals are espoused in their philosophy documents and FAQs. Unfortunately, however, they seem completely incapable of living up to them.</p>
+<p id="particle98" class="scrollParagraph">While Django claims that it’s “loosely coupled”, using it pretty much requires fitting your code into Django’s worldview. Django insists on executing your code itself, either through its command-line utility or a specialized server handler called with the appropriate environment variables and Python path. When you start a project, by default Django creates folders nested four levels deep for your code and while you can move around some files, I had trouble figuring out which ones and how.</p>
+<p id="particle100" class="scrollParagraph">Django’s philosophy says “Explicit is better than implicit”, but Django has all sorts of magic. Database models you create in one file magically appear someplace else deep inside the Django module with a different name. When your model function is called, new things have been added to its variable-space and old ones removed. (I’m told they’re currently working on fixing both of these, though.)</p>
+<p id="particle102" class="scrollParagraph">Another Django goal is “less code”, at least for you. But Django is simply full of code. Inside the django module are 10 different folders and inside each of those are a few more. By the time you actually build a site in the Django tutorial, you’ve imported django.core.meta, django.models.polls, django.conf.urls.defaults.*, django.utils.httpwrappers.HttpResponse, and django.core.extensions.render_to_response. It’s not clear how anyone is supposed to remember all that, especially since there appear to be no guiding principles for what goes where or how it’s named. Three of these are inserted automatically by the start scripts, but you still need to memorize such names for every other function you want to use.</p>
+<p id="particle104" class="scrollParagraph">But Django’s most important problem is that its developers seem incapable of designing a decent API. They’re clearly capable Python programmers — their code uses all sorts of bizarre tricks. And they’re clearly able to write code that works — they have all sorts of interesting features. But they can’t seem to shape this code into something that other people can use.</p>
+<p id="particle106" class="scrollParagraph">Their APIs are ugly and regularly missing key features: the database API figures out queries by counting underscores but has no special syntax for JOINs, the template system requires four curly braces around every variable and can’t do any sort of computation, the form API requires 15 lines to process a form and can’t automatically generate the template.</p>
+<p id="particle108" class="scrollParagraph">I tried my best to fix things — and the Django community was extremely supportive — but the task simply dwarfed me. I just couldn’t do it mentally, let alone with the time constraints of having to actually build my own application for my own startup.</p>
+<hr>
+<p id="particle112" class="scrollParagraph">And so, Lisp and Django found wanting, we’re left with <a href="http://webpy.org/">web.py</a>. I’d like to say that web.py learned from these mistakes and was designed to avoid them, but the truth is that web.py was written long before all this and managed to avoid them anyway.</p>
+<p id="particle114" class="scrollParagraph">The way I wrote web.py was simple: I imagined how things should work and then I made that happen. Sometimes making things just work takes a lot of code. Sometimes it only takes a little. But either way, that fact is hidden from the user — they just get the ideal API.</p>
+<p id="particle116" class="scrollParagraph">So how should things work? The first principle is that code should be clear and simple. If you want to output some text, you call web.output. If you want to get form input, you call web.input. There’s nothing particularly hard to remember.</p>
+<p id="particle118" class="scrollParagraph">The second principle is that web.py should fit your code, not the other way around. Every function in web.py is completely independent, you can use whichever ones you want. You can put your files wherever you like, and web.py will happily follow along. If you want a piece of code to be run as a web app, you call web.run, you don’t put your code in the magical place so that web.py can run you.</p>
+<p id="particle120" class="scrollParagraph">The third principle is that web.py should, by default, do the right thing by the Web. This means distinguishing between GET and POST properly. It means simple, canonical URLs which synonyms redirect to. It means readable HTML with the proper HTTP headers.</p>
+<p id="particle122" class="scrollParagraph">And that, as far as I’m concerned, are pretty much all the principles you need. They seem pretty simple and obvious to me and I’m even willing to fudge on some of them, but no other Python web app framework seems to even come close. (If you know of one, tell me and I’ll happily recant. I don’t want to be in this business.) Until then, it looks like I’m forced to do that horrible thing I’d rather not do: release one more Python web application framework into the world.</p>
+<p id="particle124" class="scrollParagraph">You should follow me on twitter <a href="http://twitter.com/aaronsw">here</a>.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="understandingeconomics.html">understandingeconomics.html</a> · rewritingreddit.html · <a href="ajaxhistory.html">ajaxhistory.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle134" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="rewritingreddit.html">HTML</a> | <a href="rewritingreddit.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="rewritingreddit.scroll">View source</a></div>
+<footer id="particle136" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/rewritingreddit">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

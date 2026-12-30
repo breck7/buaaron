@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>A Censorship-Resistant Web</title>
+ <script>/* This HTML was generated from uncensor.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/uncensor">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Imagine someone put a document up at http://pentagonpapers.com/volumes/1.html that a) some people wa">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="A Censorship-Resistant Web">
+ <meta property="og:description" content="Imagine someone put a document up at http://pentagonpapers.com/volumes/1.html that a) some people wa">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/uncensor">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">December 21, 2010</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="uncensor.html">A Censorship-Resistant Web</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph">Imagine someone put a document up at http://pentagonpapers.com/volumes/1.html that a) some people want to read and b) some people want to keep you from reading.</p>
+<div class="scrollSection"><h2 id="particle74" class="scrollParagraph">Step one: How it works now</h2>
+</div>
+<p id="particle76" class="scrollParagraph">On the current Web, the way you request such a document is like this:</p>
+<ol  start="1."><li id="particle78" >You ask one of your pre-programmed root servers who is in charge of .com</li>
+<li id="particle79" >They respond with VeriSign, so you ask VeriSign who is in charge of pentagonpapers.com</li>
+<li id="particle80" >They respond with Acme ISP, so you ask ACME ISP where to find pentagonpapers.com</li>
+<li id="particle81" >It responds with an IP address, so you request the page from that IP</li></ol>
+<p id="particle83" class="scrollParagraph">The censors can ask VeriSign to give them control of pentagonpapers.com, they can try to shut down Acme ISP, they can try to prevent you from getting hosting, and they can try to shut down your IP. All of these have been used recently, with some success. You need a backup plan.</p>
+<p id="particle85" class="scrollParagraph">Let’s imagine we want this URL to resolve in an uncensorable way. How would we do it?</p>
+<div class="scrollSection"><h2 id="particle87" class="scrollParagraph">Step one: Domain name ownership</h2>
+</div>
+<p id="particle89" class="scrollParagraph">First we would have a <i><i>certificate</i> authority</i> (CA) which would sign statements of the form: “As of [DATE], [DOMAIN NAME] is owned by the holder of [PUBLIC KEY].” (Let’s call this a certificate.) Conveniently, there’s already a whole industry of trusted businesses that make these statements — they’re called SSL certificates.</p>
+<p id="particle91" class="scrollParagraph">The problem is that CAs are presumably just as subject to attack as the registrars (in fact, in some cases they are the registrars!). One possibility is to set up a certificate authority that will not sign such statements for people attempting to engage in censorship. It seems probable that such a policy would be protected by the First Amendment in the US. However, “people engaging in censorship” is a somewhat subjective notion. Also, it’s always possible a court could order the certificate authority to turn over the private signing key (or the key could be obtained in some other way).</p>
+<p id="particle93" class="scrollParagraph">Another possibility is some kind of “rollback UI”. If you know vaguely when the censorship attempts started, you can only trust certifications made before that date. This is a somewhat difficult feature to implement in a way that makes sense to users, though. The best case scenario is one in which the user can clearly distinguish between a censored and uncensored page. In that case, if the page appears censored they can hit a “go back a month” button and the system will only trust certifications made more than a month prior to the certification it’s currently using. The user can hit this button repeatedly until they get an uncensored version of the page.</p>
+<div class="scrollSection"><h2 id="particle95" class="scrollParagraph">Step two: Web page authentication</h2>
+</div>
+<p id="particle97" class="scrollParagraph">Next the owner of the website will need to sign statements of the form “The content of [URL] had the hash [HASH] on [DATE].” (Let’s call this an <i>authenticator</i>.) Now given a page, a corresponding valid authenticator, and a corresponding valid certificate (call this trio an <i>authentic page</i>), browsers can safely display a page even if it can’t access the actual web server. The digital signatures work together to prove that the page is what the website owner wanted to publish. If a browser gets back multiple authentic pages, it can display the latest one (modulo the effects of the “go back a month” button).</p>
+<div class="scrollSection"><h2 id="particle99" class="scrollParagraph">Step three: Getting authentic pages</h2>
+</div>
+<p id="particle101" class="scrollParagraph">Set up a series of domain-to-certificate servers. These servers take a domain names (e.g. pentagonpapers.com) and returns back any certificates for it. Certificates can be obtained by <a href="https://www.eff.org/observatory">crawling the Web</a> or by being submitted by website owners or by being submitted by the CAs themselves.</p>
+<p id="particle103" class="scrollParagraph">Set up a series of URL-to-hash servers. These servers take a URL and return back any valid authenticators for that URL. Authenticators are very small, so each URL-to-hash server can probably store all of them. If spam becomes a problem, a little bit of hashcash could be required for storage. Website owners submit their authenticators to the URL-to-hash servers.</p>
+<p id="particle105" class="scrollParagraph">Set up a series of hash-to-URL servers. These servers take a hash and return a series of URLs which can be dereferenced in the normal way to obtain a file with that hash. People can submit hash-to-URL mappings to these servers and they can attempt to automatically verify them by downloading the file and seeing if the hash matches.<a href="#fn:fn1">1</a><a href="#fn:fn2">2</a> Again, these mappings are very small so each server can probably store all of them.<a href="#fn:fnr">3</a></p>
+<p id="particle107" class="scrollParagraph">Then there are a series of servers that host controversial files. Perhaps they saved a copy before the site was censored, perhaps they received it thru some out-of-band channel<a href="#fn:oob">4</a>. However they got it, they put them up on their website and then submit the URL to the hash-to-URL servers. Meanwhile, the site publisher submits an authenticator to the URL-to-hash servers.</p>
+<p id="particle109" class="scrollParagraph">Now, if a browser cannot obtain the pentagonpapers page through normal means it can:</p>
+<ol  start="1."><li id="particle111" >Ask each domain-to-cetificate server it knows for certificates for pentagonpapers.com</li>
+<li id="particle112" >Ask each URL-to-hash server it knows for authenticators for the URL</li>
+<li id="particle113" >Ask each hash-to-URL server it knows for alternative URLs</li>
+<li id="particle114" >Download from the alternative URLs<a href="#fn:fnb">5</a></li></ol>
+<p id="particle116" class="scrollParagraph">This can be implemented through a browser plugin that you click when a page appears to be unavailable. If it takes off, maybe it can be built in to browsers. (While I’ve been assuming the worst-case-scenario of censorship here, the system would be equally useful for sites that are just down because their servers couldn’t handle the load or some other innocent failure.)</p>
+<p id="particle118" class="scrollParagraph">This system should work unless our adversary can censor every well-known CA, every well-known URL-to-hash server, every well-known hash-to-URL server, or every alternative URL.</p>
+<div class="scrollSection"><h2 id="particle120" class="scrollParagraph">Step four: Beyond the Web</h2>
+</div>
+<p id="particle122" class="scrollParagraph">We can help ensure this by operating at least one of each as a Tor hidden service. Because the operator of the service is anonymous, they are immune to legal threats.<a href="#fn:fn3">6</a> If the user doesn’t have Tor, they can access them through <a href="http://tor2web.org/">tor2web.org</a>.</p>
+<p id="particle124" class="scrollParagraph">Similarly, if you know your document is going to get censored, you can skip steps 1 and 2. Instead of distributing a pentagonpapers.com URL which is going to go down, you can just distribute the hash. For users whose browsers don’t support this system, you can embed the hash in a URL like:</p>
+<code class="scrollCodeBlock">https://hash2url.org/sha1/284219ea93827cdd26f5a697112a029b515dc9a4</code>
+<p id="particle128" class="scrollParagraph">where hash2url.org is a hash-to-URL server that redirects you to a valid URL.</p>
+<p id="particle130" class="scrollParagraph">And, of course, if you somehow have access to a working P2P system, you can just it to obtain authentic pages.</p>
+<div class="scrollSection"><h2 id="particle132" class="scrollParagraph">Conclusions</h2>
+</div>
+<p id="particle134" class="scrollParagraph">What’s nice about this system is that it gets you censorship resistance without introducing anything wildly new. There are already certificate authorities. There are already hash-to-URL servers. There are already mirrors. There’s already Tor. (There’s already tor2web.) The only really new thing specific to censorship resistance is URL-to-hash servers of the form I described, but they’re very simple and hopefully uncontroversial.</p>
+<p id="particle136" class="scrollParagraph">There is some work to be done stitching all of these together and improving the UI, but unlike with some other censorship-resistance systems, there’s nothing you can point to as having no good purpose except for helping bad guys. It’s all pretty basic and generally useful stuff, just put together in a new way.</p>
+<p id="particle138" class="scrollParagraph"><b>If you’re interested in helping build something like this,</b> please send me an email: <a href="mailto:me@aaronsw.com">me@aaronsw.com</a>.</p>
+<div class="scrollSection"><h2 id="particle140" class="scrollParagraph">Footnotes</h2>
+</div>
+<ol  start="1."><li id="fn:fn1" >Any server will have finite bandwidth, so an attacker could try to fool the hash-to-URL server by submitting a URL which when dereferenced never stops sending the data. The hash-to-URL servers should stop after a certain limit and mark the URL as unverified due to max file size. If the server ever obtains a file whose size is under the limit with that hash, it can toss all such URLs. ↩</li>
+<li id="fn:fn2" >URLs can go out of date so perhaps upon receiving sufficient complaints about a URL being “bad”, the server should attempt to reverify. Again, hashcash can be used throughout to avoid spam. ↩</li>
+<li id="fn:fnr" >A possible protocol for the above two servers is provided in <a href="http://www.ietf.org/rfc/rfc2169.txt">RFC 2169</a>. ↩</li>
+<li id="fn:oob" >I have ideas on how to automate this, naturally, but this essay is already far too long. ↩</li>
+<li id="fn:fnb" ><i>Optional bonus:</i> Use HTTP Range headers to download 1/n of the file from each of the n URLs. There are some circumstances where this could speed things up. Or maybe it’s just annoying. ↩</li>
+<li id="fn:fn3" >This moves the censorship weak link to the distribution of introduction points to hidden services.<a href="#fn:fn5">7</a> But instead of being published by a DHT, introduction points can be distributed through a flood protocol<a href="#fn:fn6">8</a>. Or maybe the DHT can be modified so that there’s no obvious censorship point? ↩</li>
+<li id="fn:fn5" >The introduction points themselves can’t be censored because they don’t know who they’re talking to. (I think they do in the current implementation of Tor, but this doesn’t seem necessary. The hidden service can generate a new keypair for each introduction point and send the public key to the introduction point and to Alice.) ↩</li>
+<li id="fn:fn6" >Is this too chatty? Probably. But remember, it’s a last-case resort in some kind of insane police-state world where every country prevents people from running servers that give out the IP addresses of other servers that let you talk to a third server which will give you illegal content. ↩</li></ol>
+<p id="particle151" class="scrollParagraph">You should follow me on twitter <a href="http://twitter.com/aaronsw">here</a>.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="preservation.html">preservation.html</a> · uncensor.html · <a href="backup2009.html">backup2009.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle161" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="uncensor.html">HTML</a> | <a href="uncensor.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="uncensor.scroll">View source</a></div>
+<footer id="particle163" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/uncensor">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>bandwidth and open spectrum</title>
+ <script>/* This HTML was generated from 000737.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/000737">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Geeky detail: For some reason I had set Apache to try and parse every file on the site for server-si">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="bandwidth and open spectrum">
+ <meta property="og:description" content="Geeky detail: For some reason I had set Apache to try and parse every file on the site for server-si">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000737">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">November 25, 2002</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="000737.html">bandwidth and open spectrum</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph"><b>Geeky detail:</b> For some reason I had set Apache to try and parse every file on the site for server-side includes. Now it only parses certain pages but I may have missed some that need it. If you find anything broken, let me know. (A nice side-effect is that now all pages will have ETags and Last-Modified dates.) I also turned on mod_gzip so now HTTP/1.1 clients can get the same information with less bits (and hopefully sooner).</p>
+<p id="particle74" class="scrollParagraph"><a href="http://www.reed.com/OpenSpectrum/FCC02-135Reed.html">Reed’s submission to the FCC on open spectrum</a> explains why using “bandwidth” to mean “information rate” is wrong. Bandwidth is a measurement of how much of the radio “spectrum” is being used. We used to think that bandwidth was directly proportional to information rate (like bits per second) so many used the terms interchangably (more frequencies used meant more bits per second). This specific confusion turned into a generic one when bandwidth begun being used to mean information rate even when radio is not involved. But even with radio waves, we’ve since discovered that this isn’t true — there are ways to increase information rate within the same bandwidth.</p>
+<p id="particle76" class="scrollParagraph">This open spectrum stuff is really exciting. I couldn’t really get excited about ultrawideband or software defined radio, but the larger picture is much more interesting. I hope to write a <a href="http://logicerror.com/">LogicError</a> article explaining why soon.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="000736.html">000736.html</a> · 000737.html · <a href="000738.html">000738.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle86" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="000737.html">HTML</a> | <a href="000737.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="000737.scroll">View source</a></div>
+<footer id="particle88" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000737">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

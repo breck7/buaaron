@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<p id="particle2" class="scrollParagraph">undated true</p>
+<head>
+ <meta charset="utf-8">
+ <title>The Semantic Web Hourglass: Triples</title>
+ <script>/* This HTML was generated from 2002-hourglass.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/2002/hourglass">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="undated true">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="The Semantic Web Hourglass: Triples">
+ <meta property="og:description" content="undated true">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle60" href="#main" class="skip-link">Skip to content</a>
+<header id="particle62" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/hourglass">Original blog ↗</a></p></nav></header>
+<div id="particle64" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle65" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">Date not stated</div>
+<div class="scrollSection"><h1 id="particle67" class="printTitleParser"><a href="2002-hourglass.html">The Semantic Web Hourglass: Triples</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle73" class="scrollParagraph">The Web, and the Internet, have been built on an hourglass structure. At the "waist" is a piece that binds what would otherwise be a disconnected set of systems and communities (the bottom of the hourglass) which in turn makes it possible to create new applications and tools using this unified scheme (the top half of the hourglass). For the Internet, this was IP, which hooked together the various smaller networks into one big Internet. This in turn made all sorts of Internet applications possible, like FTP, Gopher and others. The Web pulled the same unification trick, unifying these disparate protocols with the URI, a generalized identification scheme for all of them. This made tools like the Web browser possible, which combined these all into a unified view of interconnecting links.</p>
+<p id="particle75" class="scrollParagraph">Now the Semantic Web is doing it again.</p>
+<div class="scrollSection"><h2 id="particle77" class="scrollParagraph">The Waist</h2>
+</div>
+<p id="particle79" class="scrollParagraph">At the waist of the Semantic Web hourglass is the triple. Almost simplicity itself, the triple is just three URIs in a row. That's it. Simple, eh? Sometimes to make things easier for ourself we represent data-URIs as strings (surrounded by quotes). Here's an example triple:</p>
+<p id="particle81" class="scrollParagraph">&lt;http://a.org/Overview.html&gt; &lt;http://purl.org/dc/terms/modified&gt; "2002-05-21" .</p>
+<p id="particle83" class="scrollParagraph">The first part of the triple is often called the subject, and is the thing being discussed. The middle part is the predicate or link type and defines what exactly we're saying. (In this case we're saying when the subject was last modified.) The final part is the object or value and is the thing we're acctually saying. So together these mean that the thing identified by &lt;http://a.org/Overview.html&gt; was last modified on "2002-05-21".</p>
+<div class="scrollSection"><h2 id="particle85" class="scrollParagraph">The Bottom Half</h2>
+</div>
+<p id="particle87" class="scrollParagraph">You can see this as many things. Traditional hypertext people see these as typed links: the referring page, the type of the link and the referred-to page. Database people see these as relational database entries: the primary key, the column name and the field value. Graph people see these as directed labeled graphs. Math people see them as binary relations. Tuplespace people see them as 3-tuples. XML people might see them as an element, an attribute name and an attribute value. Logic people see them as dyadic predicates (or one three-place predicate). (Do you see them some other way?)</p>
+<p id="particle89" class="scrollParagraph">The point, however, is that the triple can unify these communities and practices. Once we've done that we can begin to share tools and systems.</p>
+<div class="scrollSection"><h2 id="particle91" class="scrollParagraph">The Top Half</h2>
+</div>
+<p id="particle93" class="scrollParagraph">If data is in triples then it's easy to merge (just combine the triples). Once we've got the triples combined, we can share protocols, interchange formats, query languages, and so on. The database tools can also be used to store and search graphs, links, etc. Graphing tools can be used to visualize databases, link structures and XML. And so on -- each community has its own tool to share and many other tools to use.</p>
+<p id="particle95" class="scrollParagraph">And we can create new systems that take advantage of the overlap between these communities and create things that weren't possible before.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="2002-fave-fonts.html">2002-fave-fonts.html</a> · 2002-hourglass.html · <a href="2002-howto-cvs.html">2002-howto-cvs.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle105" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="2002-hourglass.html">HTML</a> | <a href="2002-hourglass.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="2002-hourglass.scroll">View source</a></div>
+<footer id="particle107" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/hourglass">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

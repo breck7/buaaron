@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<p id="particle2" class="scrollParagraph">undated true</p>
+<head>
+ <meta charset="utf-8">
+ <title>RSS 3.0</title>
+ <script>/* This HTML was generated from 2002-rss30.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/2002/rss30">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="undated true">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="RSS 3.0">
+ <meta property="og:description" content="undated true">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle60" href="#main" class="skip-link">Skip to content</a>
+<header id="particle62" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/rss30">Original blog ↗</a></p></nav></header>
+<div id="particle64" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle65" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">Date not stated</div>
+<div class="scrollSection"><h1 id="particle67" class="printTitleParser"><a href="2002-rss30.html">RSS 3.0</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle73" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000574">Introduction</a> (you should probably read <a href="http://www.aaronsw.com/weblog/000574">it</a> first). <i>This spec is not yet finalized. Feedback appreciated.</i></p>
+<div class="scrollSection"><h2 id="particle75" class="scrollParagraph">Format</h2>
+</div>
+<p id="particle77" class="scrollParagraph">An <b>item</b> consists of a series of <b>lines</b> separated by "\n".</p>
+<p id="particle79" class="scrollParagraph">Each <b>line</b> is a series of letters, numbers, "-", "." or "_" (called the <b>name</b>) followed by ": " followed by a series of characters (called the <b>value</b>). No two lines should start with the same name. If a line starts with a space or tab character, then it is a continuation of the value on the previous line. The newline in between is preserved. UTF-8 encoding is always used.</p>
+<p id="particle81" class="scrollParagraph">An item ends at the first blank line (that is, a line with no characters).</p>
+<div class="scrollSection"><h2 id="particle83" class="scrollParagraph">Document</h2>
+</div>
+<p id="particle85" class="scrollParagraph">An RSS 3.0 document consists of one head item followed by zero or more body items.</p>
+<div class="scrollSection"><h3 id="particle87" class="scrollParagraph">Head</h3>
+</div>
+<p id="particle89" class="scrollParagraph">The head is an <b>item</b>. Names for the lines are globally assigned. Names are case-insensitive. The assigned names are:</p>
+<p id="particle91" class="scrollParagraph">title</p>
+<p id="particle93" class="scrollParagraph">description</p>
+<p id="particle95" class="scrollParagraph">link</p>
+<p id="particle97" class="scrollParagraph">generator</p>
+<p id="particle99" class="scrollParagraph">errorsto</p>
+<p id="particle101" class="scrollParagraph">creator</p>
+<p id="particle103" class="scrollParagraph"><a href="#created">created</a></p>
+<p id="particle105" class="scrollParagraph">last-modified</p>
+<p id="particle107" class="scrollParagraph">language</p>
+<p id="particle109" class="scrollParagraph">rights</p>
+<p id="particle111" class="scrollParagraph">license</p>
+<p id="particle113" class="scrollParagraph">guid</p>
+<p id="particle115" class="scrollParagraph">uri</p>
+<p id="particle117" class="scrollParagraph">subject</p>
+<p id="particle119" class="scrollParagraph">Most properties refer to the whole feed in adddition to the item. i.e. last-modified is the last-modified date of the feed.</p>
+<div class="scrollSection"><h2 id="particle121" class="scrollParagraph">Body</h2>
+</div>
+<p id="particle123" class="scrollParagraph">The body is a series of zero or more items. Names for the lines are globally-assigned and case-insensitive. The assigned names are:</p>
+<p id="particle125" class="scrollParagraph">title</p>
+<p id="particle127" class="scrollParagraph">description</p>
+<p id="particle129" class="scrollParagraph">link</p>
+<p id="particle131" class="scrollParagraph">generator</p>
+<p id="particle133" class="scrollParagraph">creator</p>
+<p id="particle135" class="scrollParagraph"><a href="#created">created</a></p>
+<p id="particle137" class="scrollParagraph">last-modified</p>
+<p id="particle139" class="scrollParagraph">language</p>
+<p id="particle141" class="scrollParagraph">rights</p>
+<p id="particle143" class="scrollParagraph">license</p>
+<p id="particle145" class="scrollParagraph">guid</p>
+<p id="particle147" class="scrollParagraph">uri</p>
+<p id="particle149" class="scrollParagraph">subject</p>
+<div class="scrollSection"><h2 id="particle151" class="scrollParagraph">Tokens</h2>
+</div>
+<p id="particle153" class="scrollParagraph"><b>title</b></p>
+<p id="particle155" class="scrollParagraph">The title of the item.</p>
+<p id="particle157" class="scrollParagraph"><b>description</b></p>
+<p id="particle159" class="scrollParagraph">A short description of the item.</p>
+<p id="particle161" class="scrollParagraph"><b>link</b></p>
+<p id="particle163" class="scrollParagraph">A link to the item.</p>
+<p id="particle165" class="scrollParagraph"><b>generator</b></p>
+<p id="particle167" class="scrollParagraph">The person or program that generated the item.</p>
+<p id="particle169" class="scrollParagraph"><b>errorsto</b></p>
+<p id="particle171" class="scrollParagraph">An email address, optionally followed by a space and a name, of the person to send error reports about the feed to.</p>
+<p id="particle173" class="scrollParagraph"><b>creator</b></p>
+<p id="particle175" class="scrollParagraph">An email address, optionally followed by a space and a name, of the person who created the item.</p>
+<p id="created" class="scrollParagraph">created The date (in <a href="http://www.w3.org/TR/NOTE-datetime">W3CDTF format</a>) the item was created.</p>
+<p id="particle179" class="scrollParagraph"><b>last-modified</b></p>
+<p id="particle181" class="scrollParagraph">The date (in <a href="http://www.w3.org/TR/NOTE-datetime">W3CDTF format</a>) the item was modified.</p>
+<p id="particle183" class="scrollParagraph"><b>language</b></p>
+<p id="particle185" class="scrollParagraph">The language of the item, using the language tag format specified in <a href="http://www.ietf.org/rfc/rfc3066.txt">RFC 3066</a>.</p>
+<p id="particle187" class="scrollParagraph"><b>rights</b></p>
+<p id="particle189" class="scrollParagraph">The copyright statement for the item.</p>
+<p id="particle191" class="scrollParagraph"><b>license</b></p>
+<p id="particle193" class="scrollParagraph">A URI for the copyright license of the item.</p>
+<p id="particle195" class="scrollParagraph"><b>guid</b></p>
+<p id="particle197" class="scrollParagraph">A globally unique identifier for the item.</p>
+<p id="particle199" class="scrollParagraph"><b>uri</b></p>
+<p id="particle201" class="scrollParagraph">A globally unique identifier in the form of a URI for the item.</p>
+<p id="particle203" class="scrollParagraph"><b>subject</b></p>
+<p id="particle205" class="scrollParagraph">The topic of the item.</p>
+<div class="scrollSection"><h2 id="particle207" class="scrollParagraph">Example</h2>
+</div>
+<code class="scrollCodeBlock">title: RSS 3.0 News
+description: Latest updates on RSS 3.0.
+link: http://www.aaronsw.com/2002/rss30
+creator: me@aaronsw.com Aaron Swartz
+errorsTo: me@aaronsw.com Aaron Swartz
+language: en-US
+
+title: Spec Introduced
+created: 2002-09-06
+guid: 00795648-C1E0-11D6-9AA6-003065F376B6
+description: 
+ The spec was introduced to the world.
+ 
+ A few people noticed.
+
+Title: Zooko Likes It
+Created: 2002-09-06
+GUID: 0894CB2F-C1E0-11D6-9649-003065F376B6
+Description: Zooko says he likes the spec.</code>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="2002-rss-xp.html">2002-rss-xp.html</a> · 2002-rss30.html · <a href="2002-singularity.html">2002-singularity.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle219" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="2002-rss30.html">HTML</a> | <a href="2002-rss30.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="2002-rss30.scroll">View source</a></div>
+<footer id="particle221" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/rss30">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

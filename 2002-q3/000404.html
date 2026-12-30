@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Bake, Don’t Fry</title>
+ <script>/* This HTML was generated from 000404.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/000404">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="I really got started with this whole Web mess with the ArsDigita Prize where I learned how to build ">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="Bake, Don’t Fry">
+ <meta property="og:description" content="I really got started with this whole Web mess with the ArsDigita Prize where I learned how to build ">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000404">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">July 9, 2002</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="000404.html">Bake, Don’t Fry</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph">I really got started with this whole Web mess with the ArsDigita Prize where I learned how to build database-backed websites by building one myself. However, it was always assumed that these sites would be built by having a bunch of code on the server which generated pages for the user on demand by calling the database. That was simply how such sites were built, I never questioned it.</p>
+<p id="particle74" class="scrollParagraph">Now, a number of tools are challenging that assumption. <a href="http://movabletype.org/">Movable Type</a>, the program that runs this weblog, has a series of Perl scripts which are used to build your webpage, but the end result is a bunch of static pages which are served to the public. All the content here is plain old web pages, served up by Apache. <a href="http://eastgate.com/Tinderbox/">Tinderbox</a> uses a similar system, drawing from your database of notes to produce a bunch of static pages. <a href="http://www.aaronsw.com/books/">My book collection pages</a> are done this way. Radio UserLand statically generates the pages on your local computer and then “upstreams” them to your website.</p>
+<p id="particle76" class="scrollParagraph">Finally, while researching <a href="http://webmake.taint.org/">Webmake</a>, the Perl CMS that generates pages like <a href="http://taint.org/">Jmason’s Weblog</a> and <a href="http://spamassassin.sourceforge.net/">SpamAssassin</a>, I found a good bit of terminology for this. Some websites. <a href="http://webmake.taint.org/dist/doc/concepts.html">the documentation explains</a>, are fried up for the user every time. But others are baked once and served up again and again.</p>
+<p id="particle78" class="scrollParagraph">Why bake your pages instead of frying? Well, as you might guess, it’s healthier, but at the expense of not tasting quite as good. Baked pages are easy to serve. You can almost always switch servers and software and they’ll still work. Plus, you get to take advantage of the great features built into your web server, like content-negotiation, caching, ETags, etc. You don’t get the bells and whistles like providing a personalized greeting on every page, but those are things that aren’t very good for you anyway.</p>
+<p id="particle80" class="scrollParagraph">The one problem with the “bake” philosophy is dependencies. It’s difficult to keep track of which pages depend on which others and regenerate them correctly when they change. Movable Type handles this in the obvious cases, but when you do anything other than creating or editing an entry, it makes you manually rebuild the corrector portions of the site. Tinderbox, a speedy C++ program, seems to regenerate the whole site every time. It seems that for this philosophy of database-backed static pages to take off, we’d need a really good dependency system to back it. Has anyone built such a system? <a href="mailto:me@aaronsw.com/">Let me know.</a></p>
+<p id="particle82" class="scrollParagraph"><b>Update:</b> Some people seem to think that I want to bake because of perfomance. Honestly, I don’t care about performance. I don’t care about performance! I care about not having to maintain cranky AOLserver, Postgres and Oracle installs. I care about being able to back things up with scp. I care about not having to do any installation or configuration to move my site to a new server. I care about being platform and server independent. I care about full-featured HTTP implementations, including ETags, Content-Negotiation and If-Modified-Since. (And I know that nobody else will care about it enough to actually implement it in a frying solution.) I hope that clarifies things.</p>
+<p id="particle84" class="scrollParagraph">If you liked this article, also check out the sequel, <a href="http://www.aaronsw.com/weblog/000406">Building Baked Sites</a>.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="000402.html">000402.html</a> · 000404.html · <a href="000405.html">000405.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle94" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="000404.html">HTML</a> | <a href="000404.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="000404.scroll">View source</a></div>
+<footer id="particle96" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/000404">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "buaaron",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aaron Swartz writing archive.",
+  "scripts": {
+    "configure": "python3 scripts/configure.py",
+    "import": "python3 scripts/import_blog.py",
+    "build": "python3 scripts/build.py",
+    "check": "python3 scripts/check.py",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "scroll": "180.0.1"
+  }
+}

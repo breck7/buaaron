@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>How To Launch Software</title>
+ <script>/* This HTML was generated from howtolaunch.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/weblog/howtolaunch">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="37signals recommends that software developers pursue what they call the Hollywood Launch. They don’t">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="How To Launch Software">
+ <meta property="og:description" content="37signals recommends that software developers pursue what they call the Hollywood Launch. They don’t">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle59" href="#main" class="skip-link">Skip to content</a>
+<header id="particle61" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/howtolaunch">Original blog ↗</a></p></nav></header>
+<div id="particle63" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle64" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">August 22, 2008</div>
+<div class="scrollSection"><h1 id="particle66" class="printTitleParser"><a href="howtolaunch.html">How To Launch Software</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle72" class="scrollParagraph">37signals recommends that software developers pursue what they call <a href="http://gettingreal.37signals.com/ch13_Hollywood_Launch.php">the Hollywood Launch</a>. They don’t give any argument for this method, except perhaps the title (as if Hollywood was a business you should try to imitate?) — I guess the idea is that you’re supposed to do it since 37signals says to.</p>
+<p id="particle74" class="scrollParagraph">The basic idea behind the Hollywood Launch is simple: you release a few hints about your product to build buzz, slowly revealing more and more until the big day, when you throw open the doors and people flood your site, sent there by all the blog coverage and email alerts.</p>
+<p id="particle76" class="scrollParagraph">This may work well for Hollywood — if your movie is a big hit at the box-office on opening weekend, then the movie theaters are more likely to keep showing it in the weeks to come and you get credit for being “one of the weekend’s biggest films”. But for software developers, it’s moronic. Your software isn’t being released in theaters, it’s available over the Web. You don’t have to worry about the theater no longer showing after week one; you can keep pushing it for years, growing your userbase.</p>
+<p id="particle78" class="scrollParagraph">Instead what happens when software developers try the Hollywood Launch, and I’ve seen this many times, is that users indeed do flood to your site on launch day but…</p>
+<ol  start="1."><li id="particle80" >They bring the site down from the load. You scramble to get it back up and succeed by coding like a mad man, only to find…</li>
+<li id="particle81" >They discover some big bug that you never quite noticed before, which makes the whole thing look like embarrassing hackwork. (<i>What? You forgot to test that last-minute JavaScript change in IE6 1/2?</i>) So you’re desperately rushing to fix the bug before the traffic dies down, rush-patching things and restarting the server when…</li>
+<li id="particle82" >You bring the site down for everyone because there was a syntax error in your patch that keeps the server from coming back up. You fix it while cursing yourself madly. Finally everything seems to work. You take a breath and decide to see what people are saying about you on the Web, only to discover…</li>
+<li id="particle83" >Everyone misunderstood what your product does because your front page wasn’t clear enough. Now they all think it’s stupid and wonder aloud how you even know how to breathe. So you reply in all the comment threads and fix your front page to ensure no one could possibly misunderstand what it is you’re doing just in time to find…</li>
+<li id="particle84" >All the traffic is gone.</li></ol>
+<p id="particle86" class="scrollParagraph">Tomorrow, hardly any of those users come back. Your traffic graphs look like the sharpest mountain you’ve ever seen: a huge climb up and then, almost immediately, a similarly-sized crash back down.</p>
+<p id="particle88" class="scrollParagraph">So what do you do then? Well, you do what you should have done all along: you grow the site.</p>
+<p id="particle90" class="scrollParagraph">I’ll call this technique the Gmail Launch, since it’s based on what Gmail did. Gmail is probably one of the biggest Web 2.0 success stories, so there’s an argument in its favor right there. Here’s how it works:</p>
+<ol  start="1."><li id="particle92" >Have users from day one. Obviously at the very beginning it’ll just be yourself and your co-workers, but as soon as you have something that you don’t cringe while using, you give it to your friends and family. Keep improving it based on their feedback and once you have something that’s tolerable, let them invite their friends to use it too.</li>
+<li id="particle93" >Try to get lots of feedback from these new invitees, figuring out what doesn’t make sense, what needs to be fixed, and what things don’t work on their bizarre use case combination. Once these are all straightened out, and they’re using it happily, you let them invite their friends. Repeat until things get big enough that you need to…</li>
+<li id="particle94" >Automate the process, giving everyone some invite codes to share. By requiring codes, you protect against a premature slashdotting and force your users to think carefully about who actually would want to use it (getting them to do your marketing for you). Plus, you make everyone feel special for using your product. (You can also start (slowly!) sending invite codes to any email lists you might have.)</li>
+<li id="particle95" >Iterate: give out invite codes, fix bugs, make sure things are stable. Stay in this phase until the number of users you’re willing to invite is about the same as the number you expect will initially sign up if you make the site public. For Gmail, this was a long time, since a lot of people wanted invites. You can probably safely do it sooner.</li>
+<li id="particle96" >Take off the invite code requirement, so that people can use the product just by visiting its front page. Soon enough, random people will come across it from Google or various blogs and become real users.</li>
+<li id="particle97" >If all this works — if random people are actually happy with your product and you’re ready to grow even larger — <i>then</i> you can start building buzz and getting press and blog attention. The best way to do this is to have some kind of news hook — some gimmick or controversial thing that everyone will want to talk about. (With reddit, the big thing was that we switched from Lisp to Python, which was discussed endlessly in the Lisp and Python communities and gave us our first big userbase.)</li>
+<li id="particle98" >Start marketing. Once you start using up all the growth you can get by word-of-mouth (and this can take a while — Google is only getting to this stage <i>now</i>), you can start doing advertising and other marketing-type things to provide the next big boost in growth.</li></ol>
+<p id="particle100" class="scrollParagraph">The result will be a graph that just keeps accelerating and climbing up. That’s the graph that everyone loves to see: solid growth, not a one-day wonder. Good luck.</p>
+<hr>
+<p id="particle104" class="scrollParagraph">Since 37signals quotes from people who followed their advice, I thought I might as well do the same. <a href="http://news.ycombinator.com/item?id=284057">mojombo</a>:</p>
+<blockquote id="particle106" class="scrollQuote">I find this to be excellent advice. This is exactly the approach we took at GitHub almost down to the letter. It took about 2 months until the site was good enough to use to host the GitHub source, another month until we started private beta with invites, and three more months until public launch.</blockquote>
+<blockquote id="particle108" class="scrollQuote">Artificial scarcity is a great technique to generate excitement for a product while also limiting growth to a rate that won’t melt your servers. We worked through a huge number of problems and early users gave us some of the ideas that have defined GitHub. By doing a Hollywood launch, things would have been very different and I am convinced, very much worse.</blockquote>
+<blockquote id="particle110" class="scrollQuote">Do not, I repeat, DO NOT underestimate how much your users will help you to define your product. If you launch without having significant user feedback time, you’ve essentially thrown away a massive (and free) focus group study.</blockquote>
+<blockquote id="particle112" class="scrollQuote">Let me also say that when we finally did our public launch, there was plenty of buzz, and all of it was the RIGHT kind of buzz. The buzz that attracts real, lasting customers (and no, we weren’t on TechCrunch, that traffic is garbage).</blockquote>
+<p id="particle114" class="scrollParagraph">You should follow me on twitter <a href="http://twitter.com/aaronsw">here</a>.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="predatorstate.html">predatorstate.html</a> · howtolaunch.html · <a href="everydayutil.html">everydayutil.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle124" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="howtolaunch.html">HTML</a> | <a href="howtolaunch.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="howtolaunch.scroll">View source</a></div>
+<footer id="particle126" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/weblog/howtolaunch">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>

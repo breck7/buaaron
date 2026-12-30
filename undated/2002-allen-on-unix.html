@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<p id="particle2" class="scrollParagraph">undated true</p>
+<head>
+ <meta charset="utf-8">
+ <title>Joshua Allen on Unix</title>
+ <script>/* This HTML was generated from 2002-allen-on-unix.scroll by 📜 Scroll v181.2.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="http://www.aaronsw.com/2002/allenOnUnix">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="undated true">
+ <meta name="keywords" content="Posts">
+ <meta name="generator" content="Scroll v181.2.0">
+ <meta property="og:title" content="Joshua Allen on Unix">
+ <meta property="og:description" content="undated true">
+ <meta property="og:image" content="https://buaaron.breck.lol/og.png">
+ <link rel="icon" href="../favicon.svg">
+ <link rel="source" type="application/git" title="Source Code Repository" href="https://github.com/breck7/buaaron">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<link rel="stylesheet" type="text/css" href="../style.css">
+<a id="particle60" href="#main" class="skip-link">Skip to content</a>
+<header id="particle62" class="site-header"><div id="particle1" class="site-identity"><p id="particle1" class="wordmark"><a href="../index.html">buaaron</a></p>
+<p id="particle2" class="site-description">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="clone-command">git clone https://github.com/breck7/buaaron</p></div>
+<nav id="particle2" aria-label="Main navigation" ><p id="particle1" class="scrollParagraph"><a href="../search.html">Search</a></p>
+<p id="particle2" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/allenOnUnix">Original blog ↗</a></p></nav></header>
+<div id="particle64" class="article-header" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<a id="particle65" href="../index.html#archive-heading" class="back">← All writing</a>
+<div class="printDateParser">Date not stated</div>
+<div class="scrollSection"><h1 id="particle67" class="printTitleParser"><a href="2002-allen-on-unix.html">Joshua Allen on Unix</a></h1>
+</div>
+</div>
+<div id="main" role="main" class="prose" style="width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto;">
+<p id="particle73" class="scrollParagraph">Date: Thu, 6 Jun 2002 16:40:59 -0700</p>
+<p id="particle75" class="scrollParagraph">Message-ID: &lt;4F4182C71C1FDD4BA0937A7EB7B8B4C10576BEF0@red-msg-08.redmond.corp.microsoft.com&gt;</p>
+<p id="particle77" class="scrollParagraph">From: Joshua Allen</p>
+<p id="particle79" class="scrollParagraph">Subject: RE: N3 and N-Triples (was: RDF in HTML: Approaches)</p>
+<p id="particle81" class="scrollParagraph">All this shows is that the GNU tools are hopelessly outdated. They are 30-years old technologies, and every modern system today supports UTF-16. The web is massively populated with UTF-16 data, and this is the fastest growing type of content. Within 10 years, more than half of the information on the web will represented with Asian character sets that are best serialized in UTF-16. And even if we ignore the moral repugnance of the Euro-centric bias in some of our information processing legacy, we have got to admit that the whole western world will be missing out on massive market opportunities (i.e. money) by having substandard ability to process global information.</p>
+<p id="particle83" class="scrollParagraph">And besides, the GNU tools suck at more than just non-European languages, as your comment about "diff" points out. Even if you fixed all of the GNU tools to have a proper concept of "character" to include a Unicode character, they would still be limited by the fact that they see the universe through "linefeed" colored glasses. In XML, linefeeds are not relevant, so GNU diff is unable to do a proper diff of XML data, even *if* that data is purely 7-bit.</p>
+<p id="particle85" class="scrollParagraph">When Aho, Kernigan, Wu et. al wrote those command-line tools, I am sure they did not expect for them to be turned into a "movement" (more like a "settlement") that would be standing in the way of progress and trying to squash solutions unrealistically into a 7-bit bucket.</p>
+<p id="particle87" class="scrollParagraph">And finally, I would dispute that you can really use "diff" to determine changes between international documents expressed in the n-triples syntax. First, you are making the assumption that the escaping syntax described by the n-triples doc is actually deterministic, reliable, and formal enough that various implementations will *always* arrive at the same 7-bit ASCII for the same UTF-16 graph. Like I said, the syntax doesn't inspire trust in me, and I wouldn't at all be surprised if people start getting false negatives if they ever start testing internationalized graphs heavily. But even then, *assume* that the n-triples syntax represents a work of genius at cononicalizing utf-16 in 7-bit, and assume that any two different n3 strings are guaranteed to actually represent different resources. Diff *still* fails to detect isomorphism. For starters, bNode names could be changed without impacting isomorphism. I can imagine all sorts of n-triples documents that represent exactly the same graph, but would be reported by GNU diff as being different.</p>
+<p id="particle89" class="scrollParagraph">So I think that catering to some ancient Unix command-line tools should be a very minor (if at all) consideration in syntax recommendation.</p>
+</div>
+<div class="scrollKeyboardNav" style="display:none;"><a href="2002-agree-with-me-fallacy.html">2002-agree-with-me-fallacy.html</a> · 2002-allen-on-unix.html · <a href="2002-counter-terrorizing.html">2002-counter-terrorizing.html</a><script>document.addEventListener('keydown', function(event) {
+  if (document.activeElement !== document.body) return
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return // dont interfere with keyboard back button shortcut
+  const getLinks = () => document.getElementsByClassName("scrollKeyboardNav")[0].getElementsByTagName("a")
+  if (event.key === "ArrowLeft")
+    getLinks()[0].click()
+  else if (event.key === "ArrowRight")
+    getLinks()[1].click()
+ });</script></div>
+<p id="particle99" class="printDateParser"  class="printDateParser" style="text-align:center;;undefined;undefined;undefined"><a href="2002-allen-on-unix.html">HTML</a> | <a href="2002-allen-on-unix.txt">TXT</a></p>
+<div class="abstractTextLinkParser"><a href="2002-allen-on-unix.scroll">View source</a></div>
+<footer id="particle101" class="site-footer"><span id="particle1" >buaaron</span>
+<p id="particle2" class="scrollParagraph">boo Aaron Swartz. made by <a href="https://twitter.com/breckyunits">@breckyunits</a></p>
+<p id="particle3" class="scrollParagraph">Writing by Aaron Swartz, from <a href="http://www.aaronsw.com/">aaronsw.com</a>, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">CC BY-NC-SA</a></p>
+<p id="particle4" class="scrollParagraph"><a href="http://www.aaronsw.com/2002/allenOnUnix">Original blog ↗</a></p>
+<p id="particle5" class="clone-command">git clone https://github.com/breck7/buaaron</p></footer>
+</body>
+</html>
